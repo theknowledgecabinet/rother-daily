@@ -132,6 +132,39 @@
   "when": "Sun 29 Nov"
  },
  {
+  "starts": "2026-11-29",
+  "ends": null,
+  "title": "Rye Classics – Classic Car Meet and Fair",
+  "time": "10:00am – 1:00pm",
+  "venue": "Aubrey Halls, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/community-social/rye-classics-classic-car-meet-and-fair/",
+  "summary": "A monthly classic car and motorcycle meet featuring an eclectic mix of vehicles, local coffee, pastries, hot breakfast, and wine from various stallholders.",
+  "when": "Sun 29 Nov"
+ },
+ {
+  "starts": "2026-11-29",
+  "ends": null,
+  "title": "Community Jingle & Mingle",
+  "time": "11:30am – 3:30pm",
+  "venue": "Tilling Green Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/festivals-and-carnivals/rye-christmas-festival/community-jingle-mingle/",
+  "summary": "A community event featuring Father Christmas, hot food and drinks, and the lighting of the big Christmas tree. Santa's Grotto is available for £5 per child.",
+  "when": "Sun 29 Nov"
+ },
+ {
+  "starts": "2026-11-29",
+  "ends": null,
+  "title": "Beckley Farmers’ and Craft Market",
+  "time": "10:00am – 12:30pm",
+  "venue": "Beckley Village Hall, Beckley",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/beckley/events/shopping-fairs-markets/beckley-farmers-and-craft-market/",
+  "summary": "The ever popular Beckley Farmers’ and Craft market takes place at Beckley Village Hall. It is held every month on the last Sunday.",
+  "when": "Sun 29 Nov"
+ },
+ {
   "starts": "2026-12-02",
   "ends": null,
   "title": "Christmas Lights Switch On",
@@ -152,5 +185,27 @@
   "url": "https://allevents.in/bexhill/pet-a-puppy/200031143729431",
   "summary": "Join The Chapel for a relaxed session to cuddle puppies and support Hollyview Animal Sanctuary. Drinks and food are available from the bar.",
   "when": "Thu 3 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "One Voice Festival of Singing",
+  "time": "5pm and 7.45pm",
+  "venue": "De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/one-voice-festival-of-singing-2/",
+  "summary": "Over 2,200 young singers from Primary and Special Schools across Brighton & Hove and East Sussex join a massed choir to celebrate Sussex identity through song.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-05",
+  "ends": null,
+  "title": "Bexhill Lights Switch-On Christmas Market",
+  "time": "3:00pm – 7:00pm",
+  "venue": "Central Bexhill, Bexhill-on-Sea",
+  "places": "Bexhill",
+  "url": "https://bexhillsussex.uk/events/shopping-fairs-markets/bexhill-lights-switchon-christmas-market/",
+  "summary": "A Christmas market in Central Bexhill as part of the Lights Switch-On. Local businesses and groups will showcase crafts, seasonal items, artwork, jewellery, books and toys.",
+  "when": "Sat 5 Dec"
  }
 ]
