@@ -63,6 +63,10 @@ image:
   licence_url: null
   page: ''
   default: false
+related:
+- url: /2026/11/29/political-accountability-mp-highlights-100-energy-bill-help-for/
+  title: 'Political accountability: MP highlights £100 energy bill help for Hastings and Rye households'
+  day: '2026-11-29'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/hastings-and-rye-mp/

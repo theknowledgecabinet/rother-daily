@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-11-27T19:08:47+00:00'
 related:
+- url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
+  title: 'Political accountability: Council approves new payment model for care homes'
+  day: '2026-11-29'
 - url: /2026/11/24/county-leader-criticises-government-reorganisation-plan/
   title: County leader criticises government reorganisation plan
   day: '2026-11-24'
 - url: /2026/11/23/political-accountability-east-sussex-county-council-week-from-sunday/
   title: 'Political accountability: East Sussex County Council, week from Sunday 15 November to Saturday 21 November 2026'
   day: '2026-11-23'
-- url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
-  title: Bexhill councillors debate High Street Rental Auction plans
-  day: '2026-11-26'
 ---
 {% raw %}
 East Sussex County Council is working to find new accommodation for residents of Old Hastings House care home in Hastings after failing to agree on increased placement costs.

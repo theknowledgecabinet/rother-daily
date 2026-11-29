@@ -71,6 +71,9 @@ image:
   default: false
 checked: '2026-11-23T10:46:56+00:00'
 related:
+- url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
+  title: 'Political accountability: Council approves new payment model for care homes'
+  day: '2026-11-29'
 - url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
   title: East Sussex council to re-house Old Hastings House residents
   day: '2026-11-27'

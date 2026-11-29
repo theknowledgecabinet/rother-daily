@@ -61,6 +61,9 @@ related:
 - url: /2026/11/23/political-accountability-east-sussex-county-council-week-from-sunday/
   title: 'Political accountability: East Sussex County Council, week from Sunday 15 November to Saturday 21 November 2026'
   day: '2026-11-23'
+- url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
+  title: 'Political accountability: Council approves new payment model for care homes'
+  day: '2026-11-29'
 ---
 {% raw %}
 East Sussex County Council has responded to the Government's call for further evidence on local government reorganisation. Cllr Andy Woolley, the council leader, stated that the Government has not explained the reasons for its proposal to create a new unitary authority for East Sussex, excluding East Saltdean, Peacehaven and Telscombe.

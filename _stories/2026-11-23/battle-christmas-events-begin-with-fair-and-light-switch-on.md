@@ -59,6 +59,9 @@ related:
 - url: /2026/11/23/political-accountability-battle-boarding-house-licence-approved/
   title: 'Political accountability: Battle boarding house licence approved despite objections'
   day: '2026-11-23'
+- url: /2026/11/29/political-accountability-battle-boarding-house-wins-licence-housing/
+  title: 'Political accountability: Battle boarding house wins licence; housing debt peaks'
+  day: '2026-11-29'
 ---
 {% raw %}
 Battle Town Council has published a schedule of festive events for the town, starting on Saturday 28 November. The day features a Taste of Sussex at Battle Abbey School, a Christmas Fair at St Mary’s Church, and Santa’s High Street Parade.

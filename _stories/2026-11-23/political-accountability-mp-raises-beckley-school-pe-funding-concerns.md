@@ -67,6 +67,9 @@ image:
   default: false
 checked: '2026-11-23T10:41:59+00:00'
 related:
+- url: /2026/11/29/political-accountability-mullan-questions-pension-delays-for-local/
+  title: 'Political accountability: Mullan questions pension delays for local civil servants'
+  day: '2026-11-29'
 - url: /2026/11/28/mp-launches-survey-over-royal-mail-delays-in-bexhill-and-pevensey/
   title: MP launches survey over Royal Mail delays in Bexhill and Pevensey
   day: '2026-11-28'

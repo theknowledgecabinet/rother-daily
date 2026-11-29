@@ -58,6 +58,9 @@ image:
   default: false
 checked: '2026-11-28T07:34:43+00:00'
 related:
+- url: /2026/11/29/political-accountability-mullan-questions-pension-delays-for-local/
+  title: 'Political accountability: Mullan questions pension delays for local civil servants'
+  day: '2026-11-29'
 - url: /2026/11/23/political-accountability-mp-raises-beckley-school-pe-funding-concerns/
   title: 'Political accountability: MP raises Beckley school PE funding concerns in Commons'
   day: '2026-11-23'
