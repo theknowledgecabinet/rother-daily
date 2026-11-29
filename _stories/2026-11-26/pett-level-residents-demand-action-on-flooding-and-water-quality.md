@@ -57,6 +57,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-26T19:08:42+00:00'
+related:
+- url: /2026/11/29/catsfield-council-seeks-urgent-b2204-safety-meeting-after-crash/
+  title: Catsfield council seeks urgent B2204 safety meeting after crash
+  day: '2026-11-29'
 ---
 {% raw %}
 Residents of Pett Level gathered at The Smugglers Retreat on Monday 23 November to press the Environment Agency and Southern Water for better management of flood risks and water pollution. The public meeting, led by MP Helena Dollimore, brought together representatives from Southern Water, the Environment Agency, East Sussex Fire & Rescue Service, and Pett Parish Council.

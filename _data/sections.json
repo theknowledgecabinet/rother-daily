@@ -25,7 +25,7 @@
   "label": "Community & people",
   "colour": "#c0742a",
   "url": "/section/community/",
-  "count": 35
+  "count": 36
  },
  {
   "key": "business",
@@ -39,6 +39,6 @@
   "label": "Traffic & roadworks",
   "colour": "#9a7b12",
   "url": "/section/traffic/",
-  "count": 2
+  "count": 3
  }
 ]
