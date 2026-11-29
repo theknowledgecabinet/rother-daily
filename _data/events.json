@@ -121,6 +121,17 @@
   "when": "Sun 29 Nov"
  },
  {
+  "starts": "2026-12-01",
+  "ends": null,
+  "title": "Rye Ukulele Experiment",
+  "time": "7:30pm",
+  "venue": "The Queen's Head Inn, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/rye-ukulele-experiment/",
+  "summary": "The Ukuleles of Rye perform a mix of quintessential and reinvented covers in a whimsical yet beautifully orchestrated event.",
+  "when": "Tue 1 Dec"
+ },
+ {
   "starts": "2026-12-02",
   "ends": null,
   "title": "Christmas Lights Switch On",
@@ -129,6 +140,28 @@
   "places": "Bexhill",
   "url": "https://allevents.in/bexhill/christmas-lights-switch-on/200031025507906",
   "summary": "Join Collington Park Lodge for the Christmas lights switch-on, featuring hot chocolate, mulled wine, mince pies and carols from The 9th Bexhill Cubs & Beavers.",
+  "when": "Wed 2 Dec"
+ },
+ {
+  "starts": "2026-12-02",
+  "ends": null,
+  "title": "Red Lion Christmas Market",
+  "time": "5:00pm – 8:30pm",
+  "venue": "Red Lion, Brede",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/brede/events/festivals-and-carnivals/rye-christmas-festival/red-lion-christmas-market/",
+  "summary": "A Christmas market at the Red Lion Inn, part of the Rye Christmas Festival. A small number of stallholder spaces remain available.",
+  "when": "Wed 2 Dec"
+ },
+ {
+  "starts": "2026-12-02",
+  "ends": null,
+  "title": "Grapevine Jazz Sessions",
+  "time": "8:00pm – 11:00pm",
+  "venue": "The Grapevine Champagne and Jazz Bar, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/grapevine-jazz-sessions-19/",
+  "summary": "A group of talented local jazz musicians perform a variety of jazz and bossa nova numbers at The Grapevine.",
   "when": "Wed 2 Dec"
  },
  {
@@ -154,6 +187,17 @@
   "when": "Fri 4 Dec"
  },
  {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "DOG HOUSE",
+  "time": "8:00PM",
+  "venue": "The Chapel, Battle",
+  "places": "Battle",
+  "url": "https://allevents.in/bexhill/dog-house/200030985120913",
+  "summary": "DOG HOUSE takes over The Chapel stage for a rock night featuring big guitars and banging drums. Entry is free and dogs are welcome.",
+  "when": "Fri 4 Dec"
+ },
+ {
   "starts": "2026-12-05",
   "ends": null,
   "title": "Bexhill Lights Switch-On Christmas Market",
@@ -163,5 +207,16 @@
   "url": "https://bexhillsussex.uk/events/shopping-fairs-markets/bexhill-lights-switchon-christmas-market/",
   "summary": "A Christmas market in Central Bexhill as part of the Lights Switch-On. Local businesses and groups will showcase crafts, seasonal items, artwork, jewellery, books and toys.",
   "when": "Sat 5 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Dolly Tribute",
+  "time": "7:00 PM",
+  "venue": "The Chapel, Battle",
+  "places": "Battle",
+  "url": "https://allevents.in/bexhill/dolly-tribute/200031007176202",
+  "summary": "A live tribute night featuring Dolly Parton classics, big vocals and plenty of sparkle. The event runs from 7pm, offering a feel-good evening of country music.",
+  "when": "Sun 6 Dec"
  }
 ]
