@@ -54,7 +54,7 @@
    "present": 24,
    "apologies": 3,
    "absent": 0,
-   "attended": 16,
+   "attended": 15,
    "substitute": 0,
    "declarations": 1,
    "votes": 4
@@ -989,25 +989,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-11-28",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "attended",
-      "role": "Other councillor",
-      "committee": "Lead Member for Adult Social Care and Health",
-      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=130&MId=6549&Ver=4",
-      "business": [
-       "Decisions made by the Lead Member on 4 June 2025",
-       "Proposal to introduce new charges for adults who pay the full cost of non-residential care arranged on their behalf by East Sussex County Council"
-      ],
-      "decided": [
-       "Proposal to introduce new charges for adults who pay the full cost of non-residential care arranged on their behalf by East Sussex County Council"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://democracy.eastsussex.gov.uk/mgUserInfo.aspx?UID=22",
@@ -1022,7 +1003,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 15 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",
