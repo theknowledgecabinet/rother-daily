@@ -31,23 +31,34 @@ sources:
   name: 'Weekly record: Rother District Council'
 image:
   card:
-    url: /assets/media/abstract/story-59/card.webp
+    url: /assets/media/story/59/card.webp
     w: 400
     h: 267
   medium:
-    url: /assets/media/abstract/story-59/medium.webp
+    url: /assets/media/story/59/medium.webp
     w: 800
     h: 533
   large:
-    url: /assets/media/abstract/story-59/large.webp
-    w: 1400
-    h: 933
+    url: /assets/media/story/59/large.webp
+    w: 1344
+    h: 896
   share:
-    url: /assets/media/abstract/story-59/share.jpg
-  color: '#16405a'
-  alt: ''
-  abstract: true
-  default: true
+    url: /assets/media/story/59/share.jpg
+  color: '#6c685b'
+  alt: Empty council meeting room with microphone on table
+  artist: AI-generated illustration
+  match: ai
+  ai: true
+  by:
+    name: Tess Iden
+    slug: tess-iden
+    title: Picture editor and illustrator
+    url: /reporters/tess-iden/
+    photo: /assets/reporters/tess-iden.jpg
+  licence: ''
+  licence_url: null
+  page: ''
+  default: false
 checked: '2026-11-29T11:08:12+00:00'
 related:
 - url: /2026/11/23/battle-christmas-events-begin-with-fair-and-light-switch-on/
