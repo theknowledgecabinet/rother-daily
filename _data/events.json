@@ -88,6 +88,28 @@
   "when": "Thu 3 Dec"
  },
  {
+  "starts": "2026-12-03",
+  "ends": null,
+  "title": "Rye Market",
+  "time": "7:00am – 2:00pm",
+  "venue": "Cattle Market Car Park, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-market/",
+  "summary": "The weekly market offers a large range of stalls, encouraging visitors to buy local and support small businesses.",
+  "when": "Thu 3 Dec"
+ },
+ {
+  "starts": "2026-12-03",
+  "ends": null,
+  "title": "Rye Flea Market",
+  "time": "9:00am – 1:30pm",
+  "venue": "Rye Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-flea-market/",
+  "summary": "A weekly market featuring collectables, vintage, retro, crafts, bric-a-brac, trash and treasure. Admission is free.",
+  "when": "Thu 3 Dec"
+ },
+ {
   "starts": "2026-12-04",
   "ends": null,
   "title": "One Voice Festival of Singing",
@@ -121,6 +143,17 @@
   "when": "Sat 5 Dec"
  },
  {
+  "starts": "2026-12-05",
+  "ends": null,
+  "title": "STEP INTO CHRISTMAS",
+  "time": "7.30pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/step-into-christmas/",
+  "summary": "A Christmas concert featuring a live band, festive visuals and classic songs. The show is suitable for all ages, with under 14s accompanied by an adult.",
+  "when": "Sat 5 Dec"
+ },
+ {
   "starts": "2026-12-06",
   "ends": null,
   "title": "Dolly Tribute",
@@ -129,6 +162,28 @@
   "places": "Battle",
   "url": "https://allevents.in/bexhill/dolly-tribute/200031007176202",
   "summary": "A live tribute night featuring Dolly Parton classics, big vocals and plenty of sparkle. The event runs from 7pm, offering a feel-good evening of country music.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "A Soulful Christmas",
+  "time": "6pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/a-soulful-christmas/",
+  "summary": "Lifted Up Community Choir presents a festive performance featuring soulful vocals, funky rhythms and gospel power, joined by live musicians and guest performers.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Christmas in Little Common",
+  "time": "3:30pm",
+  "venue": "Little Common",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/little-common/events/festivals-and-carnivals/christmas-in-little-common/",
+  "summary": "A festive community event featuring Santa's grotto, crafts, market stalls, live music and a laser lights show. The lights switch-on takes place at 5:30pm.",
   "when": "Sun 6 Dec"
  }
 ]
