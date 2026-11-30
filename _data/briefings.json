@@ -1,5 +1,12 @@
 [
  {
+  "day": "2026-11-30",
+  "url": "/assets/podcast/2026-11-30.mp3",
+  "seconds": 120,
+  "bytes": 481292,
+  "length": "2 min"
+ },
+ {
   "day": "2026-11-29",
   "url": "/assets/podcast/2026-11-29.mp3",
   "seconds": 627,
