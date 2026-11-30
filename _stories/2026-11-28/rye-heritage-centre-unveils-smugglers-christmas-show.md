@@ -51,6 +51,9 @@ image:
   default: false
 checked: '2026-11-28T07:33:44+00:00'
 related:
+- url: /2026/11/30/st-mary-s-church-in-rye-hosts-christmas-tree-festival/
+  title: St Mary's Church in Rye hosts Christmas tree festival
+  day: '2026-11-30'
 - url: /2026/11/28/rye-christmas-lights-switched-on-by-volunteer-committee/
   title: Rye Christmas lights switched on by volunteer committee
   day: '2026-11-28'

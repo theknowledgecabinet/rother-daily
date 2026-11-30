@@ -54,6 +54,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-26T19:11:44+00:00'
+related:
+- url: /2026/11/30/st-mary-s-church-in-rye-hosts-christmas-tree-festival/
+  title: St Mary's Church in Rye hosts Christmas tree festival
+  day: '2026-11-30'
 ---
 {% raw %}
 A creative writing exhibition called Riversong is currently on display in Rye train station. The show features poems, riddles, and invocations inspired by walks along the Tillingham, Brede, and Rother rivers.

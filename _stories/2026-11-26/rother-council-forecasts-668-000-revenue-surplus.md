@@ -62,11 +62,11 @@ related:
 - url: /2026/11/23/rother-council-reports-14-concluded-conduct-complaints/
   title: Rother council reports 14 concluded conduct complaints
   day: '2026-11-23'
+- url: /2026/11/30/rother-residents-can-pay-35-for-winter-garden-waste-bin/
+  title: Rother residents can pay £35 for winter garden waste bin
+  day: '2026-11-30'
 - url: /2026/11/27/rother-council-seeks-views-on-extending-dog-control-rules/
   title: Rother council seeks views on extending dog control rules
-  day: '2026-11-27'
-- url: /2026/11/27/cil-funds-1-3m-for-bexhill-hub-and-village-projects/
-  title: CIL funds £1.3m for Bexhill hub and village projects
   day: '2026-11-27'
 ---
 {% raw %}

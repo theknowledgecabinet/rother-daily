@@ -59,12 +59,12 @@ related:
 - url: /2026/11/26/rye-film-club-returns-to-community-centre-on-4-december/
   title: Rye Film Club returns to Community Centre on 4 December
   day: '2026-11-26'
+- url: /2026/11/30/st-mary-s-church-in-rye-hosts-christmas-tree-festival/
+  title: St Mary's Church in Rye hosts Christmas tree festival
+  day: '2026-11-30'
 - url: /2026/11/28/rye-christmas-lights-switched-on-by-volunteer-committee/
   title: Rye Christmas lights switched on by volunteer committee
   day: '2026-11-28'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
 ---
 {% raw %}
 The newly restored Rye Literary Institute is set to hold its first ever Festive Market on Saturday 5 and Sunday 6 December.

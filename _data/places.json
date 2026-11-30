@@ -3,14 +3,14 @@
   "name": "Bexhill",
   "slug": "bexhill",
   "url": "/place/bexhill/",
-  "count": 31,
+  "count": 34,
   "own": true
  },
  {
   "name": "Rye",
   "slug": "rye",
   "url": "/place/rye/",
-  "count": 24,
+  "count": 26,
   "own": true
  },
  {
@@ -24,7 +24,7 @@
   "name": "Rother villages",
   "slug": "rother-villages",
   "url": "/place/rother-villages/",
-  "count": 15,
+  "count": 16,
   "own": true
  },
  {

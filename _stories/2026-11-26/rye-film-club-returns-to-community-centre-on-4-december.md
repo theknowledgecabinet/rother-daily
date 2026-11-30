@@ -62,6 +62,9 @@ related:
 - url: /2026/11/28/rye-christmas-lights-switched-on-by-volunteer-committee/
   title: Rye Christmas lights switched on by volunteer committee
   day: '2026-11-28'
+- url: /2026/11/30/st-mary-s-church-in-rye-hosts-christmas-tree-festival/
+  title: St Mary's Church in Rye hosts Christmas tree festival
+  day: '2026-11-30'
 ---
 {% raw %}
 Rye Film Club is set to return to the Rye Community Centre on Friday 4 December.

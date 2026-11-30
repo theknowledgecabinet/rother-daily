@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-11-28T07:33:33+00:00'
 related:
+- url: /2026/11/30/st-mary-s-church-in-rye-hosts-christmas-tree-festival/
+  title: St Mary's Church in Rye hosts Christmas tree festival
+  day: '2026-11-30'
+- url: /2026/11/30/rain-fails-to-dampen-rye-s-late-night-christmas-shopping/
+  title: Rain fails to dampen Rye's late night Christmas shopping
+  day: '2026-11-30'
 - url: /2026/11/27/rye-literary-institute-hosts-first-festive-market/
   title: Rye Literary Institute hosts first festive market
   day: '2026-11-27'
-- url: /2026/11/26/rye-film-club-returns-to-community-centre-on-4-december/
-  title: Rye Film Club returns to Community Centre on 4 December
-  day: '2026-11-26'
-- url: /2026/11/28/rye-heritage-centre-unveils-smugglers-christmas-show/
-  title: Rye Heritage Centre unveils Smugglers' Christmas show
-  day: '2026-11-28'
 ---
 {% raw %}
 The central streets of Rye have been lit for the festive season following the work of a dedicated volunteer team. The Christmas lights committee, made up of local business owners, mayors, and citizens, installed new lights in the town centre.
