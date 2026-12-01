@@ -10,7 +10,7 @@
   "since": "1992-01-23",
   "email": "cllr.kathryn.field@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/kathryn-field/",
-  "attendance_text": "24 of 27 meetings (89%)",
+  "attendance_text": "25 of 28 meetings (89%)",
   "committees": [
    {
     "id": "141",
@@ -50,8 +50,8 @@
    }
   ],
   "tally": {
-   "expected": 27,
-   "present": 24,
+   "expected": 28,
+   "present": 25,
    "apologies": 3,
    "absent": 0,
    "attended": 15,
@@ -75,6 +75,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-04",
     "items": [
@@ -997,7 +1014,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 15 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 28 meetings and attended 25 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 15 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",
@@ -1010,7 +1027,7 @@
   "since": "2026-05-07",
   "email": "cllr.martin.kenward@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/martin-kenward/",
-  "attendance_text": "3 of 3 meetings (100%)",
+  "attendance_text": "4 of 4 meetings (100%)",
   "committees": [
    {
     "id": "150",
@@ -1026,8 +1043,8 @@
    }
   ],
   "tally": {
-   "expected": 3,
-   "present": 3,
+   "expected": 4,
+   "present": 4,
    "apologies": 0,
    "absent": 0,
    "attended": 0,
@@ -1038,6 +1055,23 @@
   "rate": 100,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Chairman",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-27",
     "items": [
@@ -1165,7 +1199,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5298",
   "also": [],
   "ref_raw": "5298",
-  "summary": "Martin Kenward is a Reform UK councillor for Bexhill East on East Sussex County Council, a councillor since May 2026. Their posts: Chairman of the County Council. In the last 12 months they were expected at 3 meetings and attended 3 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Reform UK councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 2 committees and bodies, chairing Full Council and Regulatory Committee. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Martin Kenward is a Reform UK councillor for Bexhill East on East Sussex County Council, a councillor since May 2026. Their posts: Chairman of the County Council. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 2 committees and bodies, chairing Full Council and Regulatory Committee. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5294": {
   "name": "Donald Walmsley",
@@ -1178,7 +1212,7 @@
   "since": "2026-05-07",
   "email": "cllr.donald.walmsley@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/donald-walmsley/",
-  "attendance_text": "9 of 10 meetings (90%)",
+  "attendance_text": "10 of 12 meetings (83%)",
   "committees": [
    {
     "id": "284",
@@ -1218,18 +1252,54 @@
    }
   ],
   "tally": {
-   "expected": 10,
-   "present": 9,
-   "apologies": 0,
+   "expected": 12,
+   "present": 10,
+   "apologies": 1,
    "absent": 1,
    "attended": 12,
    "substitute": 0,
    "declarations": 0,
    "votes": 2
   },
-  "rate": 90,
+  "rate": 83,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Vice Chair",
+      "committee": "Place Scrutiny Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=516&MId=6827",
+      "business": [
+       "ESCC Strategic Asset Plan 2026-2029 and related Property service updates",
+       "Queensway Gateway Road - Post Project Appraisal",
+       "Scrutiny Review of the Household Waste Recycling Site booking system",
+       "Any other items previously notified under agenda item 4"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-26",
     "items": [
@@ -1717,7 +1787,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5294",
   "also": [],
   "ref_raw": "5294",
-  "summary": "Donald Walmsley is a Conservative councillor for Bexhill North on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 94% for its Conservative councillors here. They were recorded absent without apologies at 1. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Donald Walmsley is a Conservative councillor for Bexhill North on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 12 meetings and attended 10 (83%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting and were recorded absent without apologies at 1. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5310": {
   "name": "Victoria Carson",
@@ -1730,7 +1800,7 @@
   "since": "2026-05-07",
   "email": "cllr.victoria.carson@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/victoria-carson/",
-  "attendance_text": "7 of 8 meetings (88%)",
+  "attendance_text": "8 of 9 meetings (89%)",
   "committees": [
    {
     "id": "133",
@@ -1764,8 +1834,8 @@
    }
   ],
   "tally": {
-   "expected": 8,
-   "present": 7,
+   "expected": 9,
+   "present": 8,
    "apologies": 1,
    "absent": 0,
    "attended": 4,
@@ -1773,7 +1843,7 @@
    "declarations": 0,
    "votes": 2
   },
-  "rate": 88,
+  "rate": 89,
   "upcoming": [
    {
     "day": "2026-12-08",
@@ -1789,6 +1859,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-23",
     "items": [
@@ -2092,7 +2179,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5310",
   "also": [],
   "ref_raw": "5310",
-  "summary": "Victoria Carson is a Reform UK councillor for Bexhill South on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Children and Families. In the last 12 months they were expected at 8 meetings and attended 7 (88%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Victoria Carson is a Reform UK councillor for Bexhill South on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Children and Families. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5307": {
   "name": "Pete Morley",
@@ -2105,7 +2192,7 @@
   "since": "2026-05-07",
   "email": "cllr.pete.morley@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/pete-morley/",
-  "attendance_text": "12 of 14 meetings (86%)",
+  "attendance_text": "13 of 15 meetings (87%)",
   "committees": [
    {
     "id": "133",
@@ -2139,16 +2226,16 @@
    }
   ],
   "tally": {
-   "expected": 14,
-   "present": 12,
+   "expected": 15,
+   "present": 13,
    "apologies": 2,
    "absent": 0,
    "attended": 2,
    "substitute": 0,
-   "declarations": 0,
+   "declarations": 1,
    "votes": 2
   },
-  "rate": 86,
+  "rate": 87,
   "upcoming": [
    {
     "day": "2026-12-08",
@@ -2171,6 +2258,23 @@
   ],
   "days": [
    {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
+   {
     "day": "2026-11-11",
     "items": [
      {
@@ -2178,7 +2282,7 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Sussex and Brighton Strategic Authority Board",
-      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7188",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7188&Ver=4",
       "business": [
        "Draft Prosperity Strategy, Policy Prospectus and consultation",
        "SBSA Investment Strategic Overview",
@@ -2189,6 +2293,12 @@
        "Constitution: Board Lead Member Positions and the Representatives Panel"
       ],
       "decided": []
+     },
+     {
+      "kind": "declaration",
+      "committee": "Sussex and Brighton Strategic Authority Board",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7188&Ver=4",
+      "text": "Councillor Morley declared an interest in Item 8 as a member of the East Sussex Fire Authority."
      }
     ]
    },
@@ -2551,7 +2661,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5307",
   "also": [],
   "ref_raw": "5307",
-  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 14 meetings and attended 12 (86%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 15 meetings and attended 13 (87%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5317": {
   "name": "Daniel Lach",
@@ -2564,7 +2674,7 @@
   "since": "2026-05-07",
   "email": "cllr.daniel.lach@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/daniel-lach/",
-  "attendance_text": "6 of 6 meetings (100%)",
+  "attendance_text": "7 of 7 meetings (100%)",
   "committees": [
    {
     "id": "150",
@@ -2580,8 +2690,8 @@
    }
   ],
   "tally": {
-   "expected": 6,
-   "present": 6,
+   "expected": 7,
+   "present": 7,
    "apologies": 0,
    "absent": 0,
    "attended": 2,
@@ -2599,6 +2709,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-03",
     "items": [
@@ -2811,7 +2938,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5317",
   "also": [],
   "ref_raw": "5317",
-  "summary": "Daniel Lach is a Reform UK councillor for Brede Valley and Marsham on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 6 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Reform UK councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Daniel Lach is a Reform UK councillor for Brede Valley and Marsham on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-2304": {
   "name": "Paul Redstone",
@@ -2824,7 +2951,7 @@
   "since": "2021-05-06",
   "email": "cllr.paul.redstone@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/paul-redstone/",
-  "attendance_text": "24 of 25 meetings (96%)",
+  "attendance_text": "25 of 26 meetings (96%)",
   "committees": [
    {
     "id": "285",
@@ -2864,8 +2991,8 @@
    }
   ],
   "tally": {
-   "expected": 25,
-   "present": 24,
+   "expected": 26,
+   "present": 25,
    "apologies": 1,
    "absent": 0,
    "attended": 20,
@@ -2889,6 +3016,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-26",
     "items": [
@@ -3890,7 +4034,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=2304",
   "also": [],
   "ref_raw": "2304",
-  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 25 meetings and attended 24 (96%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 94% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 26 meetings and attended 25 (96%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5312": {
   "name": "Mark Ashdown",
@@ -3903,7 +4047,7 @@
   "since": "2026-05-07",
   "email": "cllr.mark.ashdown@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/mark-ashdown/",
-  "attendance_text": "5 of 5 meetings (100%)",
+  "attendance_text": "7 of 7 meetings (100%)",
   "committees": [
    {
     "id": "150",
@@ -3919,8 +4063,8 @@
    }
   ],
   "tally": {
-   "expected": 5,
-   "present": 5,
+   "expected": 7,
+   "present": 7,
    "apologies": 0,
    "absent": 0,
    "attended": 3,
@@ -3931,6 +4075,42 @@
   "rate": 100,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Place Scrutiny Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=516&MId=6827",
+      "business": [
+       "ESCC Strategic Asset Plan 2026-2029 and related Property service updates",
+       "Queensway Gateway Road - Post Project Appraisal",
+       "Scrutiny Review of the Household Waste Recycling Site booking system",
+       "Any other items previously notified under agenda item 4"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-27",
     "items": [
@@ -4164,7 +4344,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5312",
   "also": [],
   "ref_raw": "5312",
-  "summary": "Mark Ashdown is a Reform UK councillor for Rother North West on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 5 meetings and attended 5 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Reform UK councillors here. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Mark Ashdown is a Reform UK councillor for Rother North West on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5308": {
   "name": "Daniel Bradley",
@@ -4177,7 +4357,7 @@
   "since": "2026-05-07",
   "email": "cllr.daniel.bradley@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/daniel-bradley/",
-  "attendance_text": "5 of 6 meetings (83%)",
+  "attendance_text": "6 of 7 meetings (86%)",
   "committees": [
    {
     "id": "150",
@@ -4187,8 +4367,8 @@
    }
   ],
   "tally": {
-   "expected": 6,
-   "present": 5,
+   "expected": 7,
+   "present": 6,
    "apologies": 1,
    "absent": 0,
    "attended": 1,
@@ -4196,7 +4376,7 @@
    "declarations": 1,
    "votes": 2
   },
-  "rate": 83,
+  "rate": 86,
   "upcoming": [
    {
     "day": "2026-12-17",
@@ -4206,6 +4386,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-10-13",
     "items": [
@@ -4390,7 +4587,7 @@
    }
   ],
   "ref_raw": "5308",
-  "summary": "Daniel Bradley is an Independent councillor for Rye and Eastern Rother on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 1 committee or body. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Daniel Bradley is an Independent councillor for Rye and Eastern Rother on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 1 committee or body. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "rdc-469": {
   "name": "Christine Bayliss",
@@ -5124,7 +5321,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=469",
   "also": [],
   "ref_raw": "469",
-  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
+  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
  },
  "rdc-1949": {
   "name": "Ruairi McCourt",
@@ -5740,7 +5937,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1949",
   "also": [],
   "ref_raw": "1949",
-  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 11 (55%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 11 (55%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-476": {
   "name": "Ashan Jeeawon",
@@ -7503,12 +7700,6 @@
   "rate": 100,
   "upcoming": [
    {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -8043,12 +8234,6 @@
   "rate": 90,
   "upcoming": [
    {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -8492,7 +8677,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1990",
   "also": [],
   "ref_raw": "1990",
-  "summary": "Mark Legg is a Labour councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 9 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Council. They declared an interest at 1 meeting."
+  "summary": "Mark Legg is a Labour councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 9 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Council. They declared an interest at 1 meeting."
  },
  "rdc-475": {
   "name": "Polly Gray",
@@ -8505,7 +8690,7 @@
   "since": "2023-05-09",
   "email": "cllr.polly.gray@rother.gov.uk",
   "url": "/representatives/rother-district/polly-gray/",
-  "attendance_text": "30 of 30 meetings (100%)",
+  "attendance_text": "31 of 31 meetings (100%)",
   "committees": [
    {
     "id": "259",
@@ -8575,8 +8760,8 @@
    }
   ],
   "tally": {
-   "expected": 30,
-   "present": 30,
+   "expected": 31,
+   "present": 31,
    "apologies": 0,
    "absent": 0,
    "attended": 1,
@@ -8593,12 +8778,6 @@
     "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=156&MId=1247"
    },
    {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -8606,6 +8785,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-26",
     "items": [
@@ -9368,7 +9568,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=475",
   "also": [],
   "ref_raw": "475",
-  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 30 meetings and attended 30 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 31 meetings and attended 31 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-130": {
   "name": "Charles Clark",
@@ -10532,7 +10732,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1960",
   "also": [],
   "ref_raw": "1960",
-  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-482": {
   "name": "Hazel Timpe",
@@ -11320,7 +11520,7 @@
   "since": "2023-05-09",
   "email": "cllr.terry.byrne@rother.gov.uk",
   "url": "/representatives/rother-district/terry-byrne/",
-  "attendance_text": "25 of 27 meetings (93%)",
+  "attendance_text": "26 of 28 meetings (93%)",
   "committees": [
    {
     "id": "320",
@@ -11360,8 +11560,8 @@
    }
   ],
   "tally": {
-   "expected": 27,
-   "present": 25,
+   "expected": 28,
+   "present": 26,
    "apologies": 2,
    "absent": 0,
    "attended": 1,
@@ -11372,12 +11572,6 @@
   "rate": 93,
   "upcoming": [
    {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -11385,6 +11579,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Vice-Chair",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -12092,7 +12307,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=470",
   "also": [],
   "ref_raw": "470",
-  "summary": "Terry Byrne is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 27 meetings and attended 25 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Standards Committee. They declared an interest at 7 meetings."
+  "summary": "Terry Byrne is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Standards Committee. They declared an interest at 7 meetings."
  },
  "rdc-1965": {
   "name": "Fazlul Chowdhury",
@@ -12105,7 +12320,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Fazlul.Chowdhury@rother.gov.uk",
   "url": "/representatives/rother-district/fazlul-chowdhury/",
-  "attendance_text": "27 of 32 meetings (84%)",
+  "attendance_text": "27 of 33 meetings (82%)",
   "committees": [
    {
     "id": "320",
@@ -12139,23 +12354,17 @@
    }
   ],
   "tally": {
-   "expected": 32,
+   "expected": 33,
    "present": 27,
-   "apologies": 4,
+   "apologies": 5,
    "absent": 1,
    "attended": 0,
    "substitute": 1,
    "declarations": 1,
    "votes": 0
   },
-  "rate": 84,
+  "rate": 82,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -12164,6 +12373,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -12950,7 +13180,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1965",
   "also": [],
   "ref_raw": "1965",
-  "summary": "Fazlul Chowdhury is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 32 meetings and attended 27 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 4 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Fazlul Chowdhury is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 33 meetings and attended 27 (82%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 5 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-472": {
   "name": "Sam Coleman",
@@ -13216,7 +13446,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=472",
   "also": [],
   "ref_raw": "472",
-  "summary": "Sam Coleman is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 7 meetings and attended 4 (57%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
+  "summary": "Sam Coleman is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 7 meetings and attended 4 (57%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
  },
  "rdc-1778": {
   "name": "Connor Winter",
@@ -13229,7 +13459,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Connor.Winter@rother.gov.uk",
   "url": "/representatives/rother-district/connor-winter/",
-  "attendance_text": "7 of 14 meetings (50%)",
+  "attendance_text": "7 of 15 meetings (47%)",
   "committees": [
    {
     "id": "320",
@@ -13257,16 +13487,16 @@
    }
   ],
   "tally": {
-   "expected": 14,
+   "expected": 15,
    "present": 7,
-   "apologies": 6,
+   "apologies": 7,
    "absent": 1,
    "attended": 2,
    "substitute": 0,
    "declarations": 1,
    "votes": 0
   },
-  "rate": 50,
+  "rate": 47,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -13276,6 +13506,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-09",
     "items": [
@@ -13680,7 +13931,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1778",
   "also": [],
   "ref_raw": "1778",
-  "summary": "Connor Winter is a Conservative councillor for Bexhill St Marks on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 14 meetings and attended 7 (50%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 6 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Connor Winter is a Conservative councillor for Bexhill St Marks on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 7 (47%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-1756": {
   "name": "Jimmy Stanger",
@@ -13743,12 +13994,6 @@
     "time": "10.00 am",
     "committee": "Licensing and General Purposes Committee - Taxi and Private Hire Licensing Panel",
     "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=156&MId=1247"
-   },
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
    },
    {
     "day": "2026-12-14",
@@ -15050,7 +15295,7 @@
   "since": "2023-05-09",
   "email": "cllr.richard.thomas@rother.gov.uk",
   "url": "/representatives/rother-district/richard-thomas/",
-  "attendance_text": "17 of 20 meetings (85%)",
+  "attendance_text": "18 of 21 meetings (86%)",
   "committees": [
    {
     "id": "136",
@@ -15084,8 +15329,8 @@
    }
   ],
   "tally": {
-   "expected": 20,
-   "present": 17,
+   "expected": 21,
+   "present": 18,
    "apologies": 3,
    "absent": 0,
    "attended": 5,
@@ -15093,7 +15338,7 @@
    "declarations": 13,
    "votes": 0
   },
-  "rate": 85,
+  "rate": 86,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -15103,6 +15348,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-18",
     "items": [
@@ -15781,7 +16047,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=481",
   "also": [],
   "ref_raw": "481",
-  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
+  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
  },
  "rdc-1850": {
   "name": "Neil Gordon",
@@ -16163,7 +16429,7 @@
   "since": "2023-05-09",
   "email": "cllr.john.barnes@rother.gov.uk",
   "url": "/representatives/rother-district/john-barnes/",
-  "attendance_text": "20 of 21 meetings (95%)",
+  "attendance_text": "21 of 22 meetings (95%)",
   "committees": [
    {
     "id": "259",
@@ -16203,8 +16469,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 20,
+   "expected": 22,
+   "present": 21,
    "apologies": 1,
    "absent": 0,
    "attended": 13,
@@ -16215,12 +16481,6 @@
   "rate": 95,
   "upcoming": [
    {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -16228,6 +16488,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Chair",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-18",
     "items": [
@@ -17142,7 +17423,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=116",
   "also": [],
   "ref_raw": "116",
-  "summary": "John Barnes (MBE) is a Conservative councillor for Burwash & the Weald on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 20 (95%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Audit Committee. They declared an interest at 3 meetings."
+  "summary": "John Barnes (MBE) is a Conservative councillor for Burwash & the Weald on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 21 (95%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Audit Committee. They declared an interest at 3 meetings."
  },
  "rdc-134": {
   "name": "Mrs Eleanor Kirby-Green",
@@ -18285,7 +18566,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2227",
   "also": [],
   "ref_raw": "2227",
-  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
+  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
  },
  "rdc-654": {
   "name": "Lizzie Hacking",
@@ -19223,12 +19504,6 @@
   },
   "rate": 96,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -21011,7 +21286,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1979",
   "also": [],
   "ref_raw": "1979",
-  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 21 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 21 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "rdc-136": {
   "name": "Kathryn Field",
@@ -21652,7 +21927,7 @@
    }
   ],
   "ref_raw": "136",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 16 (89%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 7 meetings."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 16 (89%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 7 meetings."
  },
  "rdc-1741": {
   "name": "Sue Burton",
@@ -22217,7 +22492,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Tony.Biggs@rother.gov.uk",
   "url": "/representatives/rother-district/tony-biggs/",
-  "attendance_text": "19 of 21 meetings (90%)",
+  "attendance_text": "20 of 22 meetings (91%)",
   "committees": [
    {
     "id": "136",
@@ -22263,8 +22538,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 19,
+   "expected": 22,
+   "present": 20,
    "apologies": 2,
    "absent": 0,
    "attended": 8,
@@ -22272,7 +22547,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 90,
+  "rate": 91,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -22282,6 +22557,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -22987,7 +23283,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1991",
   "also": [],
   "ref_raw": "1991",
-  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
+  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
  },
  "rdc-137": {
   "name": "Tony Ganly",
@@ -24091,7 +24387,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=112",
   "also": [],
   "ref_raw": "112",
-  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-1982": {
   "name": "Cheryl Creaser",
@@ -24131,12 +24427,6 @@
   },
   "rate": 81,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -24859,7 +25149,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Beverley.Coupar@rother.gov.uk",
   "url": "/representatives/rother-district/beverley-coupar/",
-  "attendance_text": "8 of 20 meetings (40%)",
+  "attendance_text": "8 of 21 meetings (38%)",
   "committees": [
    {
     "id": "320",
@@ -24911,23 +25201,17 @@
    }
   ],
   "tally": {
-   "expected": 20,
+   "expected": 21,
    "present": 8,
-   "apologies": 11,
+   "apologies": 12,
    "absent": 1,
    "attended": 3,
    "substitute": 0,
    "declarations": 4,
    "votes": 0
   },
-  "rate": 40,
+  "rate": 38,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -24936,6 +25220,27 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-11-30",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Committee Member",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "business": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-12",
     "items": [
@@ -25523,7 +25828,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1722",
   "also": [],
   "ref_raw": "1722",
-  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 8 (40%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 11 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 8 (38%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 12 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-139": {
   "name": "Carl Maynard",
@@ -26026,12 +26331,6 @@
   },
   "rate": 84,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -26650,7 +26949,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=471",
   "also": [],
   "ref_raw": "471",
-  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-479": {
   "name": "Andrew Mier",
@@ -26708,12 +27007,6 @@
   },
   "rate": 85,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
@@ -27382,7 +27675,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=479",
   "also": [],
   "ref_raw": "479",
-  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-1987": {
   "name": "Tim Grohne",
@@ -27428,12 +27721,6 @@
   },
   "rate": 87,
   "upcoming": [
-   {
-    "day": "2026-12-10",
-    "time": "9.30 am",
-    "committee": "Planning Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=135&MId=1192"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
