@@ -39,8 +39,8 @@ image:
     h: 896
   share:
     url: /assets/media/story/70/share.jpg
-  color: '#727777'
-  alt: Police car parked on wet street at dusk
+  color: '#646666'
+  alt: Police car parked on quiet street at dusk
   artist: AI-generated illustration
   match: ai
   ai: true
