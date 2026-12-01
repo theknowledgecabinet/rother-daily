@@ -63,6 +63,9 @@ image:
   default: false
 checked: '2026-11-29T11:06:48+00:00'
 related:
+- url: /2026/12/01/hastings-and-rye-mp-leads-campaign-for-3g-football-pitches/
+  title: Hastings and Rye MP leads campaign for 3G football pitches
+  day: '2026-12-01'
 - url: /2026/11/23/political-accountability-dollimore-backs-visitor-levy-and-immigration/
   title: 'Political accountability: Dollimore backs Visitor Levy and Immigration Bill in Commons'
   day: '2026-11-23'
