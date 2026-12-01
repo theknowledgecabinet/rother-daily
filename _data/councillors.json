@@ -62,12 +62,6 @@
   "rate": 89,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
-   {
     "day": "2026-12-03",
     "time": "2.00 pm",
     "committee": "SBSA - Overview and Scrutiny Committee",
@@ -1042,14 +1036,7 @@
    "votes": 2
   },
   "rate": 100,
-  "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   }
-  ],
+  "upcoming": [],
   "days": [
    {
     "day": "2026-11-27",
@@ -1241,14 +1228,7 @@
    "votes": 2
   },
   "rate": 90,
-  "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   }
-  ],
+  "upcoming": [],
   "days": [
    {
     "day": "2026-11-26",
@@ -1796,12 +1776,6 @@
   "rate": 88,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
-   {
     "day": "2026-12-08",
     "time": "10.00 am",
     "committee": "Cabinet",
@@ -2176,12 +2150,6 @@
   },
   "rate": 86,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
    {
     "day": "2026-12-08",
     "time": "10.00 am",
@@ -2624,12 +2592,6 @@
   "rate": 100,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
-   {
     "day": "2026-12-08",
     "time": "10.30 am",
     "committee": "Governance Committee",
@@ -2913,12 +2875,6 @@
   },
   "rate": 96,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
    {
     "day": "2026-12-08",
     "time": "10.30 am",
@@ -3973,14 +3929,7 @@
    "votes": 2
   },
   "rate": 100,
-  "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   }
-  ],
+  "upcoming": [],
   "days": [
    {
     "day": "2026-11-27",
@@ -4250,12 +4199,6 @@
   "rate": 83,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Full Council",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775"
-   },
-   {
     "day": "2026-12-17",
     "time": "2.15 pm",
     "committee": "Lead Member for Children and Families",
@@ -4511,12 +4454,6 @@
   },
   "rate": 90,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
    {
     "day": "2026-12-07",
     "time": "6.30 pm",
@@ -7566,12 +7503,6 @@
   "rate": 100,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-10",
     "time": "9.30 am",
     "committee": "Planning Committee",
@@ -8111,12 +8042,6 @@
   },
   "rate": 90,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
    {
     "day": "2026-12-10",
     "time": "9.30 am",
@@ -8661,18 +8586,6 @@
   },
   "rate": 100,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Licensing and General Purposes Committee - General Licensing Panel",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248"
-   },
-   {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
    {
     "day": "2026-12-07",
     "time": "10.00 am",
@@ -9932,12 +9845,6 @@
   },
   "rate": 88,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Licensing and General Purposes Committee - General Licensing Panel",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248"
-   },
    {
     "day": "2026-12-07",
     "time": "6.30 pm",
@@ -11465,12 +11372,6 @@
   "rate": 93,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-10",
     "time": "9.30 am",
     "committee": "Planning Committee",
@@ -12249,12 +12150,6 @@
   },
   "rate": 84,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
    {
     "day": "2026-12-10",
     "time": "9.30 am",
@@ -17312,12 +17207,6 @@
   "rate": 100,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -19967,12 +19856,6 @@
   "rate": 93,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-07",
     "time": "6.30 pm",
     "committee": "Cabinet",
@@ -21181,12 +21064,6 @@
   "rate": 89,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -21828,12 +21705,6 @@
   "rate": 93,
   "upcoming": [
    {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
-   {
     "day": "2026-12-14",
     "time": "6.30 pm",
     "committee": "Council",
@@ -22403,18 +22274,6 @@
   },
   "rate": 90,
   "upcoming": [
-   {
-    "day": "2026-12-01",
-    "time": "10.00 am",
-    "committee": "Licensing and General Purposes Committee - General Licensing Panel",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248"
-   },
-   {
-    "day": "2026-12-01",
-    "time": "3.30 pm",
-    "committee": "Standards Committee",
-    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199"
-   },
    {
     "day": "2026-12-14",
     "time": "6.30 pm",
