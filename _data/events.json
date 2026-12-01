@@ -77,6 +77,28 @@
   "when": "Wed 2 Dec"
  },
  {
+  "starts": "2026-12-02",
+  "ends": null,
+  "title": "Bexhill Primary Schools’ Christmas Concert",
+  "time": "5.30pm and 7.30pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/bexhill-primary-schools-christmas-concert-4/",
+  "summary": "Bexhill Primary Schools present a Christmas Showcase featuring carols, songs and contemporary Christmas music. Tickets are £8.50, with £4.50 for children.",
+  "when": "Wed 2 Dec"
+ },
+ {
+  "starts": "2026-12-02",
+  "ends": null,
+  "title": "Open Mic Night",
+  "time": "8:30pm",
+  "venue": "The Queen's Head Inn, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/open-mic-night-3/",
+  "summary": "Hosted by Jacob Willoughby and Cal Roberts, this event offers a chance to show off your stuff as open mics return to Rye.",
+  "when": "Wed 2 Dec"
+ },
+ {
   "starts": "2026-12-03",
   "ends": null,
   "title": "Pet a puppy",
@@ -184,6 +206,39 @@
   "places": "Rother villages",
   "url": "https://tourist.org.uk/east-sussex/little-common/events/festivals-and-carnivals/christmas-in-little-common/",
   "summary": "A festive community event featuring Santa's grotto, crafts, market stalls, live music and a laser lights show. The lights switch-on takes place at 5:30pm.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Crafted Christmas Makers Market",
+  "time": "10am",
+  "venue": "Crafted, Battle",
+  "places": "Battle",
+  "url": "https://www.visit1066country.com/whats-on/crafted-christmas-makers-market-p2990661",
+  "summary": "A curated makers market featuring craft demonstrations, workshops, live music and seasonal food and drink, set in the woodland and grounds of Crafted.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Christmas Wreath Making Workshop at Merriments",
+  "time": "9am–12pm",
+  "venue": "Merriments Cafe and Gardens, Hurst Green",
+  "places": "Rother villages",
+  "url": "https://www.visit1066country.com/whats-on/christmas-wreath-making-workshop-at-merriments-p2990651",
+  "summary": "A relaxed three-hour workshop led by an experienced florist to guide you through creating your own Christmas wreath to take home.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "First Foodie Sunday Market",
+  "time": "10am",
+  "venue": "Battle",
+  "places": "Battle",
+  "url": "https://battletowncouncil.gov.uk/ebulletin/christmas-events-in-battle",
+  "summary": "The first Foodie Sunday Market takes place in Battle at 10am.",
   "when": "Sun 6 Dec"
  }
 ]
