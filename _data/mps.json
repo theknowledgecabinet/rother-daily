@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "30 votes, 10 votes missed, 29 contributions, 3 written questions, 6 answers received",
+  "last30_text": "33 votes, 10 votes missed, 29 contributions, 3 written questions, 6 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,9 +34,9 @@
     ]
    }
   ],
-  "checked": "2026-12-01T15:40:15+00:00",
+  "checked": "2026-12-01T18:43:00+00:00",
   "last30": {
-   "vote": 30,
+   "vote": 33,
    "speech": 29,
    "question": 3,
    "answer": 6,
@@ -49,6 +49,66 @@
    {
     "day": "2026-12-01",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: Clause 83 Stand part",
+      "url": "https://votes.parliament.uk/votes/commons/division/2506",
+      "line": "Vote: Finance Bill Committee: Clause 83 Stand part: voted No; passed 295 to 170.",
+      "how": "No",
+      "teller": false,
+      "result": "passed",
+      "ayes": 295,
+      "noes": 170,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: New Clause 8",
+      "url": "https://votes.parliament.uk/votes/commons/division/2507",
+      "line": "Vote: Finance Bill Committee: New Clause 8: voted Aye; defeated 104 to 299.",
+      "how": "Aye",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 104,
+      "noes": 299,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: Clause 98 stand part",
+      "url": "https://votes.parliament.uk/votes/commons/division/2508",
+      "line": "Vote: Finance Bill Committee: Clause 98 stand part: voted No; passed 299 to 144.",
+      "how": "No",
+      "teller": false,
+      "result": "passed",
+      "ayes": 299,
+      "noes": 144,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
@@ -2327,7 +2387,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 40 Commons votes recorded since 3 November 2026, they voted in 30 (75%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 11 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 24 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 22 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 43 Commons votes recorded since 3 November 2026, they voted in 33 (77%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 11 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 27 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 25 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2340,7 +2400,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "33 votes, 7 votes missed, 3 contributions, 3 written questions, 3 answers received",
+  "last30_text": "36 votes, 7 votes missed, 3 contributions, 3 written questions, 3 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2405,9 +2465,9 @@
     ]
    }
   ],
-  "checked": "2026-12-01T15:40:19+00:00",
+  "checked": "2026-12-01T18:43:04+00:00",
   "last30": {
-   "vote": 33,
+   "vote": 36,
    "speech": 3,
    "question": 3,
    "answer": 3,
@@ -2420,6 +2480,66 @@
    {
     "day": "2026-12-01",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: Clause 83 Stand part",
+      "url": "https://votes.parliament.uk/votes/commons/division/2506",
+      "line": "Vote: Finance Bill Committee: Clause 83 Stand part: voted Aye; passed 295 to 170.",
+      "how": "Aye",
+      "teller": false,
+      "result": "passed",
+      "ayes": 295,
+      "noes": 170,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: New Clause 8",
+      "url": "https://votes.parliament.uk/votes/commons/division/2507",
+      "line": "Vote: Finance Bill Committee: New Clause 8: voted No; defeated 104 to 299.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 104,
+      "noes": 299,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Finance Bill Committee: Clause 98 stand part",
+      "url": "https://votes.parliament.uk/votes/commons/division/2508",
+      "line": "Vote: Finance Bill Committee: Clause 98 stand part: voted Aye; passed 299 to 144.",
+      "how": "Aye",
+      "teller": false,
+      "result": "passed",
+      "ayes": 299,
+      "noes": 144,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
@@ -3718,6 +3838,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 40 Commons votes recorded since 3 November 2026, they voted in 33 (82%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 6 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 24 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 22 times."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 43 Commons votes recorded since 3 November 2026, they voted in 36 (84%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 6 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 27 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 25 times."
  }
 }
