@@ -62,9 +62,9 @@ related:
 - url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
   title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
   day: '2026-11-24'
-- url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
-  title: Bexhill councillors debate High Street Rental Auction plans
-  day: '2026-11-26'
+- url: /2026/12/01/two-arrested-on-suspicion-of-shoplifting-in-bexhill/
+  title: Two arrested on suspicion of shoplifting in Bexhill
+  day: '2026-12-01'
 ---
 {% raw %}
 Shops in St Leonards Road and the lower end of Sea Road in Bexhill stayed open until 7pm last Friday, 20 November, for a late-night shopping event. The initiative aimed to bring Christmas cheer to residents and visitors.

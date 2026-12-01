@@ -61,6 +61,9 @@ related:
 - url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
   title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
   day: '2026-11-24'
+- url: /2026/12/01/bexhill-rotary-club-hosts-party-for-over-70-senior-citizens/
+  title: Bexhill Rotary Club hosts party for over 70 senior citizens
+  day: '2026-12-01'
 ---
 {% raw %}
 Bexhill Fire Station opened its doors to the community for a family-friendly Winter Wonderland event over the weekend of November 28 and 29. Families visited to meet Santa in his Grotto, explore the station, and interact with local firefighters. The event also featured various attractions, food, and entertainment.

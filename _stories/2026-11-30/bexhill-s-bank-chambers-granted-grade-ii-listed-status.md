@@ -57,6 +57,9 @@ image:
   default: false
 checked: '2026-11-30T19:07:06+00:00'
 related:
+- url: /2026/12/01/bexhill-s-albatross-rafa-club-shortlisted-for-camra-club-of-the-year/
+  title: Bexhill's Albatross RAFA Club shortlisted for CAMRA Club of the Year
+  day: '2026-12-01'
 - url: /2026/11/27/bexhill-community-hub-opening-date-revealed/
   title: Bexhill community hub opening date revealed
   day: '2026-11-27'

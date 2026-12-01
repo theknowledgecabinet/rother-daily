@@ -64,6 +64,9 @@ related:
 - url: /2026/11/23/political-accountability-mp-raises-beckley-school-pe-funding-concerns/
   title: 'Political accountability: MP raises Beckley school PE funding concerns in Commons'
   day: '2026-11-23'
+- url: /2026/12/01/bexhill-and-battle-mp-urges-residents-to-shop-local-for-christmas/
+  title: Bexhill and Battle MP urges residents to shop local for Christmas
+  day: '2026-12-01'
 ---
 {% raw %}
 Dr Kieran Mullan, the MP, has launched a survey to gather evidence of poor postal services in the constituency. He said he has received numerous complaints from residents in Bexhill, Pevensey and Robertsbridge about unacceptable delays, damaged post and missing items.

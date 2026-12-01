@@ -62,9 +62,9 @@ related:
 - url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
   title: Bexhill councillors debate High Street Rental Auction plans
   day: '2026-11-26'
-- url: /2026/11/30/bexhill-s-bank-chambers-granted-grade-ii-listed-status/
-  title: Bexhill's Bank Chambers granted Grade II listed status
-  day: '2026-11-30'
+- url: /2026/12/01/bexhill-rotary-club-hosts-party-for-over-70-senior-citizens/
+  title: Bexhill Rotary Club hosts party for over 70 senior citizens
+  day: '2026-12-01'
 ---
 {% raw %}
 A date has been announced for when a new community hub in Bexhill town centre is expected to open. Work has started on the building, located at 34 Devonshire Road, where scaffolding has appeared outside the premises. More than £519,000 has been allocated to support the creation of the hub at the former Edinburgh Woollen Mill building.
