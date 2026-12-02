@@ -68,9 +68,9 @@ related:
 - url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
   title: East Sussex council to re-house Old Hastings House residents
   day: '2026-11-27'
-- url: /2026/11/24/county-leader-criticises-government-reorganisation-plan/
-  title: County leader criticises government reorganisation plan
-  day: '2026-11-24'
+- url: /2026/12/02/cabinet-to-vote-on-500k-winter-road-maintenance-fund/
+  title: Cabinet to vote on £500k winter road maintenance fund
+  day: '2026-12-02'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/east-sussex-county/

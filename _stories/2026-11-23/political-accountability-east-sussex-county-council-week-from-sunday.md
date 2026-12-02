@@ -74,12 +74,12 @@ related:
 - url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
   title: 'Political accountability: Council approves new payment model for care homes'
   day: '2026-11-29'
+- url: /2026/12/02/cabinet-to-vote-on-500k-winter-road-maintenance-fund/
+  title: Cabinet to vote on £500k winter road maintenance fund
+  day: '2026-12-02'
 - url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
   title: East Sussex council to re-house Old Hastings House residents
   day: '2026-11-27'
-- url: /2026/11/24/county-leader-criticises-government-reorganisation-plan/
-  title: County leader criticises government reorganisation plan
-  day: '2026-11-24'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/east-sussex-county/

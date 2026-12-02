@@ -58,6 +58,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-23T19:11:53+00:00'
+related:
+- url: /2026/12/02/bexhill-christmas-lights-switch-on-closes-western-road/
+  title: Bexhill Christmas lights switch-on closes Western Road
+  day: '2026-12-02'
 ---
 {% raw %}
 A two-vehicle collision involving a motorcycle and a car occurred just before 7.40am on Monday, 23 November, on the A259 between Eastbourne and Bexhill.
