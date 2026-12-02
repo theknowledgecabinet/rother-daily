@@ -5321,7 +5321,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=469",
   "also": [],
   "ref_raw": "469",
-  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
+  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
  },
  "rdc-1949": {
   "name": "Ruairi McCourt",
@@ -5937,7 +5937,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1949",
   "also": [],
   "ref_raw": "1949",
-  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 11 (55%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 11 (55%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-476": {
   "name": "Ashan Jeeawon",
@@ -6474,7 +6474,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=476",
   "also": [],
   "ref_raw": "476",
-  "summary": "Ashan Jeeawon is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 12 (67%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 6 meetings. They sit on 4 committees and bodies."
+  "summary": "Ashan Jeeawon is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 12 (67%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They sent apologies for 6 meetings. They sit on 4 committees and bodies."
  },
  "rdc-117": {
   "name": "Doug Oliver",
@@ -7253,7 +7253,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=117",
   "also": [],
   "ref_raw": "117",
-  "summary": "Doug Oliver is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 22 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Human Resources Committee and Shareholder Executive Committee (Sub-Committee of Cabinet)."
+  "summary": "Doug Oliver is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 22 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Human Resources Committee and Shareholder Executive Committee (Sub-Committee of Cabinet)."
  },
  "rdc-1957": {
   "name": "Andrew Hayward",
@@ -7266,7 +7266,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Andrew.Hayward@rother.gov.uk",
   "url": "/representatives/rother-district/andrew-hayward/",
-  "attendance_text": "9 of 11 meetings (82%)",
+  "attendance_text": "8 of 10 meetings (80%)",
   "committees": [
    {
     "id": "136",
@@ -7306,8 +7306,8 @@
    }
   ],
   "tally": {
-   "expected": 11,
-   "present": 9,
+   "expected": 10,
+   "present": 8,
    "apologies": 1,
    "absent": 1,
    "attended": 1,
@@ -7315,7 +7315,7 @@
    "declarations": 1,
    "votes": 0
   },
-  "rate": 82,
+  "rate": 80,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -7617,28 +7617,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1957",
@@ -7647,7 +7625,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1957",
   "also": [],
   "ref_raw": "1957",
-  "summary": "Andrew Hayward is a Rother Association of Independent Councillors councillor for Bexhill Kewhurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 11 meetings and attended 9 (82%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 1 meeting and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Andrew Hayward is a Rother Association of Independent Councillors councillor for Bexhill Kewhurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 10 meetings and attended 8 (80%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They sent apologies for 1 meeting and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-461": {
   "name": "Brian Drayson",
@@ -8163,7 +8141,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=461",
   "also": [],
   "ref_raw": "461",
-  "summary": "Brian Drayson is a Rother Association of Independent Councillors councillor for Bexhill Kewhurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 15 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Audit and Standards Committee and Planning Committee. They declared an interest at 3 meetings."
+  "summary": "Brian Drayson is a Rother Association of Independent Councillors councillor for Bexhill Kewhurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 15 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Audit and Standards Committee and Planning Committee. They declared an interest at 3 meetings."
  },
  "rdc-1990": {
   "name": "Mark Legg",
@@ -8677,7 +8655,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1990",
   "also": [],
   "ref_raw": "1990",
-  "summary": "Mark Legg is a Labour councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 9 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Council. They declared an interest at 1 meeting."
+  "summary": "Mark Legg is a Labour councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 9 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Council. They declared an interest at 1 meeting."
  },
  "rdc-475": {
   "name": "Polly Gray",
@@ -10732,7 +10710,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1960",
   "also": [],
   "ref_raw": "1960",
-  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-482": {
   "name": "Hazel Timpe",
@@ -11507,7 +11485,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=482",
   "also": [],
   "ref_raw": "482",
-  "summary": "Hazel Timpe is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies. They declared an interest at 12 meetings."
+  "summary": "Hazel Timpe is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies. They declared an interest at 12 meetings."
  },
  "rdc-470": {
   "name": "Terry Byrne",
@@ -11520,7 +11498,7 @@
   "since": "2023-05-09",
   "email": "cllr.terry.byrne@rother.gov.uk",
   "url": "/representatives/rother-district/terry-byrne/",
-  "attendance_text": "26 of 28 meetings (93%)",
+  "attendance_text": "25 of 27 meetings (93%)",
   "committees": [
    {
     "id": "320",
@@ -11560,8 +11538,8 @@
    }
   ],
   "tally": {
-   "expected": 28,
-   "present": 26,
+   "expected": 27,
+   "present": 25,
    "apologies": 2,
    "absent": 0,
    "attended": 1,
@@ -12277,28 +12255,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=470",
@@ -12307,7 +12263,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=470",
   "also": [],
   "ref_raw": "470",
-  "summary": "Terry Byrne is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Standards Committee. They declared an interest at 7 meetings."
+  "summary": "Terry Byrne is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 27 meetings and attended 25 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 88% for its Rother Association of Independent Councillors councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Standards Committee. They declared an interest at 7 meetings."
  },
  "rdc-1965": {
   "name": "Fazlul Chowdhury",
@@ -12320,7 +12276,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Fazlul.Chowdhury@rother.gov.uk",
   "url": "/representatives/rother-district/fazlul-chowdhury/",
-  "attendance_text": "27 of 33 meetings (82%)",
+  "attendance_text": "27 of 32 meetings (84%)",
   "committees": [
    {
     "id": "320",
@@ -12354,16 +12310,16 @@
    }
   ],
   "tally": {
-   "expected": 33,
+   "expected": 32,
    "present": 27,
-   "apologies": 5,
+   "apologies": 4,
    "absent": 1,
    "attended": 0,
    "substitute": 1,
    "declarations": 1,
    "votes": 0
   },
-  "rate": 82,
+  "rate": 84,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -13150,28 +13106,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1965",
@@ -13180,7 +13114,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1965",
   "also": [],
   "ref_raw": "1965",
-  "summary": "Fazlul Chowdhury is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 33 meetings and attended 27 (82%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 5 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Fazlul Chowdhury is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 32 meetings and attended 27 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 4 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-472": {
   "name": "Sam Coleman",
@@ -13446,7 +13380,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=472",
   "also": [],
   "ref_raw": "472",
-  "summary": "Sam Coleman is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 7 meetings and attended 4 (57%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
+  "summary": "Sam Coleman is a Labour councillor for Bexhill Sidley on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 7 meetings and attended 4 (57%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
  },
  "rdc-1778": {
   "name": "Connor Winter",
@@ -15295,7 +15229,7 @@
   "since": "2023-05-09",
   "email": "cllr.richard.thomas@rother.gov.uk",
   "url": "/representatives/rother-district/richard-thomas/",
-  "attendance_text": "18 of 21 meetings (86%)",
+  "attendance_text": "17 of 20 meetings (85%)",
   "committees": [
    {
     "id": "136",
@@ -15329,16 +15263,16 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 18,
+   "expected": 20,
+   "present": 17,
    "apologies": 3,
    "absent": 0,
    "attended": 5,
    "substitute": 0,
-   "declarations": 13,
+   "declarations": 12,
    "votes": 0
   },
-  "rate": 86,
+  "rate": 85,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -16011,34 +15945,6 @@
       "text": "Thomas Agenda Item 7 – Other Registerable Interests as Chair of Rother DC Housing Company Ltd."
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Vice-Chair",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     },
-     {
-      "kind": "declaration",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "text": "Thomas Agenda Items 5 and 6 – Other Registerable Interest as Chair of Rother DC Housing Company Ltd."
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=481",
@@ -16047,7 +15953,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=481",
   "also": [],
   "ref_raw": "481",
-  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
+  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 12 meetings."
  },
  "rdc-1850": {
   "name": "Neil Gordon",
@@ -16429,7 +16335,7 @@
   "since": "2023-05-09",
   "email": "cllr.john.barnes@rother.gov.uk",
   "url": "/representatives/rother-district/john-barnes/",
-  "attendance_text": "21 of 22 meetings (95%)",
+  "attendance_text": "20 of 21 meetings (95%)",
   "committees": [
    {
     "id": "259",
@@ -16469,8 +16375,8 @@
    }
   ],
   "tally": {
-   "expected": 22,
-   "present": 21,
+   "expected": 21,
+   "present": 20,
    "apologies": 1,
    "absent": 0,
    "attended": 13,
@@ -17393,28 +17299,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Chair",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=116",
@@ -17423,7 +17307,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=116",
   "also": [],
   "ref_raw": "116",
-  "summary": "John Barnes (MBE) is a Conservative councillor for Burwash & the Weald on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 21 (95%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Audit Committee. They declared an interest at 3 meetings."
+  "summary": "John Barnes (MBE) is a Conservative councillor for Burwash & the Weald on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 20 (95%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Audit Committee. They declared an interest at 3 meetings."
  },
  "rdc-134": {
   "name": "Mrs Eleanor Kirby-Green",
@@ -18566,7 +18450,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2227",
   "also": [],
   "ref_raw": "2227",
-  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
+  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
  },
  "rdc-654": {
   "name": "Lizzie Hacking",
@@ -20123,7 +20007,7 @@
    "present": 26,
    "apologies": 2,
    "absent": 0,
-   "attended": 21,
+   "attended": 20,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
@@ -21256,28 +21140,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "attended",
-      "role": "Guest",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1979",
@@ -21286,7 +21148,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1979",
   "also": [],
   "ref_raw": "1979",
-  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 21 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "rdc-136": {
   "name": "Kathryn Field",
@@ -21927,7 +21789,7 @@
    }
   ],
   "ref_raw": "136",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 16 (89%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 7 meetings."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 16 (89%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 7 meetings."
  },
  "rdc-1741": {
   "name": "Sue Burton",
@@ -22492,7 +22354,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Tony.Biggs@rother.gov.uk",
   "url": "/representatives/rother-district/tony-biggs/",
-  "attendance_text": "20 of 22 meetings (91%)",
+  "attendance_text": "19 of 21 meetings (90%)",
   "committees": [
    {
     "id": "136",
@@ -22538,8 +22400,8 @@
    }
   ],
   "tally": {
-   "expected": 22,
-   "present": 20,
+   "expected": 21,
+   "present": 19,
    "apologies": 2,
    "absent": 0,
    "attended": 8,
@@ -22547,7 +22409,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 91,
+  "rate": 90,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -23253,28 +23115,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1991",
@@ -23283,7 +23123,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1991",
   "also": [],
   "ref_raw": "1991",
-  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
+  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
  },
  "rdc-137": {
   "name": "Tony Ganly",
@@ -24387,7 +24227,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=112",
   "also": [],
   "ref_raw": "112",
-  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-1982": {
   "name": "Cheryl Creaser",
@@ -25149,7 +24989,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Beverley.Coupar@rother.gov.uk",
   "url": "/representatives/rother-district/beverley-coupar/",
-  "attendance_text": "8 of 21 meetings (38%)",
+  "attendance_text": "8 of 20 meetings (40%)",
   "committees": [
    {
     "id": "320",
@@ -25201,16 +25041,16 @@
    }
   ],
   "tally": {
-   "expected": 21,
+   "expected": 20,
    "present": 8,
-   "apologies": 12,
+   "apologies": 11,
    "absent": 1,
    "attended": 3,
    "substitute": 0,
    "declarations": 4,
    "votes": 0
   },
-  "rate": 38,
+  "rate": 40,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -25798,28 +25638,6 @@
       "text": "Coupar Agenda Item 7 – Other Registerable Interest as an appointed Director of Rother DC Housing Company Ltd."
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1722",
@@ -25828,7 +25646,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1722",
   "also": [],
   "ref_raw": "1722",
-  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 8 (38%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 12 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 8 (40%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 11 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-139": {
   "name": "Carl Maynard",
@@ -26949,7 +26767,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=471",
   "also": [],
   "ref_raw": "471",
-  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-479": {
   "name": "Andrew Mier",
@@ -27000,7 +26818,7 @@
    "present": 11,
    "apologies": 2,
    "absent": 0,
-   "attended": 13,
+   "attended": 12,
    "substitute": 0,
    "declarations": 2,
    "votes": 0
@@ -27645,28 +27463,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "attended",
-      "role": "ex-officio",
-      "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1050&Ver=4",
-      "business": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ],
-      "decided": [
-       "External Auditors Annual Audit Report 2024/25",
-       "Risk Management Update",
-       "Internal Audit Report to 30 September 2025"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=479",
@@ -27675,7 +27471,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=479",
   "also": [],
   "ref_raw": "479",
-  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-1987": {
   "name": "Tim Grohne",
