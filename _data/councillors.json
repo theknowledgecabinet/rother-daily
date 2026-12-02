@@ -2245,7 +2245,7 @@
    },
    {
     "day": "2026-12-09",
-    "time": "",
+    "time": "10.00 am",
     "committee": "Sussex and Brighton Strategic Authority Board",
     "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7189"
    },
@@ -8668,7 +8668,7 @@
   "since": "2023-05-09",
   "email": "cllr.polly.gray@rother.gov.uk",
   "url": "/representatives/rother-district/polly-gray/",
-  "attendance_text": "31 of 31 meetings (100%)",
+  "attendance_text": "32 of 32 meetings (100%)",
   "committees": [
    {
     "id": "259",
@@ -8738,8 +8738,8 @@
    }
   ],
   "tally": {
-   "expected": 31,
-   "present": 31,
+   "expected": 32,
+   "present": 32,
    "apologies": 0,
    "absent": 0,
    "attended": 1,
@@ -8764,6 +8764,23 @@
   ],
   "days": [
    {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Licensing and General Purposes Committee - General Licensing Panel",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248",
+      "business": [
+       "Appointment of Chair",
+       "Application for a Premises Licence Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES"
+      ],
+      "decided": []
+     }
+    ]
+   },
+   {
     "day": "2026-11-30",
     "items": [
      {
@@ -8775,12 +8792,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -9546,7 +9570,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=475",
   "also": [],
   "ref_raw": "475",
-  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 31 meetings and attended 31 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 32 meetings and attended 32 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-130": {
   "name": "Charles Clark",
@@ -9960,7 +9984,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Gareth.Delany@rother.gov.uk",
   "url": "/representatives/rother-district/gareth-delany/",
-  "attendance_text": "22 of 25 meetings (88%)",
+  "attendance_text": "23 of 26 meetings (88%)",
   "committees": [
    {
     "id": "136",
@@ -10012,8 +10036,8 @@
    }
   ],
   "tally": {
-   "expected": 25,
-   "present": 22,
+   "expected": 26,
+   "present": 23,
    "apologies": 2,
    "absent": 1,
    "attended": 2,
@@ -10043,6 +10067,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Licensing and General Purposes Committee - General Licensing Panel",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248",
+      "business": [
+       "Appointment of Chair",
+       "Application for a Premises Licence Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-18",
     "items": [
@@ -10710,7 +10751,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1960",
   "also": [],
   "ref_raw": "1960",
-  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 26 meetings and attended 23 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 80% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-482": {
   "name": "Hazel Timpe",
@@ -11569,12 +11610,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -12341,12 +12389,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -13452,12 +13507,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -15216,7 +15278,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1972",
   "also": [],
   "ref_raw": "1972",
-  "summary": "Arren Rathbone Ariel is a Green Party councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 20 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Arren Rathbone Ariel is a Green Party councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 20 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-481": {
   "name": "Richard Thomas",
@@ -15294,12 +15356,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -16406,12 +16475,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -22341,7 +22417,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1741",
   "also": [],
   "ref_raw": "1741",
-  "summary": "Sue Burton is a Green Party councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 5 meetings."
+  "summary": "Sue Burton is a Green Party councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 5 meetings."
  },
  "rdc-1991": {
   "name": "Tony Biggs",
@@ -22354,7 +22430,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Tony.Biggs@rother.gov.uk",
   "url": "/representatives/rother-district/tony-biggs/",
-  "attendance_text": "19 of 21 meetings (90%)",
+  "attendance_text": "20 of 22 meetings (91%)",
   "committees": [
    {
     "id": "136",
@@ -22400,8 +22476,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 19,
+   "expected": 22,
+   "present": 20,
    "apologies": 2,
    "absent": 0,
    "attended": 8,
@@ -22409,7 +22485,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 90,
+  "rate": 91,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -22419,6 +22495,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Licensing and General Purposes Committee - General Licensing Panel",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248",
+      "business": [
+       "Appointment of Chair",
+       "Application for a Premises Licence Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-30",
     "items": [
@@ -22431,12 +22524,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
@@ -23123,7 +23223,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1991",
   "also": [],
   "ref_raw": "1991",
-  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
+  "summary": "Tony Biggs is a Conservative councillor for Northern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 85% for its Conservative councillors here. They sent apologies for 2 meetings. They also attended 8 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
  },
  "rdc-137": {
   "name": "Tony Ganly",
@@ -25072,12 +25172,19 @@
       "business": [
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
-       "Treasury Management Update - Quarter 1 2026/27 Update",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
        "Annual Governance Statement Mid-Year Update",
        "Scheme of Officer Delegations"
       ],
-      "decided": []
+      "decided": [
+       "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+       "Internal Audit Report to 30 September 2026",
+       "Treasury Management Update - Quarters 1 & 2 2026/27",
+       "Risk Management Update",
+       "Annual Governance Statement Mid-Year Update",
+       "Scheme of Officer Delegations"
+      ]
      }
     ]
    },
