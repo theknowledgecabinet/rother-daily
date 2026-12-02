@@ -1325,7 +1325,7 @@
    "constituency": "Bexhill and Battle",
    "url": "/representatives/bexhill-and-battle/mp/",
    "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-   "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 46 Commons votes recorded since 3 November 2026, they voted in 36 (78%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 11 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times.",
+   "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 46 Commons votes recorded since 3 November 2026, they voted in 36 (78%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times.",
    "since": "2026-11-03",
    "votes_total": 46,
    "votes_cast": 36,
@@ -1357,7 +1357,7 @@
      "count": 4
     }
    ],
-   "questions": 11,
+   "questions": 12,
    "answers": 11,
    "departments": [
     {
@@ -1369,15 +1369,15 @@
      "count": 3
     },
     {
+     "name": "Home Office",
+     "count": 2
+    },
+    {
      "name": "Department for Education",
      "count": 1
     },
     {
      "name": "Department for Energy Security and Net Zero",
-     "count": 1
-    },
-    {
-     "name": "Home Office",
      "count": 1
     },
     {
@@ -1394,7 +1394,7 @@
    "constituency": "Hastings and Rye",
    "url": "/representatives/hastings-and-rye/mp/",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 46 Commons votes recorded since 3 November 2026, they voted in 39 (85%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 6 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 30 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 28 times.",
+   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 46 Commons votes recorded since 3 November 2026, they voted in 39 (85%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 30 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 28 times.",
    "since": "2026-11-03",
    "votes_total": 46,
    "votes_cast": 39,
@@ -1426,7 +1426,7 @@
      "count": 1
     }
    ],
-   "questions": 6,
+   "questions": 8,
    "answers": 6,
    "departments": [
     {
@@ -1435,6 +1435,10 @@
     },
     {
      "name": "Department for Environment, Food and Rural Affairs",
+     "count": 2
+    },
+    {
+     "name": "Restoration and Renewal Client Board",
      "count": 2
     },
     {
