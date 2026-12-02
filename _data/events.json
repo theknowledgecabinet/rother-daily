@@ -121,6 +121,17 @@
   "when": "Thu 3 Dec"
  },
  {
+  "starts": "2026-12-03",
+  "ends": null,
+  "title": "Jason McNiff – Folk, Blues & Beyond",
+  "time": "7:00pm – 9:00pm",
+  "venue": "The Cove, Fairlight",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/fairlight/events/live-music/jason-mcniff-folk-blues-beyond/",
+  "summary": "Singer and songwriter Jason McNiff presents a show of folk, blues and beyond at The Cove. Entry is free with a hat, and great food is served.",
+  "when": "Thu 3 Dec"
+ },
+ {
   "starts": "2026-12-04",
   "ends": null,
   "title": "One Voice Festival of Singing",
@@ -143,6 +154,28 @@
   "when": "Fri 4 Dec"
  },
  {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Brede Farmers’ Market",
+  "time": "10:00am – 12:00pm",
+  "venue": "Brede Village Hall, Brede",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/brede/events/shopping-fairs-markets/brede-farmers-market/",
+  "summary": "A weekly market at Brede Village Hall offering fresh local produce, meats, fish and home cookery. Stalls also feature hand-crafted knitwear, fabrics, wooden crafts and homewares.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Rye Country Market",
+  "time": "10:00am – 11:30am",
+  "venue": "Rye Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-country-market/",
+  "summary": "A weekly market selling local produce including cakes, preserves, free range eggs, seasonal vegetables and fruit, unusual plants, and handmade crafts.",
+  "when": "Fri 4 Dec"
+ },
+ {
   "starts": "2026-12-05",
   "ends": null,
   "title": "Bexhill Lights Switch-On Christmas Market",
@@ -162,6 +195,17 @@
   "places": "Bexhill",
   "url": "https://www.dlwp.com/event/step-into-christmas/",
   "summary": "A Christmas concert featuring a live band, festive visuals and classic songs. The show is suitable for all ages, with under 14s accompanied by an adult.",
+  "when": "Sat 5 Dec"
+ },
+ {
+  "starts": "2026-12-05",
+  "ends": null,
+  "title": "Bexhill-on-Sea Christmas Light Switch-on Event and Christmas Market",
+  "time": "3pm",
+  "venue": "Devonshire Square and Western Road, Bexhill-on-Sea",
+  "places": "Bexhill",
+  "url": "https://www.theargus.co.uk/news/26778532.bexhill-christmas-lights-switch-on-event-scheduled/",
+  "summary": "The event features performances by local groups and the lights switch-on at 5.30pm. A Christmas market organised with the Bexhill Lions Club will be open from 3pm to 7pm.",
   "when": "Sat 5 Dec"
  },
  {
@@ -229,5 +273,16 @@
   "url": "https://battletowncouncil.gov.uk/ebulletin/christmas-events-in-battle",
   "summary": "The first Foodie Sunday Market takes place in Battle at 10am.",
   "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-07",
+  "ends": null,
+  "title": "Celebration of Christmas",
+  "time": "7.30pm",
+  "venue": "Battle Abbey School, Battle",
+  "places": "Battle",
+  "url": "https://battlesussex.uk/events/evening/celebration-of-christmas/",
+  "summary": "Demelza hosts an evening of festive readings and carols at Battle Abbey School, featuring guest choirs to support the local children's hospice.",
+  "when": "Mon 7 Dec"
  }
 ]

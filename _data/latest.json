@@ -1,7 +1,7 @@
 {
- "day": "2026-12-01",
- "label": "Tuesday 1 December 2026",
- "issue": 9,
+ "day": "2026-12-02",
+ "label": "Wednesday 2 December 2026",
+ "issue": 10,
  "edition_label": "Evening edition",
  "forecast": [
   {
@@ -47,61 +47,41 @@
  "today_short": "Wed 2 Dec",
  "editions": [
   {
-   "name": "morning",
-   "label": "Morning edition",
-   "weather": {
-    "day": "2026-12-01",
-    "code": 55,
-    "words": "heavy drizzle",
-    "icon": "🌧️",
-    "high": 13,
-    "low": 10,
-    "rain_chance": 100,
-    "rain_mm": 7.6,
-    "wind": 18,
-    "gusts": 35,
-    "direction": "south-westerly",
-    "sunrise": "07:38",
-    "sunset": "15:55",
-    "summary": "Heavy drizzle likely. A high of 13°C and a low of 10°C, a fresh breeze from the south-west, gusting 35 mph. Sunrise 07:38, sunset 15:55."
-   }
-  },
-  {
    "name": "evening",
    "label": "Evening edition",
    "weather": {
-    "day": "2026-12-02",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
-    "high": 13,
-    "low": 12,
-    "rain_chance": 71,
-    "rain_mm": 0.0,
-    "wind": 17,
-    "gusts": 32,
-    "direction": "south-westerly",
-    "sunrise": "07:39",
+    "day": "2026-12-03",
+    "code": 51,
+    "words": "light drizzle",
+    "icon": "🌦️",
+    "high": 12,
+    "low": 11,
+    "rain_chance": 100,
+    "rain_mm": 0.2,
+    "wind": 8,
+    "gusts": 16,
+    "direction": "south-easterly",
+    "sunrise": "07:41",
     "sunset": "15:54",
-    "summary": "Cloudy, with a 71% chance of rain. A high of 13°C and a low of 12°C, a moderate breeze from the south-west, gusting 32 mph. Sunrise 07:39, sunset 15:54."
+    "summary": "Light drizzle likely. A high of 12°C and a low of 11°C, a moderate breeze from the south-east. Sunrise 07:41, sunset 15:54."
    }
   }
  ],
  "weather": {
-  "day": "2026-12-02",
-  "code": 3,
-  "words": "cloudy",
-  "icon": "☁️",
-  "high": 13,
-  "low": 12,
-  "rain_chance": 71,
-  "rain_mm": 0.0,
-  "wind": 17,
-  "gusts": 32,
-  "direction": "south-westerly",
-  "sunrise": "07:39",
+  "day": "2026-12-03",
+  "code": 51,
+  "words": "light drizzle",
+  "icon": "🌦️",
+  "high": 12,
+  "low": 11,
+  "rain_chance": 100,
+  "rain_mm": 0.2,
+  "wind": 8,
+  "gusts": 16,
+  "direction": "south-easterly",
+  "sunrise": "07:41",
   "sunset": "15:54",
-  "summary": "Cloudy, with a 71% chance of rain. A high of 13°C and a low of 12°C, a moderate breeze from the south-west, gusting 32 mph. Sunrise 07:39, sunset 15:54."
+  "summary": "Light drizzle likely. A high of 12°C and a low of 11°C, a moderate breeze from the south-east. Sunrise 07:41, sunset 15:54."
  },
  "briefing": {
   "day": "2026-12-01",
@@ -123,6 +103,11 @@
   "title": "Charles Tippet collapses at Rye Golf Club"
  },
  "days": [
+  {
+   "day": "2026-12-02",
+   "url": "/2026/12/02/",
+   "label": "Wed 2 Dec"
+  },
   {
    "day": "2026-12-01",
    "url": "/2026/12/01/",
