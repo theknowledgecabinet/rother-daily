@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "37 votes, 10 votes missed, 29 contributions, 4 written questions, 6 answers received",
+  "last30_text": "37 votes, 11 votes missed, 29 contributions, 4 written questions, 7 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,21 +34,41 @@
     ]
    }
   ],
-  "checked": "2026-12-02T16:37:02+00:00",
+  "checked": "2026-12-02T19:51:08+00:00",
   "last30": {
    "vote": 37,
    "speech": 29,
    "question": 4,
-   "answer": 6,
+   "answer": 7,
    "edm": 0,
    "interest": 0,
-   "missed": 10,
+   "missed": 11,
    "against_party": 0
   },
   "days": [
    {
     "day": "2026-12-02",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Opposition day: Maternity services",
+      "url": "https://votes.parliament.uk/votes/commons/division/2515",
+      "line": "Vote: Opposition day: Maternity services: did not vote; defeated 62 to 285.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 62,
+      "noes": 285,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Opposition day: UK-EU cooperation and Income Tax policy",
@@ -63,6 +83,26 @@
       "party_side": "No",
       "text": null,
       "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "answer",
+      "title": "Answer from Home Office",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45215",
+      "line": "Answer from Home Office to their question \"To ask the Secretary of State for the Home Department, what the expenditure by her department has been on improvements a\": \"The Home Office is committed to returning Crowborough Training Camp to the Ministry of Defence in a condition at least as good as when it was receivedThe Home Office spent £1.7 million on set-up costs at Crowborough Trai\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "The Home Office is committed to returning Crowborough Training Camp to the Ministry of Defence in a condition at least as good as when it was receivedThe Home Office spent £1.7 million on set-up costs at Crowborough Training Camp in 2025/26. This included...",
+      "question": "To ask the Secretary of State for the Home Department, what the expenditure by her department has been on improvements and upgrades to Crowborough Training Camp in relation to its use as asylum accommodation.",
       "by": null,
       "tabled": null,
       "category": null,
@@ -2497,7 +2537,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 47 Commons votes recorded since 3 November 2026, they voted in 37 (79%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 48 Commons votes recorded since 3 November 2026, they voted in 37 (77%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2510,7 +2550,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "39 votes, 8 votes missed, 3 contributions, 5 written questions, 3 answers received",
+  "last30_text": "40 votes, 8 votes missed, 3 contributions, 5 written questions, 3 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2575,9 +2615,9 @@
     ]
    }
   ],
-  "checked": "2026-12-02T16:37:09+00:00",
+  "checked": "2026-12-02T19:51:23+00:00",
   "last30": {
-   "vote": 39,
+   "vote": 40,
    "speech": 3,
    "question": 5,
    "answer": 3,
@@ -2590,6 +2630,26 @@
    {
     "day": "2026-12-02",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Opposition day: Maternity services",
+      "url": "https://votes.parliament.uk/votes/commons/division/2515",
+      "line": "Vote: Opposition day: Maternity services: voted No; defeated 62 to 285.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 62,
+      "noes": 285,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Opposition day: UK-EU cooperation and Income Tax policy",
@@ -4073,6 +4133,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 47 Commons votes recorded since 3 November 2026, they voted in 39 (83%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 30 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 28 times."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 48 Commons votes recorded since 3 November 2026, they voted in 40 (83%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 30 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 28 times."
  }
 }
