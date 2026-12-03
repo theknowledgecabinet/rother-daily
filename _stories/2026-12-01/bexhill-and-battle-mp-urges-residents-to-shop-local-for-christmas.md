@@ -63,12 +63,12 @@ related:
 - url: /2026/11/28/mp-launches-survey-over-royal-mail-delays-in-bexhill-and-pevensey/
   title: MP launches survey over Royal Mail delays in Bexhill and Pevensey
   day: '2026-11-28'
+- url: /2026/12/03/bexhill-and-battle-mp-votes-on-finance-bill-and-heathrow-motion/
+  title: Bexhill and Battle MP votes on Finance Bill and Heathrow motion
+  day: '2026-12-03'
 - url: /2026/11/23/political-accountability-mp-raises-beckley-school-pe-funding-concerns/
   title: 'Political accountability: MP raises Beckley school PE funding concerns in Commons'
   day: '2026-11-23'
-- url: /2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/
-  title: Bexhill shops stay open late for Christmas event
-  day: '2026-11-27'
 ---
 {% raw %}
 Kieran Mullan MP has encouraged residents of Bexhill, Battle and the Rother villages to support independent businesses this Christmas. He published an article in the Sussex Express on 1 December, coinciding with the start of the festive shopping season.

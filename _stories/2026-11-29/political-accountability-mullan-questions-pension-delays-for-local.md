@@ -73,9 +73,9 @@ related:
 - url: /2026/11/23/political-accountability-mp-raises-beckley-school-pe-funding-concerns/
   title: 'Political accountability: MP raises Beckley school PE funding concerns in Commons'
   day: '2026-11-23'
-- url: /2026/12/01/bexhill-and-battle-mp-urges-residents-to-shop-local-for-christmas/
-  title: Bexhill and Battle MP urges residents to shop local for Christmas
-  day: '2026-12-01'
+- url: /2026/12/03/bexhill-and-battle-mp-votes-on-finance-bill-and-heathrow-motion/
+  title: Bexhill and Battle MP votes on Finance Bill and Heathrow motion
+  day: '2026-12-03'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/bexhill-and-battle-mp/
