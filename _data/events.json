@@ -121,6 +121,50 @@
   "when": "Fri 4 Dec"
  },
  {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Rye Film Club’s Christmas Film – Holiday Inn",
+  "time": "6:30pm",
+  "venue": "Rye Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/festivals-and-carnivals/rye-christmas-festival/rye-film-clubs-christmas-film-holiday-inn/",
+  "summary": "Rye Film Club screens Holiday Inn (1942), a comedy starring Bing Crosby and Fred Astaire. The film features the first airing of the song White Christmas.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Festive Evening Market",
+  "time": "6:00pm – 8:00pm",
+  "venue": "Rope Walk Shopping Mews, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/festivals-and-carnivals/rye-christmas-festival/festive-evening-market/",
+  "summary": "A shopping fair or market taking place as part of the Rye Christmas Festival. Rope Walk Café will be open during the event.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Sarah G and the Other 3",
+  "time": "8:00pm",
+  "venue": "Queens Head, Icklesham",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/icklesham/events/live-music/sarah-g-and-the-other-3-6/",
+  "summary": "A superb and tight four-piece local band performing great covers with energy and enthusiasm.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Camber Community Lunches",
+  "time": "12:00pm – 1:30pm",
+  "venue": "Camber Memorial Hall, Camber",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/camber/events/community-social/camber-community-lunches-2/",
+  "summary": "Come along to enjoy homemade soup, bread and cakes in the company of other local residents. All are welcome to this monthly community lunch.",
+  "when": "Fri 4 Dec"
+ },
+ {
   "starts": "2026-12-05",
   "ends": null,
   "title": "Bexhill Lights Switch-On Christmas Market",
@@ -229,5 +273,16 @@
   "url": "https://battlesussex.uk/events/evening/celebration-of-christmas/",
   "summary": "Demelza hosts an evening of festive readings and carols at Battle Abbey School, featuring guest choirs to support the local children's hospice.",
   "when": "Mon 7 Dec"
+ },
+ {
+  "starts": "2026-12-09",
+  "ends": null,
+  "title": "The Unthanks In Winter",
+  "time": "7.30pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/the-unthanks-in-winter/",
+  "summary": "The Unthanks perform a dream-like winter fantasia featuring Christmas tunes from multiple cultures mixed with traditional and newly written songs.",
+  "when": "Wed 9 Dec"
  }
 ]
