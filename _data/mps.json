@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "37 votes, 11 votes missed, 28 contributions, 4 written questions, 7 answers received",
+  "last30_text": "37 votes, 11 votes missed, 31 contributions, 4 written questions, 7 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,10 +34,10 @@
     ]
    }
   ],
-  "checked": "2026-12-03T11:30:40+00:00",
+  "checked": "2026-12-03T14:41:24+00:00",
   "last30": {
    "vote": 37,
-   "speech": 28,
+   "speech": 31,
    "question": 4,
    "answer": 7,
    "edm": 0,
@@ -46,6 +46,71 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-03",
+    "items": [
+     {
+      "kind": "speech",
+      "title": "Local Abattoirs: Small Farms",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/909DD3C6-2E80-46F6-824D-4BAF99AE7E02/LocalAbattoirsSmallFarms#contribution-C4E490C2-A45E-4FC2-8063-FD34A66DEE30",
+      "line": "Spoke in \"Local Abattoirs: Small Farms\" (Commons Chamber): \"1. What steps she is taking to help improve small farms’ access to local abattoirs.\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "1. What steps she is taking to help improve small farms’ access to local abattoirs.",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     },
+     {
+      "kind": "speech",
+      "title": "Local Abattoirs: Small Farms",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/909DD3C6-2E80-46F6-824D-4BAF99AE7E02/LocalAbattoirsSmallFarms#contribution-2A774927-997D-47BF-8265-2F4C6323EF24",
+      "line": "Spoke in \"Local Abattoirs: Small Farms\" (Commons Chamber): \"I am wearing my Sussex tie today because I am speaking up for the fantastic Sussex farmers, many of whom produce fantastic, high-quality, high-welfare meat. Like many farmers across the country, however, they are struggling with access to small abattoir facili\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "I am wearing my Sussex tie today because I am speaking up for the fantastic Sussex farmers, many of whom produce fantastic, high-quality, high-welfare meat. Like many farmers across the country, however, they are struggling with access to small abattoir facilities. I recently met the team at Rette farm, who are doing a fantastic job of bringing together a whole group of local farmers who are interested in mobile slaughter facilities; these would mean that animals would not have to travel so far, and would tackle the lack of facilities across the country. However, those farmers are already facing “computer says no” answers about regulations making that almost impossible to do. I am sure that, with the right will and political intention, we can make greater use of mobile slaughter facilities. Will the Minister meet me and the farm team to discuss how we can overcome those barriers?",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     },
+     {
+      "kind": "speech",
+      "title": "Business of the House",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/BusinessOfTheHouse#contribution-EB51F0F5-3723-47B3-89FC-E05A25D565D0",
+      "line": "Spoke in \"Business of the House\" (Commons Chamber): \"In the run-up to Small Business Saturday, my constituents have been nominating their favourite local independent businesses: One Stop Sweetie Shop and British Design, British Made in Battle; the Picnic Basket and Mad Expectations in Bexhill; and Will’s Bakery \"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "In the run-up to Small Business Saturday, my constituents have been nominating their favourite local independent businesses: One Stop Sweetie Shop and British Design, British Made in Battle; the Picnic Basket and Mad Expectations in Bexhill; and Will’s Bakery in Northiam. Will the Leader of the House join me in thanking all the very many small business owners who do such an enormous amount to keep our local high streets vibrant places at the heart of our communities?",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     }
+    ]
+   },
    {
     "day": "2026-12-02",
     "items": [
@@ -2537,7 +2602,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 48 Commons votes recorded since 3 November 2026, they voted in 37 (77%), always with most Conservative MPs. They spoke 47 times in 13 debates (about 9,033 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 48 Commons votes recorded since 3 November 2026, they voted in 37 (77%), always with most Conservative MPs. They spoke 50 times in 15 debates (about 9,274 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 30 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 28 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2615,7 +2680,7 @@
     ]
    }
   ],
-  "checked": "2026-12-03T11:30:47+00:00",
+  "checked": "2026-12-03T14:42:31+00:00",
   "last30": {
    "vote": 40,
    "speech": 3,
