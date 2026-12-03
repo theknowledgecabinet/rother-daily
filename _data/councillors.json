@@ -8706,22 +8706,22 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -11517,22 +11517,22 @@
       "how": "present",
       "role": "Vice-Chair",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -12289,22 +12289,22 @@
       "how": "apologies",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -13407,22 +13407,22 @@
       "how": "apologies",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -15235,7 +15235,7 @@
    "absent": 0,
    "attended": 5,
    "substitute": 0,
-   "declarations": 12,
+   "declarations": 13,
    "votes": 0
   },
   "rate": 85,
@@ -15256,23 +15256,29 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
+     },
+     {
+      "kind": "declaration",
+      "committee": "Audit Committee",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
+      "text": "Thomas Agenda Items 7 & 8 – Other Registerable Interest as Chair of Rother DC Housing Company Ltd."
      }
     ]
    },
@@ -15926,7 +15932,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=481",
   "also": [],
   "ref_raw": "481",
-  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 12 meetings."
+  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
  },
  "rdc-1850": {
   "name": "Neil Gordon",
@@ -16375,22 +16381,22 @@
       "how": "present",
       "role": "Chair",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -22429,22 +22435,22 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
@@ -25053,22 +25059,22 @@
       "how": "apologies",
       "role": "Committee Member",
       "committee": "Audit Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
       "business": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ],
       "decided": [
+       "Scheme of Officer Delegations",
        "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
        "Internal Audit Report to 30 September 2026",
        "Treasury Management Update - Quarters 1 & 2 2026/27",
        "Risk Management Update",
-       "Annual Governance Statement Mid-Year Update",
-       "Scheme of Officer Delegations"
+       "Annual Governance Statement Mid-Year Update"
       ]
      }
     ]
