@@ -58,6 +58,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-26T19:08:16+00:00'
+related:
+- url: /2026/12/04/southern-water-starts-10km-sewer-sealing-in-winchelsea-beach/
+  title: Southern Water starts 10km sewer sealing in Winchelsea Beach
+  day: '2026-12-04'
 ---
 {% raw %}
 Ten local projects have been selected to share £900,000 in reparation funding from Southern Water. The money follows the accidental release of plastic bio-beads from the company’s Eastbourne wastewater treatment works in October 2025.
