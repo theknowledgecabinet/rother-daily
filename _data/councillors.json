@@ -10,7 +10,7 @@
   "since": "1992-01-23",
   "email": "cllr.kathryn.field@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/kathryn-field/",
-  "attendance_text": "24 of 27 meetings (89%)",
+  "attendance_text": "25 of 28 meetings (89%)",
   "committees": [
    {
     "id": "141",
@@ -50,8 +50,8 @@
    }
   ],
   "tally": {
-   "expected": 27,
-   "present": 24,
+   "expected": 28,
+   "present": 25,
    "apologies": 3,
    "absent": 0,
    "attended": 14,
@@ -69,6 +69,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-03",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "SBSA - Overview and Scrutiny Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=658&MId=7198",
+      "business": [
+       "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+       "Progress on final Prosperity Strategy products"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -969,7 +986,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 14 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 28 meetings and attended 25 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 14 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",
@@ -8725,7 +8742,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -17772,7 +17794,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -18707,7 +18734,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -20033,7 +20065,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -21189,7 +21226,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -21830,7 +21872,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -23568,7 +23615,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
@@ -26160,7 +26212,12 @@
        "East Sussex Housing Retrofit Strategy",
        "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
       ],
-      "decided": []
+      "decided": [
+       "2024 Rother District-wide Emissions",
+       "Organisational Greenhouse Gas Emissions 2025/26",
+       "East Sussex Housing Retrofit Strategy",
+       "Climate Action Plan Progress - Buildings & Energy Efficiency - November 2026"
+      ]
      }
     ]
    },
