@@ -45,8 +45,8 @@ image:
     h: 896
   share:
     url: /assets/media/story/84/share.jpg
-  color: '#8e9681'
-  alt: Community garden with raised planters and distant figures tending soil.
+  color: '#908474'
+  alt: Empty community hall with chairs and craft supplies ready for a workshop.
   artist: AI-generated illustration
   match: ai
   ai: true

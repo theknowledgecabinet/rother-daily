@@ -29,23 +29,34 @@ sources:
   name: Rother District Council
 image:
   card:
-    url: /assets/media/abstract/story-83/card.webp
+    url: /assets/media/story/83/card.webp
     w: 400
     h: 267
   medium:
-    url: /assets/media/abstract/story-83/medium.webp
+    url: /assets/media/story/83/medium.webp
     w: 800
     h: 533
   large:
-    url: /assets/media/abstract/story-83/large.webp
-    w: 1400
-    h: 933
+    url: /assets/media/story/83/large.webp
+    w: 1344
+    h: 896
   share:
-    url: /assets/media/abstract/story-83/share.jpg
-  color: '#307650'
-  alt: ''
-  abstract: true
-  default: true
+    url: /assets/media/story/83/share.jpg
+  color: '#716e60'
+  alt: Empty chairs in a bright community hall with distant figures
+  artist: AI-generated illustration
+  match: ai
+  ai: true
+  by:
+    name: Tess Iden
+    slug: tess-iden
+    title: Picture editor and illustrator
+    url: /reporters/tess-iden/
+    photo: /assets/reporters/tess-iden.jpg
+  licence: ''
+  licence_url: null
+  page: ''
+  default: false
 checked: '2026-12-04T19:07:48+00:00'
 related:
 - url: /2026/11/24/council-extends-loan-for-blackfriars-housing-scheme-to-2029/
