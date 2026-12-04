@@ -54,7 +54,7 @@
    "present": 24,
    "apologies": 3,
    "absent": 0,
-   "attended": 15,
+   "attended": 14,
    "substitute": 0,
    "declarations": 1,
    "votes": 4
@@ -955,25 +955,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-03",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "attended",
-      "role": "Other councillor",
-      "committee": "Lead Member for Education and Inclusion, Special Educational Needs and Disability",
-      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=456&MId=6525&Ver=4",
-      "business": [
-       "Decisions made by the Lead Cabinet Member on 3 November",
-       "School Organisation Plan 2025 to 2029"
-      ],
-      "decided": [
-       "School Organisation Plan 2025 to 2029"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://democracy.eastsussex.gov.uk/mgUserInfo.aspx?UID=22",
@@ -988,7 +969,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 15 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 27 meetings and attended 24 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 14 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",

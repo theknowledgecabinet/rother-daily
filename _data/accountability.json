@@ -96,7 +96,7 @@
    "present": 24,
    "apologies": 3,
    "absent": 0,
-   "other": 15,
+   "other": 14,
    "declarations": 1,
    "votes": 4,
    "rate": 89,
@@ -1303,7 +1303,7 @@
      "present": 24,
      "apologies": 3,
      "absent": 0,
-     "other": 15,
+     "other": 14,
      "declarations": 1,
      "rate": 89
     }
@@ -1313,7 +1313,7 @@
    "present": 103,
    "apologies": 9,
    "absent": 1,
-   "other": 62,
+   "other": 61,
    "declarations": 8,
    "rate": 91
   }
