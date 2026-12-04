@@ -57,6 +57,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-26T19:10:40+00:00'
+related:
+- url: /2026/12/04/ticehurst-named-among-uk-s-prettiest-winter-villages/
+  title: Ticehurst named among UK's prettiest winter villages
+  day: '2026-12-04'
 ---
 {% raw %}
 Camber Sands has been named one of the best beaches in the UK for a winter walk. The site, which features the only sand dune system in East Sussex, was included on Beachlets' list of the top 10 beaches for the season.

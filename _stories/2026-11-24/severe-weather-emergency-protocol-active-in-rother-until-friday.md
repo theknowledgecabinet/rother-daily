@@ -62,6 +62,9 @@ related:
 - url: /2026/11/27/rother-council-seeks-views-on-extending-dog-control-rules/
   title: Rother council seeks views on extending dog control rules
   day: '2026-11-27'
+- url: /2026/12/04/rother-council-hosts-housing-event-to-tackle-homelessness/
+  title: Rother council hosts housing event to tackle homelessness
+  day: '2026-12-04'
 - url: /2026/11/23/rother-council-reports-14-concluded-conduct-complaints/
   title: Rother council reports 14 concluded conduct complaints
   day: '2026-11-23'

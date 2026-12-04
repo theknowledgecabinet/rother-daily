@@ -56,6 +56,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-27T07:34:06+00:00'
+related:
+- url: /2026/12/04/rye-resident-calls-for-innovative-thinking-on-high-street-parking/
+  title: Rye resident calls for innovative thinking on High Street parking
+  day: '2026-12-04'
 ---
 {% raw %}
 Andrew Pickles, a Rye resident, has published his first-year experience of living with a heat pump system. He notes that while installation costs are high and the process can be disruptive, the system has been almost entirely positive for his 1960s house.

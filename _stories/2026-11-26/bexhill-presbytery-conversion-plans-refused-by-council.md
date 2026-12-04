@@ -51,6 +51,9 @@ image:
   default: false
 checked: '2026-11-26T19:07:37+00:00'
 related:
+- url: /2026/12/04/rother-planning-round-up-bexhill-padel-courts-and-northiam-glamping/
+  title: 'Rother planning round-up: Bexhill padel courts and Northiam glamping'
+  day: '2026-12-04'
 - url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
   title: Bexhill councillors debate High Street Rental Auction plans
   day: '2026-11-26'

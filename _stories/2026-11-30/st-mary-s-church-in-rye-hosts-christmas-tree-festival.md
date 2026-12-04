@@ -59,9 +59,9 @@ related:
 - url: /2026/11/30/rain-fails-to-dampen-rye-s-late-night-christmas-shopping/
   title: Rain fails to dampen Rye's late night Christmas shopping
   day: '2026-11-30'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
+- url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
+  title: Bexhill church launches 20th Christmas Tree Festival
+  day: '2026-12-04'
 ---
 {% raw %}
 St Mary's Church in Rye is hosting a Christmas tree festival throughout December. For Vivienne Pattison, who organised the festival with Hilary Morfitt, the event is about bringing the community together and showcasing the breadth of things that take place in Rye. She noted that the displays of creativity never cease to amaze, and that tourists and locals enjoy seeing them and drinking in the festive spirit. She added that the sight of the lights on a dreary December day reminds us of our call to be the light in the darkness of the world.

@@ -58,6 +58,9 @@ related:
 - url: /2026/11/25/battle-campsite-named-uk-s-most-unique-in-2026-awards/
   title: Battle campsite named UK's most unique in 2026 awards
   day: '2026-11-25'
+- url: /2026/12/04/ticehurst-named-among-uk-s-prettiest-winter-villages/
+  title: Ticehurst named among UK's prettiest winter villages
+  day: '2026-12-04'
 ---
 {% raw %}
 Crowhurst Park Lodges in Battle has been named the Relax & Explore Small Park destination in the South of England at Hoseasons’ 21st annual Diamond Awards.

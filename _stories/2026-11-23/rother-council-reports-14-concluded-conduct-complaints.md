@@ -63,9 +63,9 @@ related:
 - url: /2026/11/27/rother-council-seeks-views-on-extending-dog-control-rules/
   title: Rother council seeks views on extending dog control rules
   day: '2026-11-27'
-- url: /2026/11/24/council-extends-loan-for-blackfriars-housing-scheme-to-2029/
-  title: Council extends loan for Blackfriars housing scheme to 2029
-  day: '2026-11-24'
+- url: /2026/12/04/rother-council-hosts-housing-event-to-tackle-homelessness/
+  title: Rother council hosts housing event to tackle homelessness
+  day: '2026-12-04'
 ---
 {% raw %}
 Rother District Council’s Standards Committee is due to meet on Tuesday 1 December to review a six-monthly update on councillor conduct.

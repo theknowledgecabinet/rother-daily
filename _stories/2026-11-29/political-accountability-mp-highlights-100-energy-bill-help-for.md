@@ -69,6 +69,9 @@ related:
 - url: /2026/11/23/political-accountability-dollimore-backs-visitor-levy-and-immigration/
   title: 'Political accountability: Dollimore backs Visitor Levy and Immigration Bill in Commons'
   day: '2026-11-23'
+- url: /2026/12/04/rye-community-solar-project-cuts-electricity-costs-by-half/
+  title: Rye community solar project cuts electricity costs by half
+  day: '2026-12-04'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/hastings-and-rye-mp/

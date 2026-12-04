@@ -58,6 +58,9 @@ image:
   default: false
 checked: '2026-11-29T19:08:55+00:00'
 related:
+- url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
+  title: Bexhill church launches 20th Christmas Tree Festival
+  day: '2026-12-04'
 - url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
   title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
   day: '2026-11-24'

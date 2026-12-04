@@ -62,9 +62,9 @@ related:
 - url: /2026/11/23/bexhill-zebra-crossing-relocated-to-improve-safety/
   title: Bexhill zebra crossing relocated to improve safety
   day: '2026-11-23'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
+- url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
+  title: Bexhill church launches 20th Christmas Tree Festival
+  day: '2026-12-04'
 ---
 {% raw %}
 Western Road, Endwell Road and the north end of Devonshire Road will close to traffic on Saturday, December 5, for the Bexhill-on-Sea Christmas Light Switch-on Event.
