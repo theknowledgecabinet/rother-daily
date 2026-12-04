@@ -26,23 +26,34 @@ sources:
   name: Rye News
 image:
   card:
-    url: /assets/media/abstract/story-81/card.webp
+    url: /assets/media/story/81/card.webp
     w: 400
     h: 267
   medium:
-    url: /assets/media/abstract/story-81/medium.webp
+    url: /assets/media/story/81/medium.webp
     w: 800
     h: 533
   large:
-    url: /assets/media/abstract/story-81/large.webp
-    w: 1400
-    h: 933
+    url: /assets/media/story/81/large.webp
+    w: 1344
+    h: 896
   share:
-    url: /assets/media/abstract/story-81/share.jpg
-  color: '#aa6531'
-  alt: ''
-  abstract: true
-  default: true
+    url: /assets/media/story/81/share.jpg
+  color: '#ab9489'
+  alt: Orange barriers and open trench on a wet seaside street
+  artist: AI-generated illustration
+  match: ai
+  ai: true
+  by:
+    name: Tess Iden
+    slug: tess-iden
+    title: Picture editor and illustrator
+    url: /reporters/tess-iden/
+    photo: /assets/reporters/tess-iden.jpg
+  licence: ''
+  licence_url: null
+  page: ''
+  default: false
 checked: '2026-12-04T08:34:46+00:00'
 related:
 - url: /2026/11/26/ten-projects-win-900-000-bio-bead-compensation-for-rye-and-camber/
