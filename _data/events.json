@@ -187,6 +187,39 @@
   "when": "Sun 6 Dec"
  },
  {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Iden’s Christmas Market",
+  "time": "11:00am – 3:00pm",
+  "venue": "All Saints Church, Iden",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/iden/events/festivals-and-carnivals/rye-christmas-festival/idens-christmas-market/",
+  "summary": "A market inside the church offering handcrafted goods, cakes and chocolate, with children’s activities in the old hall. All proceeds go towards The Friends of the Church Heating appeal.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "First Foodie Sunday",
+  "time": "10:00am – 1:00pm",
+  "venue": "Market Square, Battle",
+  "places": "Battle",
+  "url": "https://battlesussex.uk/events/shopping-fairs-markets/first-foodie-sunday/",
+  "summary": "A community market in Battle featuring fresh local produce, chilled acoustic music, a kids space, community stalls, hot and cold food, and a tap room.",
+  "when": "Sun 6 Dec"
+ },
+ {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Henry & Jacob",
+  "time": "3:00pm – 5:00pm",
+  "venue": "Rye Waterworks Brewery, Rye",
+  "places": "Rye",
+  "url": "https://tourist.org.uk/east-sussex/rye-foreign/events/live-music/henry-jacob/",
+  "summary": "Henry Isaac Bristow and Jacob Willoughby play live at the brewery. Tonio’s Authentic Pizza Napoletana is available from 1.30pm.",
+  "when": "Sun 6 Dec"
+ },
+ {
   "starts": "2026-12-07",
   "ends": null,
   "title": "Celebration of Christmas",
@@ -207,5 +240,27 @@
   "url": "https://www.dlwp.com/event/the-unthanks-in-winter/",
   "summary": "The Unthanks perform a dream-like winter fantasia featuring Christmas tunes from multiple cultures mixed with traditional and newly written songs.",
   "when": "Wed 9 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Breakfast with Santa",
+  "time": "10:00am – 12:00pm",
+  "venue": "The Kings Head, Battle",
+  "places": "Battle",
+  "url": "https://battlesussex.uk/events/childrens-activities/breakfast-with-santa/",
+  "summary": "Children can meet Santa by the open fire, have a photo taken, receive a goodie bag and make a cracker. A choice of Santa pancakes or a cooked breakfast, plus hot chocolate, is included.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Merriments Christmas Market",
+  "time": "9:00am – 4:30pm",
+  "venue": "Merriments Cafe & Gardens, Hurst Green",
+  "places": "Rother villages",
+  "url": "https://www.visit1066country.com/whats-on/merriments-christmas-market-p2990641",
+  "summary": "A traditional Christmas market in outdoor marquees featuring local stallholders, Santa's Grotto and a festive menu.",
+  "when": "Sat 12 Dec"
  }
 ]
