@@ -55,6 +55,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-26T19:11:55+00:00'
+related:
+- url: /2026/12/05/rother-district-council-grants-premises-licence-for-mermaidian-rye/
+  title: Rother District Council grants premises licence for Mermaidian Rye Tea Rooms
+  day: '2026-12-05'
 ---
 {% raw %}
 Rye Bowls Club has been awarded third place for the 2026 Mermaid League season. The award was presented at the recent annual league dinner, which was hosted by Judith Blincow at the Mermaid Inn in Rye.

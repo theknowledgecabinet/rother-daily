@@ -58,6 +58,9 @@ related:
 - url: /2026/11/26/camber-sands-named-among-uk-s-best-beaches-for-winter-walks/
   title: Camber Sands named among UK's best beaches for winter walks
   day: '2026-11-26'
+- url: /2026/12/05/rye-named-third-most-beautiful-small-town-in-the-world/
+  title: Rye named third most beautiful small town in the world
+  day: '2026-12-05'
 - url: /2026/11/23/crowhurst-park-lodges-wins-hoseasons-guest-satisfaction-award/
   title: Crowhurst Park Lodges wins Hoseasons guest satisfaction award
   day: '2026-11-23'

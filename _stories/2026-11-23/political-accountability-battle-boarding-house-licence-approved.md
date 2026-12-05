@@ -69,6 +69,9 @@ related:
 - url: /2026/11/23/battle-christmas-events-begin-with-fair-and-light-switch-on/
   title: Battle Christmas events begin with fair and light switch-on
   day: '2026-11-23'
+- url: /2026/12/05/rother-district-council-grants-premises-licence-for-mermaidian-rye/
+  title: Rother District Council grants premises licence for Mermaidian Rye Tea Rooms
+  day: '2026-12-05'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/rother-district/

@@ -10,7 +10,7 @@
   "name": "Rye",
   "slug": "rye",
   "url": "/place/rye/",
-  "count": 32,
+  "count": 34,
   "own": true
  },
  {
@@ -31,7 +31,7 @@
   "name": "East Sussex",
   "slug": "east-sussex",
   "url": "/place/east-sussex/",
-  "count": 20,
+  "count": 21,
   "own": true
  }
 ]
