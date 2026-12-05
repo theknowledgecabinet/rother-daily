@@ -54,6 +54,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-24T07:34:17+00:00'
+related:
+- url: /2026/12/05/battle-care-home-marks-four-years-of-community-care/
+  title: Battle care home marks four years of community care
+  day: '2026-12-05'
 ---
 {% raw %}
 Children from Battle Abbey Nursery in Bexhill recently visited Southlands care home to celebrate a resident’s 104th birthday. The preschool group, known as the Oaks, created a card featuring 104 balloons made from their fingerprints and performed a rendition of Happy Birthday.

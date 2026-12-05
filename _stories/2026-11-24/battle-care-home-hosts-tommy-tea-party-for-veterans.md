@@ -54,6 +54,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-24T07:32:49+00:00'
+related:
+- url: /2026/12/05/battle-care-home-marks-four-years-of-community-care/
+  title: Battle care home marks four years of community care
+  day: '2026-12-05'
 ---
 {% raw %}
 Hazel Lodge Care Home in Battle hosted a Tommy Tea Party to raise funds for the Royal British Veterans Enterprise charity.

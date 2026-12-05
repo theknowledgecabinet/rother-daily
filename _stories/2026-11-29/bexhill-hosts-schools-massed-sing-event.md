@@ -58,6 +58,9 @@ image:
   default: false
 checked: '2026-11-29T19:08:55+00:00'
 related:
+- url: /2026/12/05/bexhill-primary-school-named-runner-up-in-active-school-of-the-year/
+  title: Bexhill primary school named runner-up in Active School of the Year award
+  day: '2026-12-05'
 - url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
   title: Bexhill church launches 20th Christmas Tree Festival
   day: '2026-12-04'
