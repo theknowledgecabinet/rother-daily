@@ -29,15 +29,15 @@
    "words": "cloudy",
    "icon": "☁️",
    "high": 8,
-   "low": 7,
+   "low": 6,
    "rain_chance": 0,
    "rain_mm": 0.0,
    "wind": 8,
-   "gusts": 15,
+   "gusts": 16,
    "direction": "easterly",
    "sunrise": "07:45",
    "sunset": "15:52",
-   "summary": "Cloudy. A high of 8°C and a low of 7°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52.",
+   "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52.",
    "label": "Tomorrow",
    "weekday": "Mon 7 Dec",
    "long": "Monday 7 December"
@@ -104,11 +104,11 @@
   "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52."
  },
  "briefing": {
-  "day": "2026-12-05",
-  "url": "/assets/podcast/2026-12-05.mp3",
-  "seconds": 446,
-  "bytes": 1784492,
-  "length": "7 min"
+  "day": "2026-12-06",
+  "url": "/assets/podcast/2026-12-06.mp3",
+  "seconds": 109,
+  "bytes": 434348,
+  "length": "2 min"
  },
  "video": {
   "id": "G1G_7q6CO5Y",
