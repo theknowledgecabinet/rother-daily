@@ -154,6 +154,17 @@
   "when": "Mon 7 Dec"
  },
  {
+  "starts": "2026-12-07",
+  "ends": null,
+  "title": "Local Primary Schools: A Joyous Festival of Song",
+  "time": "2:00pm – 4:00pm",
+  "venue": "Parish Church of St Mary the Virgin, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/local-primary-schools-a-joyous-festival-of-song/",
+  "summary": "A free concert featuring children from local primary schools, with music and song brought by Andy Nunn in partnership with Rye Arts Festival.",
+  "when": "Mon 7 Dec"
+ },
+ {
   "starts": "2026-12-09",
   "ends": null,
   "title": "The Unthanks In Winter",
@@ -163,6 +174,17 @@
   "url": "https://www.dlwp.com/event/the-unthanks-in-winter/",
   "summary": "The Unthanks perform a dream-like winter fantasia featuring Christmas tunes from multiple cultures mixed with traditional and newly written songs.",
   "when": "Wed 9 Dec"
+ },
+ {
+  "starts": "2026-12-10",
+  "ends": null,
+  "title": "Rye Flea Market",
+  "time": "9:00am – 1:30pm",
+  "venue": "Rye Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-flea-market/",
+  "summary": "A weekly market offering collectables, vintage, retro, crafts, bric-a-brac, trash and treasure. Admission is free.",
+  "when": "Thu 10 Dec"
  },
  {
   "starts": "2026-12-12",
@@ -185,5 +207,38 @@
   "url": "https://www.visit1066country.com/whats-on/merriments-christmas-market-p2990641",
   "summary": "A traditional Christmas market in outdoor marquees featuring local stallholders, Santa's Grotto and a festive menu.",
   "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Christmas at Collington",
+  "time": "1:00pm – 4:00pm",
+  "venue": "Bexhill-on-Sea",
+  "places": "Bexhill",
+  "url": "https://bexhillsussex.uk/events/festivals-and-carnivals/christmas-at-collington/",
+  "summary": "A Christmas fundraiser featuring Father Christmas, live entertainment, refreshments, raffle prizes, cash bingo, a sing-along, festive stalls and children’s activities. Entry is £2.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-13",
+  "ends": null,
+  "title": "The Wizard of Oz",
+  "time": "11am, 5pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/wizard-of-oz/",
+  "summary": "Diana Freedman's School of Dance presents a pantomime adventure full of heart, hilarity, and high heels, featuring flying monkeys and the famous sparkly shoes.",
+  "when": "Sun 13 Dec"
+ },
+ {
+  "starts": "2026-12-13",
+  "ends": null,
+  "title": "Entertaining Mr Stone",
+  "time": "3:00pm – 5:00pm",
+  "venue": "Rye Waterworks Brewery, Rye",
+  "places": "Rye",
+  "url": "https://tourist.org.uk/east-sussex/rye-foreign/events/live-music/entertaining-mr-stone-2/",
+  "summary": "A semi-acoustic trio performs original songs and covers from Leonard Cohen, the Beatles and Johnny Cash. The event features music for bobbing around and singing along, with pizza available from 1.30pm.",
+  "when": "Sun 13 Dec"
  }
 ]
