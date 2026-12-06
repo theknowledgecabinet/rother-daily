@@ -1,4 +1,2683 @@
 {
+ "2026-12-05/bexhill-and-battle-mp": {
+  "subject": "bexhill-and-battle-mp",
+  "kind": "mp",
+  "name": "Dr Kieran Mullan",
+  "party": "Conservative",
+  "title": "Dr Kieran Mullan MP (Bexhill and Battle)",
+  "constituency": "Bexhill and Battle",
+  "posts": [
+   "Shadow Minister (Justice)"
+  ],
+  "committees": [],
+  "counts": {
+   "vote": 14,
+   "speech": 3,
+   "question": 0,
+   "answer": 1,
+   "edm": 0,
+   "interest": 0,
+   "missed": 3,
+   "against_party": 0,
+   "votes_total": 17
+  },
+  "items": [
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: New Clause 1",
+    "url": "https://votes.parliament.uk/votes/commons/division/2500",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 155,
+    "noes": 305,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: Clause 3 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2499",
+    "how": "No",
+    "result": "passed",
+    "ayes": 303,
+    "noes": 149,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 52 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2504",
+    "how": "did not vote",
+    "result": "passed",
+    "ayes": 304,
+    "noes": 77,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Amendment 17",
+    "url": "https://votes.parliament.uk/votes/commons/division/2503",
+    "how": "did not vote",
+    "result": "defeated",
+    "ayes": 78,
+    "noes": 302,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: New Clause 3",
+    "url": "https://votes.parliament.uk/votes/commons/division/2502",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 98,
+    "noes": 307,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 7 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2501",
+    "how": "No",
+    "result": "passed",
+    "ayes": 379,
+    "noes": 93,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
+    "url": "https://votes.parliament.uk/votes/commons/division/2505",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 91,
+    "noes": 78,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Clause 98 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2508",
+    "how": "No",
+    "result": "passed",
+    "ayes": 299,
+    "noes": 144,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2507",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 104,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Clause 83 Stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2506",
+    "how": "No",
+    "result": "passed",
+    "ayes": 295,
+    "noes": 170,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2510",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 142,
+    "noes": 300,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 13",
+    "url": "https://votes.parliament.uk/votes/commons/division/2509",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 143,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 24",
+    "url": "https://votes.parliament.uk/votes/commons/division/2511",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 146,
+    "noes": 288,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "answer",
+    "day": "2026-12-02",
+    "title": "Answer from Home Office",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45215",
+    "text": "The Home Office is committed to returning Crowborough Training Camp to the Ministry of Defence in a condition at least as good as when it was receivedThe Home Office spent £1.7 million on set-up costs at Crowborough Training Camp in 2025/26. This included...",
+    "where": null,
+    "by": null,
+    "question": "To ask the Secretary of State for the Home Department, what the expenditure by her department has been on improvements and upgrades to Crowborough Training Camp in relation to its use as asylum accommodation.",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+    "url": "https://votes.parliament.uk/votes/commons/division/2514",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 60,
+    "noes": 373,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: Maternity services",
+    "url": "https://votes.parliament.uk/votes/commons/division/2515",
+    "how": "did not vote",
+    "result": "defeated",
+    "ayes": 62,
+    "noes": 285,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "speech",
+    "day": "2026-12-03",
+    "title": "Business of the House",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/BusinessOfTheHouse#contribution-EB51F0F5-3723-47B3-89FC-E05A25D565D0",
+    "text": "In the run-up to Small Business Saturday, my constituents have been nominating their favourite local independent businesses: One Stop Sweetie Shop and British Design, British Made in Battle; the Picnic Basket and Mad Expectations in Bexhill; and Will’s Bakery in Northiam. Will the Leader of the House join me in thanking all the very many small business owners who do such an enormous amount to keep our local high streets vibrant places at the heart of our communities?",
+    "where": "Commons Chamber",
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": true
+   },
+   {
+    "kind": "speech",
+    "day": "2026-12-03",
+    "title": "Local Abattoirs: Small Farms",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/909DD3C6-2E80-46F6-824D-4BAF99AE7E02/LocalAbattoirsSmallFarms#contribution-2A774927-997D-47BF-8265-2F4C6323EF24",
+    "text": "I am wearing my Sussex tie today because I am speaking up for the fantastic Sussex farmers, many of whom produce fantastic, high-quality, high-welfare meat. Like many farmers across the country, however, they are struggling with access to small abattoir facilities. I recently met the team at Rette farm, who are doing a fantastic job of bringing together a whole group of local farmers who are interested in mobile slaughter facilities; these would mean that animals would not have to travel so far,",
+    "where": "Commons Chamber",
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "speech",
+    "day": "2026-12-03",
+    "title": "Local Abattoirs: Small Farms",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/909DD3C6-2E80-46F6-824D-4BAF99AE7E02/LocalAbattoirsSmallFarms#contribution-C4E490C2-A45E-4FC2-8063-FD34A66DEE30",
+    "text": "1. What steps she is taking to help improve small farms’ access to local abattoirs.",
+    "where": "Commons Chamber",
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence bBill be read a second time",
+    "url": "https://votes.parliament.uk/votes/commons/division/2517",
+    "how": "No",
+    "result": "passed",
+    "ayes": 250,
+    "noes": 84,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+    "url": "https://votes.parliament.uk/votes/commons/division/2516",
+    "how": "Aye",
+    "result": "defeated",
+    "ayes": 81,
+    "noes": 256,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   }
+  ],
+  "sitting_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "profile_url": "/representatives/bexhill-and-battle/mp/",
+  "parliament_url": "https://members.parliament.uk/member/4860",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/rother-daily/accountability/week/2026-12-05/bexhill-and-battle-mp/",
+  "path": "/accountability/week/2026-12-05/bexhill-and-battle-mp/"
+ },
+ "2026-12-05/east-sussex-county": {
+  "subject": "east-sussex-county",
+  "kind": "council",
+  "council_key": "escc",
+  "name": "East Sussex County Council",
+  "title": "East Sussex County Council",
+  "area_only": true,
+  "blocks": {
+   "seats": [
+    {
+     "party": "Reform UK",
+     "seats": 20
+    },
+    {
+     "party": "Liberal Democrats",
+     "seats": 14
+    },
+    {
+     "party": "Green Party",
+     "seats": 10
+    },
+    {
+     "party": "Conservative",
+     "seats": 4
+    },
+    {
+     "party": "Independent",
+     "seats": 2
+    }
+   ],
+   "total": 50,
+   "majority": 26,
+   "leaders": [
+    {
+     "name": "Kathryn Field",
+     "party": "Liberal Democrats",
+     "posts": "Leader of the Liberal Democrat Group"
+    },
+    {
+     "name": "Julia Hilton",
+     "party": "Green Party",
+     "posts": "Leader of the Green Party Group and Chair of Place Scrutiny Committee"
+    },
+    {
+     "name": "Paul Redstone",
+     "party": "Conservative",
+     "posts": "Leader of the Conservative Group"
+    },
+    {
+     "name": "Johnny Denis",
+     "party": "Green Party",
+     "posts": "Deputy Leader of the Green Party Group and Chair of HOSC"
+    },
+    {
+     "name": "Andy Woolley",
+     "party": "Reform UK",
+     "posts": "Leader of the Council and Lead Member for Strategic Management"
+    },
+    {
+     "name": "Peter Griffiths",
+     "party": "Reform UK",
+     "posts": "Lead Member for Transport and Environment"
+    },
+    {
+     "name": "Paul Soane",
+     "party": "Reform UK",
+     "posts": "Lead Member for Education and Inclusion, Special Educational Needs and Disability"
+    },
+    {
+     "name": "Pete Morley",
+     "party": "Reform UK",
+     "posts": "Deputy Leader of the Council and Lead Member for Economy"
+    },
+    {
+     "name": "Victoria Carson",
+     "party": "Reform UK",
+     "posts": "Lead Member for Children and Families"
+    },
+    {
+     "name": "Stephen Chapman",
+     "party": "Reform UK",
+     "posts": "Lead Member for Resources and Climate Resilience"
+    },
+    {
+     "name": "Mark Estcourt",
+     "party": "Reform UK",
+     "posts": "Lead Member for Adult Social Care and Health"
+    },
+    {
+     "name": "Sarah Osborne",
+     "party": "Liberal Democrats",
+     "posts": "Deputy Leader of the Liberal Democrat Group"
+    }
+   ]
+  },
+  "meetings": [
+   {
+    "committee": "Place Scrutiny Committee",
+    "day": "2026-11-30",
+    "time": "10.30 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=516&MId=6827",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "ESCC Strategic Asset Plan 2026-2029 and related Property service updates",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Queensway Gateway Road - Post Project Appraisal",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Scrutiny Review of the Household Waste Recycling Site booking system",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 1,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Independent",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 2,
+      "apologies": 0,
+      "absent": 1
+     },
+     {
+      "party": "Reform UK",
+      "present": 3,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Julia Hilton",
+      "party": "Green Party",
+      "ref": "2302",
+      "url": null
+     },
+     {
+      "name": "Mark Ashdown",
+      "party": "Reform UK",
+      "ref": "5312",
+      "url": "/representatives/east-sussex-county/mark-ashdown/"
+     },
+     {
+      "name": "Becca Horn",
+      "party": "Green Party",
+      "ref": "5301",
+      "url": null
+     },
+     {
+      "name": "Sarah Jury",
+      "party": "Reform UK",
+      "ref": "5314",
+      "url": null
+     },
+     {
+      "name": "Michael Lunn",
+      "party": "Conservative",
+      "ref": "5324",
+      "url": null
+     },
+     {
+      "name": "Jack Morrell",
+      "party": "Liberal Democrats",
+      "ref": "5328",
+      "url": null
+     },
+     {
+      "name": "Hugh Parker",
+      "party": "Liberal Democrats",
+      "ref": "5325",
+      "url": null
+     },
+     {
+      "name": "Roy Peché",
+      "party": "Reform UK",
+      "ref": "5302",
+      "url": null
+     },
+     {
+      "name": "Stephen Shing",
+      "party": "Independent",
+      "ref": "43",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Donald Walmsley (Conservative)"
+    ],
+    "absent": [
+     "Stephen Holt (Liberal Democrats)"
+    ],
+    "area_councillors": [
+     "Mark Ashdown"
+    ],
+    "declarations": [],
+    "votes": []
+   },
+   {
+    "committee": "Full Council",
+    "day": "2026-12-01",
+    "time": "10.00 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Questions from County Councillors",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 4,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 8,
+      "apologies": 2,
+      "absent": 0
+     },
+     {
+      "party": "Independent",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 12,
+      "apologies": 2,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 20,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Mark Ashdown",
+      "party": "Reform UK",
+      "ref": "5312",
+      "url": "/representatives/east-sussex-county/mark-ashdown/"
+     },
+     {
+      "name": "Kathy Ballard",
+      "party": "Liberal Democrats",
+      "ref": "5321",
+      "url": null
+     },
+     {
+      "name": "Colin Belsey",
+      "party": "Conservative",
+      "ref": "53",
+      "url": null
+     },
+     {
+      "name": "Lesley Boniface",
+      "party": "Liberal Democrats",
+      "ref": "5315",
+      "url": null
+     },
+     {
+      "name": "William Boone",
+      "party": "Reform UK",
+      "ref": "5296",
+      "url": null
+     },
+     {
+      "name": "Daniel Bradley",
+      "party": "Independent",
+      "ref": "5308",
+      "url": "/representatives/east-sussex-county/daniel-bradley/"
+     },
+     {
+      "name": "Mickey Caira",
+      "party": "Reform UK",
+      "ref": "5323",
+      "url": null
+     },
+     {
+      "name": "Victoria Carson",
+      "party": "Reform UK",
+      "ref": "5310",
+      "url": "/representatives/east-sussex-county/victoria-carson/"
+     },
+     {
+      "name": "Stephen Chapman",
+      "party": "Reform UK",
+      "ref": "5320",
+      "url": null
+     },
+     {
+      "name": "Neil Cleaver",
+      "party": "Reform UK",
+      "ref": "5319",
+      "url": null
+     },
+     {
+      "name": "Christina Coleman",
+      "party": "Liberal Democrats",
+      "ref": "5306",
+      "url": null
+     },
+     {
+      "name": "Johnny Denis",
+      "party": "Green Party",
+      "ref": "2313",
+      "url": null
+     },
+     {
+      "name": "Mark Estcourt",
+      "party": "Reform UK",
+      "ref": "5322",
+      "url": null
+     },
+     {
+      "name": "Kathryn Field",
+      "party": "Liberal Democrats",
+      "ref": "22",
+      "url": "/representatives/east-sussex-county/kathryn-field/"
+     },
+     {
+      "name": "Catherine Fielding",
+      "party": "Reform UK",
+      "ref": "5311",
+      "url": null
+     },
+     {
+      "name": "Aidan Fisher",
+      "party": "Reform UK",
+      "ref": "5130",
+      "url": null
+     },
+     {
+      "name": "Peter Griffiths",
+      "party": "Reform UK",
+      "ref": "5303",
+      "url": null
+     },
+     {
+      "name": "Stephen Holt",
+      "party": "Liberal Democrats",
+      "ref": "2309",
+      "url": null
+     },
+     {
+      "name": "Becca Horn",
+      "party": "Green Party",
+      "ref": "5301",
+      "url": null
+     },
+     {
+      "name": "Amanda Jobson",
+      "party": "Green Party",
+      "ref": "5327",
+      "url": null
+     },
+     {
+      "name": "Sarah Jury",
+      "party": "Reform UK",
+      "ref": "5314",
+      "url": null
+     },
+     {
+      "name": "Charlotte Keenan",
+      "party": "Green Party",
+      "ref": "5318",
+      "url": null
+     },
+     {
+      "name": "Martin Kenward",
+      "party": "Reform UK",
+      "ref": "5298",
+      "url": "/representatives/east-sussex-county/martin-kenward/"
+     },
+     {
+      "name": "Daniel Lach",
+      "party": "Reform UK",
+      "ref": "5317",
+      "url": "/representatives/east-sussex-county/daniel-lach/"
+     },
+     {
+      "name": "Carolyn Lambert",
+      "party": "Liberal Democrats",
+      "ref": "24",
+      "url": null
+     },
+     {
+      "name": "Roger Lincoln",
+      "party": "Reform UK",
+      "ref": "5313",
+      "url": null
+     },
+     {
+      "name": "Michael Lunn",
+      "party": "Conservative",
+      "ref": "5324",
+      "url": null
+     },
+     {
+      "name": "Wendy Maples",
+      "party": "Green Party",
+      "ref": "2311",
+      "url": null
+     },
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "ref": "5307",
+      "url": "/representatives/east-sussex-county/pete-morley/"
+     },
+     {
+      "name": "Jack Morrell",
+      "party": "Liberal Democrats",
+      "ref": "5328",
+      "url": null
+     },
+     {
+      "name": "Sarah Osborne",
+      "party": "Liberal Democrats",
+      "ref": "857",
+      "url": null
+     },
+     {
+      "name": "Hugh Parker",
+      "party": "Liberal Democrats",
+      "ref": "5325",
+      "url": null
+     },
+     {
+      "name": "Roy Peché",
+      "party": "Reform UK",
+      "ref": "5302",
+      "url": null
+     },
+     {
+      "name": "Tracy Pedro",
+      "party": "Reform UK",
+      "ref": "5299",
+      "url": null
+     },
+     {
+      "name": "Stephen Potts",
+      "party": "Reform UK",
+      "ref": "5297",
+      "url": null
+     },
+     {
+      "name": "Paul Redstone",
+      "party": "Conservative",
+      "ref": "2304",
+      "url": "/representatives/east-sussex-county/paul-redstone/"
+     },
+     {
+      "name": "Stephen Shing",
+      "party": "Independent",
+      "ref": "43",
+      "url": null
+     },
+     {
+      "name": "Alan Shuttleworth",
+      "party": "Liberal Democrats",
+      "ref": "45",
+      "url": null
+     },
+     {
+      "name": "Karen Simnett",
+      "party": "Green Party",
+      "ref": "5295",
+      "url": null
+     },
+     {
+      "name": "Paul Soane",
+      "party": "Reform UK",
+      "ref": "5305",
+      "url": null
+     },
+     {
+      "name": "Colin Swansborough",
+      "party": "Liberal Democrats",
+      "ref": "854",
+      "url": null
+     },
+     {
+      "name": "Georgia Taylor",
+      "party": "Green Party",
+      "ref": "2298",
+      "url": null
+     },
+     {
+      "name": "Jo Walker",
+      "party": "Green Party",
+      "ref": "5309",
+      "url": null
+     },
+     {
+      "name": "Donald Walmsley",
+      "party": "Conservative",
+      "ref": "5294",
+      "url": "/representatives/east-sussex-county/donald-walmsley/"
+     },
+     {
+      "name": "Kelvin Williams",
+      "party": "Liberal Democrats",
+      "ref": "5304",
+      "url": null
+     },
+     {
+      "name": "Andy Woolley",
+      "party": "Reform UK",
+      "ref": "5300",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Peter Diplock (Liberal Democrats)",
+     "Shaun Dowling (Green Party)",
+     "Julia Hilton (Green Party)",
+     "Jane Reeves (Liberal Democrats)"
+    ],
+    "absent": [],
+    "area_councillors": [
+     "Daniel Bradley",
+     "Daniel Lach",
+     "Donald Walmsley",
+     "Kathryn Field",
+     "Mark Ashdown",
+     "Martin Kenward",
+     "Paul Redstone",
+     "Pete Morley",
+     "Victoria Carson"
+    ],
+    "declarations": [],
+    "votes": []
+   },
+   {
+    "committee": "SBSA - Overview and Scrutiny Committee",
+    "day": "2026-12-03",
+    "time": "2.00 pm",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=658&MId=7198",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Progress on final Prosperity Strategy products",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Green Party",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "No party listed",
+      "present": 6,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 0,
+      "apologies": 1,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Paul Marshall",
+      "party": "",
+      "ref": "5253",
+      "url": null
+     },
+     {
+      "name": "Julia Hilton",
+      "party": "Green Party",
+      "ref": "2302",
+      "url": null
+     },
+     {
+      "name": "Kathryn Field",
+      "party": "Liberal Democrats",
+      "ref": "22",
+      "url": "/representatives/east-sussex-county/kathryn-field/"
+     },
+     {
+      "name": "John Hewitt",
+      "party": "",
+      "ref": "5546",
+      "url": null
+     },
+     {
+      "name": "Lauren Lloyd",
+      "party": "",
+      "ref": "5592",
+      "url": null
+     },
+     {
+      "name": "Sam Parrott",
+      "party": "",
+      "ref": "5547",
+      "url": null
+     },
+     {
+      "name": "Ollie Sykes",
+      "party": "",
+      "ref": "5572",
+      "url": null
+     },
+     {
+      "name": "Rob Venn",
+      "party": "",
+      "ref": "5543",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Tracy Pedro (Reform UK)"
+    ],
+    "absent": [],
+    "area_councillors": [
+     "Kathryn Field"
+    ],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "cancelled": [],
+  "late_minutes": [
+   {
+    "committee": "Sussex and Brighton Strategic Authority Board",
+    "day": "2026-11-11",
+    "time": "10.00 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7188&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Draft Prosperity Strategy, Policy Prospectus and consultation",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "SBSA Investment Strategic Overview",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Support for Affordable Homes",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Statutory Instrument for the transfer of Fire and Rescue Authority functions to the Strategic Authority",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Fire and Rescue: Shadow arrangements for the setting of the precept before 1 April 2027",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Appointment of the Combined County Authority Returning Officer",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Constitution: Board Lead Member Positions and the Representatives Panel",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "No party listed",
+      "present": 4,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Jay Mercer",
+      "party": "",
+      "ref": "5503",
+      "url": null
+     },
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "ref": "5307",
+      "url": "/representatives/east-sussex-county/pete-morley/"
+     },
+     {
+      "name": "Nicholas Russell",
+      "party": "",
+      "ref": "5504",
+      "url": null
+     },
+     {
+      "name": "Bella Sankey",
+      "party": "",
+      "ref": "5251",
+      "url": null
+     },
+     {
+      "name": "Jacob Taylor",
+      "party": "",
+      "ref": "5252",
+      "url": null
+     },
+     {
+      "name": "Andy Woolley",
+      "party": "Reform UK",
+      "ref": "5300",
+      "url": null
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [
+     "Pete Morley"
+    ],
+    "declarations": [
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "text": "Councillor Morley declared an interest in Item 8 as a member of the East Sussex Fire Authority."
+     }
+    ],
+    "votes": []
+   },
+   {
+    "committee": "East Sussex Schools Forum",
+    "day": "2026-11-20",
+    "time": "9.30 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=496&MId=7457&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Matters arising and Declaration of Interests",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Local SEND Reform Plan - Update",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "AOB",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Reform UK",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Paul Soane",
+      "party": "Reform UK",
+      "ref": "5305",
+      "url": null
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "ahead": [
+   {
+    "committee": "Cabinet",
+    "day": "2026-12-08",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792",
+    "agenda": [
+     {
+      "title": "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Council Monitoring Report - Q2 2026/27",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Any other items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To agree which items are to be reported to the County Council",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Governance Committee",
+    "day": "2026-12-08",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=151&MId=6802",
+    "agenda": [
+     {
+      "title": "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Appointment to external Gatwick related groups",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Appointment to Conservators of Ashdown Forest",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26.",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Resources and Climate Resilience",
+    "day": "2026-12-08",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957",
+    "agenda": [
+     {
+      "title": "Decisions made by the Lead Cabinet Member on 15 September 2026",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "East Sussex County Council Strategic Asset Plan 2026-2029",
+      "text": "Report by the Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+      "text": "Report by the Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Any non-exempt urgent items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information",
+      "text": "Report by Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Any exempt urgent items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Sussex and Brighton Strategic Authority Board",
+    "day": "2026-12-09",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7189",
+    "agenda": [
+     {
+      "title": "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Quarter 2 Revenue Budget Monitoring 2026/27",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Development of the 2027/28 Treasury Management Strategy, Capital Strategy and Minimum Revenue Provision (MRP) Policy",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Adult Skills Fund Strategic Skills and Commissioning Plan",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Members' Allowances: report of the Independent Remuneration Panel",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Audit and Governance Committee: appointment of the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Calendar of Meetings",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Planning Committee",
+    "day": "2026-12-09",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=157&MId=6817",
+    "agenda": [
+     {
+      "title": "Traffic Regulation Orders - report(s) by the Director of Communities, Economy and Transport",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Lewes Parking Review 3 -Traffic Regulation Orders",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Health Overview and Scrutiny Committee",
+    "day": "2026-12-10",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=154&MId=6831",
+    "agenda": [
+     {
+      "title": "NHS Surrey and Sussex Winter Plan 2026/27",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Dementia Transformation Programme",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Access to General Practice",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Social Prescribing",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "HOSC future work programme",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Adult Social Care and Health",
+    "day": "2026-12-10",
+    "time": "3.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=130&MId=6869",
+    "agenda": [
+     {
+      "title": "Decisions made by the Lead Member on 19 November 2026",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Community Health & Wellbeing Workers",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Any other exempt items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Transport and Environment",
+    "day": "2026-12-14",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=177&MId=6963",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Discretionary Transport Appeal Panel",
+    "day": "2026-12-14",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=384&MId=7458",
+    "agenda": [
+     {
+      "title": "Any other non-exempt items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Exempt minutes",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Report on previous cases",
+      "text": "· Case number 21/25 · Case number 14/26 · Case number 18/26 · Case number 41/26",
+      "local": false
+     },
+     {
+      "title": "To consider if it is necessary to make an offer of transport or a change to provision in the following applications",
+      "text": "· Case number 48/26 ( to follow ) · Case number 49/26 · Case number 51/26",
+      "local": false
+     },
+     {
+      "title": "Any other exempt items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Date and time for future meetings",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Education and Inclusion, Special Educational Needs and Disability",
+    "day": "2026-12-17",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=456&MId=6936",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Lead Member for Children and Families",
+    "day": "2026-12-17",
+    "time": "2.15 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=134&MId=6946",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Lead Member for Economy",
+    "day": "2026-12-18",
+    "time": "2.30 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=145&MId=7377",
+    "agenda": [],
+    "agenda_published": false
+   }
+  ],
+  "ombudsman": [],
+  "members_url": "https://democracy.eastsussex.gov.uk/mgMemberIndex.aspx",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/rother-daily/accountability/week/2026-12-05/east-sussex-county/",
+  "path": "/accountability/week/2026-12-05/east-sussex-county/"
+ },
+ "2026-12-05/hastings-and-rye-mp": {
+  "subject": "hastings-and-rye-mp",
+  "kind": "mp",
+  "name": "Helena Dollimore",
+  "party": "Labour (Co-op)",
+  "title": "Helena Dollimore MP (Hastings and Rye)",
+  "constituency": "Hastings and Rye",
+  "posts": [],
+  "committees": [
+   "Environment, Food and Rural Affairs Committee",
+   "Statutory Instruments (Joint Committee)",
+   "Statutory Instruments (Select Committee)",
+   "National Policy Statement for Data Centres Committee"
+  ],
+  "counts": {
+   "vote": 15,
+   "speech": 0,
+   "question": 2,
+   "answer": 2,
+   "edm": 0,
+   "interest": 0,
+   "missed": 2,
+   "against_party": 0,
+   "votes_total": 17
+  },
+  "items": [
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: New Clause 1",
+    "url": "https://votes.parliament.uk/votes/commons/division/2500",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 155,
+    "noes": 305,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: Clause 3 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2499",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 303,
+    "noes": 149,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 52 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2504",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 304,
+    "noes": 77,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Amendment 17",
+    "url": "https://votes.parliament.uk/votes/commons/division/2503",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 78,
+    "noes": 302,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: New Clause 3",
+    "url": "https://votes.parliament.uk/votes/commons/division/2502",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 98,
+    "noes": 307,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 7 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2501",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 379,
+    "noes": 93,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "question",
+    "day": "2026-12-01",
+    "title": "Written question to Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48417",
+    "text": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "where": null,
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "question",
+    "day": "2026-12-01",
+    "title": "Written question to Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48414",
+    "text": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "where": null,
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
+    "url": "https://votes.parliament.uk/votes/commons/division/2505",
+    "how": "did not vote",
+    "result": "passed",
+    "ayes": 91,
+    "noes": 78,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Clause 98 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2508",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 299,
+    "noes": 144,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2507",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 104,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Clause 83 Stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2506",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 295,
+    "noes": 170,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2510",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 142,
+    "noes": 300,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 13",
+    "url": "https://votes.parliament.uk/votes/commons/division/2509",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 143,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 24",
+    "url": "https://votes.parliament.uk/votes/commons/division/2511",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 146,
+    "noes": 288,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+    "url": "https://votes.parliament.uk/votes/commons/division/2514",
+    "how": "did not vote",
+    "result": "defeated",
+    "ayes": 60,
+    "noes": 373,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: Maternity services",
+    "url": "https://votes.parliament.uk/votes/commons/division/2515",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 62,
+    "noes": 285,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence bBill be read a second time",
+    "url": "https://votes.parliament.uk/votes/commons/division/2517",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 250,
+    "noes": 84,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+    "url": "https://votes.parliament.uk/votes/commons/division/2516",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 81,
+    "noes": 256,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "answer",
+    "day": "2026-12-04",
+    "title": "Answer from Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48417",
+    "text": "The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palace of Westminster.The R&R Cl...",
+    "where": null,
+    "by": null,
+    "question": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "answer",
+    "day": "2026-12-04",
+    "title": "Answer from Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48414",
+    "text": "The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palace of Westminster.The Commons Bu...",
+    "where": null,
+    "by": null,
+    "question": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   }
+  ],
+  "sitting_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "profile_url": "/representatives/hastings-and-rye/mp/",
+  "parliament_url": "https://members.parliament.uk/member/5192",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/rother-daily/accountability/week/2026-12-05/hastings-and-rye-mp/",
+  "path": "/accountability/week/2026-12-05/hastings-and-rye-mp/"
+ },
+ "2026-12-05/rother-district": {
+  "subject": "rother-district",
+  "kind": "council",
+  "council_key": "rdc",
+  "name": "Rother District Council",
+  "title": "Rother District Council",
+  "area_only": false,
+  "blocks": {
+   "seats": [
+    {
+     "party": "Conservative",
+     "seats": 13
+    },
+    {
+     "party": "Liberal Democrats",
+     "seats": 8
+    },
+    {
+     "party": "Labour",
+     "seats": 6
+    },
+    {
+     "party": "Rother Association of Independent Councillors",
+     "seats": 6
+    },
+    {
+     "party": "Green Party",
+     "seats": 3
+    },
+    {
+     "party": "Independent",
+     "seats": 2
+    }
+   ],
+   "total": 38,
+   "majority": 20,
+   "leaders": [
+    {
+     "name": "Susan Prochak",
+     "party": "Liberal Democrats",
+     "posts": "Liberal Democrats Group Leader; Cabinet (Deputy Leader)"
+    },
+    {
+     "name": "Doug Oliver",
+     "party": "Rother Association of Independent Councillors",
+     "posts": "Cabinet (Leader)"
+    },
+    {
+     "name": "Carl Maynard",
+     "party": "Conservative",
+     "posts": "Conservative Group Leader"
+    },
+    {
+     "name": "Ruairi McCourt",
+     "party": "Labour",
+     "posts": "Cabinet"
+    },
+    {
+     "name": "Gareth Delany",
+     "party": "Labour",
+     "posts": "Labour Group Leader; Cabinet (Deputy Leader)"
+    },
+    {
+     "name": "Arren Rathbone Ariel",
+     "party": "Green Party",
+     "posts": "Cabinet"
+    },
+    {
+     "name": "Teresa Killeen",
+     "party": "Liberal Democrats",
+     "posts": "Cabinet"
+    },
+    {
+     "name": "Nicola McLaren",
+     "party": "Liberal Democrats",
+     "posts": "Cabinet"
+    },
+    {
+     "name": "Christine Bayliss",
+     "party": "Labour",
+     "posts": "Cabinet Member"
+    },
+    {
+     "name": "Polly Gray",
+     "party": "Green Party",
+     "posts": "Green Group Leader"
+    },
+    {
+     "name": "Ashan Jeeawon",
+     "party": "Rother Association of Independent Councillors",
+     "posts": "Cabinet"
+    },
+    {
+     "name": "Hazel Timpe",
+     "party": "Rother Association of Independent Councillors",
+     "posts": "Cabinet"
+    }
+   ]
+  },
+  "meetings": [
+   {
+    "committee": "Audit Committee",
+    "day": "2026-11-30",
+    "time": "6.30 pm",
+    "status": "Confirmed",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=320&MId=1165&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Scheme of Officer Delegations",
+      "decision": true,
+      "text": "The Council’s Constitution was kept under continuous review to ensure that it remained accurate, legally compliant and aligned with the Council’s organisational arrangements and operational requirements. The Council’s Annual Governance Statement identified the need to review the Scheme of Officer Delegations, which formed part of the Constitution, to provide assurance that decision-making authority remained appropriately allocated, clearly…",
+      "resolved": "RECOMMENDED: That: 1) the revised delegations set out in Appendices 1 to 3 to the report, including the amendment to Appendix 2 be approved; 2) the following general delegation be included in the Scheme of Officer Delegations for each member of the Executive Leadership Team: “The power to manage the services for which they are responsible, including taking and implementing decisions which aid in maintaining the operational effectiveness of those services and which fall within a policy decision taken by the Council.",
+      "local": false,
+      "docs": [
+       {
+        "title": "Scheme of Officer Delegations",
+        "url": "https://rother.moderngov.co.uk/documents/s17068/doc.pdf",
+        "summary": "Rother District Council’s Audit Committee is scheduled to consider a report on 30 November 2026 regarding amendments to the Scheme of Officer Delegations. The report, prepared by Monitoring Officer Philip Baker, proposes revisions to the Council’s Constitution following a review of decision-making authority. The changes affect Planning and Building Control, Property and Asset Management, and Environmental Services, Licensing and Community Safety.\n\nKey proposals include establishing a limit of £25,000 per annum for new leases and tenancies, and authorising property acquisitions and disposals up to £250,000 following consultation with Cabinet Portfolio Holders. The report recommends that the revised delegations be approved and that a general delegation be included for each Director to manage their services within existing policy frameworks. It also proposes a delegation for the Chief Executive to exercise functions delegated to any staff member. The Audit Committee is due to consider these recommendations and note the review undertaken in accordance with the Annual Governance Statement."
+       },
+       {
+        "title": "Appendix 1 - Revised Planning and Building Control Delegations",
+        "url": "https://rother.moderngov.co.uk/documents/s17069/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix 2 - Revised Property and Asset Management Delegations",
+        "url": "https://rother.moderngov.co.uk/documents/s17070/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix 3 - Revised Environmental Health Delegations",
+        "url": "https://rother.moderngov.co.uk/documents/s17071/doc.pdf",
+        "summary": ""
+       }
+      ]
+     },
+     {
+      "title": "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+      "decision": true,
+      "text": "The Procurement Hub (PH) provided professional advice and support to Council services on procurement planning, tendering, contract management and governance, ensuring compliance with the Procurement and Contracting Rules (PCRs) and relevant procurement legislation while promoting value for money, transparency and effective commercial management across the organisation.",
+      "resolved": "RESOLVED: That: 1) the procurement exemption activity undertaken during 2026/27 (to date), be noted; 2) the activity and performance of the Procurement Hub during 2026/27 (to date), be noted; and 3) the governance arrangements in place to manage procurement compliance and mitigate procurement risk, be noted.",
+      "local": true,
+      "docs": [
+       {
+        "title": "Review of Procurement Exemptions and Procurement Hub Activity 2026/27",
+        "url": "https://rother.moderngov.co.uk/documents/s17081/doc.pdf",
+        "summary": "Rother District Council’s Audit Committee is scheduled to consider a report on November 30, 2026, reviewing procurement exemptions and Procurement Hub activity for 2026/27 to date. The report, authored by Director of Resources Charlotte Spendley, proposes that the committee resolve to note the exemption activity, Hub performance, and governance arrangements, and identify any matters requiring further review.\n\nKey figures indicate two exemptions were approved to date, totaling £41,250, compared to seven exemptions worth £600,226.48 in the previous full year. The Procurement Hub supported nine exercises with a total value of approximately £17.9 million, achieving £707,000 in savings and cost avoidance. Significant projects included the Ravenside Swimming Pool and Bexhill Leisure Centre Refurbishment and De La Warr Pavilion works. The report states overall compliance with Procurement and Contracting Procedure Rules remains satisfactory, though it identifies areas for improvement such as reducing reliance on retrospective exemptions. The document notes no financial, legal, or human resource implications."
+       },
+       {
+        "title": "Appendix A - Exemption Register 2025 – 2027",
+        "url": "https://rother.moderngov.co.uk/documents/s17082/doc.pdf",
+        "summary": ""
+       }
+      ]
+     },
+     {
+      "title": "Internal Audit Report to 30 September 2026",
+      "decision": true,
+      "text": "The Audit Manager led Members through the Internal Audit Report to 30 September 2026 that gave details of audit matters and any emerging issues, not only in relation to audit but risk management and corporate governance. Two audit reviews (Temporary Accommodation Investment and Management of Stock and Capital Works – The Colonnade) were completed in the second quarter of 2026/27, both providing good or substantial assurance on the governance…",
+      "resolved": "RESOLVED: That: 1) the report be noted; 2) staff be reminded to use the Carbon and Co-Benefits Decision Support Tool when preparing committee reports; and 3) the revised Internal Audit Charter at Appendix C to the report be approved.",
+      "local": true,
+      "docs": [
+       {
+        "title": "Internal Audit Report to 30 September 2026",
+        "url": "https://rother.moderngov.co.uk/documents/s17077/doc.pdf",
+        "summary": "Rother District Council’s Audit Committee is scheduled to consider a report on 30 November 2026, covering internal audit activity for the second quarter of 2026/27. The report, authored by Audit Manager Gary Angell, proposes that the committee note the internal audit report to 30 September 2026 and approve a revised Internal Audit Charter.\n\nThe document records that two audit reviews were completed, providing good or substantial assurance, while two others remain ongoing. Three consultancy reviews were also undertaken, including assessments of the commercial property agent, legal services, and a carbon decision support tool. The property agent review raised concerns about value for money and slow rent negotiations. Regarding outstanding recommendations, eight remain from previous years, while sixty percent of the five recommendations made in the current financial year have already been implemented. The revised charter is proposed to reflect changes in the senior management structure and the Audit Manager’s line manager. The report states there are no financial, legal, or environmental implications associated with these proposals."
+       },
+       {
+        "title": "Appendix A - Reports Issued",
+        "url": "https://rother.moderngov.co.uk/documents/s17078/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix B - Progress on Recommendations",
+        "url": "https://rother.moderngov.co.uk/documents/s17079/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix C - Revised Internal Audit Charter",
+        "url": "https://rother.moderngov.co.uk/documents/s17080/doc.pdf",
+        "summary": ""
+       }
+      ]
+     },
+     {
+      "title": "Treasury Management Update - Quarters 1 & 2 2026/27",
+      "decision": true,
+      "text": "The Council’s Investment Strategy required regular reports to be presented to the Audit Committee on the Council’s treasury management activities. The Audit Committee had responsibility to provide independent scrutiny of the authority’s financial and non-financial performance to the extent that it affected the Council’s exposure to risk.",
+      "resolved": "RESOLVED: That the report be noted. ( Councillor Thomas declared an Other Registerable Interest in this matter in so far as he was Chair of the Rother DC Housing Company Ltd and in accordance with the Member’s Code of Conduct, remained in the room during the consideration thereof.)",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Risk Management Update",
+      "decision": true,
+      "text": "Members received the report of the Head of Corporate, Strategic and Neighbourhood Services, which provided a position update on Risk Management processes and the key strategic risks currently facing the Council. The Audit Committee (AC) approved a new Risk Management Policy (RMP) in September 2022.",
+      "resolved": "RESOLVED: That: 1) the report be noted; and 2) Risk 6 – Technology be divided into two separate risks (a) IT disruption due to Cyber security attached; and (b) IT disruption due to infrastructure. ( Councillor Thomas declared an Other Registerable Interest in this matter in so far as he was Chair of the Rother DC Housing Company Ltd and in accordance with the Member’s Code of Conduct, remained in the room during the consideration thereof.)",
+      "local": false,
+      "docs": [
+       {
+        "title": "Risk Management Update",
+        "url": "https://rother.moderngov.co.uk/documents/s17095/doc.pdf",
+        "summary": "Rother District Council’s Audit Committee is due to consider a Risk Management Update report on 30 November 2026. The document, prepared by Anna Evett, Head of Neighbourhood Services, proposes that the committee note the updated Corporate Risk Register. It highlights several strategic risks currently exceeding the Council’s risk appetite. Key concerns include financial pressures, with Risk 3 (failure to operate within a sustainable budget) and Risk 9 (financial risk concerning the Rother DC Housing Company) both rated at 25, the highest possible score. Risk 2, concerning high costs of rental accommodation and homelessness, also exceeds risk appetite due to escalating costs and a slowdown in house building. Additionally, Risk 4 (project delivery) has increased from 8 to 12 due to rising construction costs for major capital schemes. The report notes that the Risk Management Policy was last reviewed by Cabinet in March 2026, with the next review scheduled for March 2027. The document states there are no financial, legal, or human rights implications for the report itself, though it outlines the financial risks the Council must manage to remain sustainable."
+       },
+       {
+        "title": "Appendix 1 for Risk Management Update",
+        "url": "https://rother.moderngov.co.uk/documents/s17096/doc.pdf",
+        "summary": ""
+       }
+      ]
+     },
+     {
+      "title": "Annual Governance Statement Mid-Year Update",
+      "decision": true,
+      "text": "Consideration was given to the report of the Director of Resources, which updated Members on progress against the agreed actions in the Annual Government Statement (AGS). Members had considered the draft AGS at the meeting held on 8 June 2026.",
+      "resolved": "RESOLVED: That report be noted.",
+      "local": false,
+      "docs": [
+       {
+        "title": "Annual Governance Statement Mid-Year Update",
+        "url": "https://rother.moderngov.co.uk/documents/s17084/doc.pdf",
+        "summary": "Rother District Council’s Audit Committee is scheduled to consider a mid-year update on the Annual Governance Statement (AGS) at a meeting on 30 November 2026. The report, authored by Director of Resources Charlotte Spendley, proposes that the committee note the progress made against agreed actions from the original AGS, which was considered in June 2026.\n\nThe document outlines that seven actions were identified across five areas for the 2026/27 period, including improvements to financial documents, updates to the constitution, codes of conduct, business continuity planning, and the Local Code of Corporate Governance. These actions are scheduled for delivery between November 2026 and March 2027. While no actions have been closed yet, the report provides a snapshot of activity since the AGS was agreed. The report states there are no financial, legal, human resources, or GDPR implications. It notes that while there are no direct Local Government Reorganisation (LGR) implications, governance arrangements remain key for the transition to a successor authority. The report is not confidential."
+       },
+       {
+        "title": "Appendix A for Annual Governance Statement Mid-Year Update",
+        "url": "https://rother.moderngov.co.uk/documents/s17085/doc.pdf",
+        "summary": ""
+       }
+      ]
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 2,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Labour",
+      "present": 0,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 1,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "No party listed",
+      "present": 0,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Rother Association of Independent Councillors",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "John Barnes",
+      "party": "Conservative",
+      "ref": "116",
+      "url": "/representatives/rother-district/john-barnes/"
+     },
+     {
+      "name": "Terry Byrne",
+      "party": "Rother Association of Independent Councillors",
+      "ref": "470",
+      "url": "/representatives/rother-district/terry-byrne/"
+     },
+     {
+      "name": "Tony Biggs",
+      "party": "Conservative",
+      "ref": "1991",
+      "url": "/representatives/rother-district/tony-biggs/"
+     },
+     {
+      "name": "Polly Gray",
+      "party": "Green Party",
+      "ref": "475",
+      "url": "/representatives/rother-district/polly-gray/"
+     },
+     {
+      "name": "Richard Thomas",
+      "party": "Liberal Democrats",
+      "ref": "481",
+      "url": "/representatives/rother-district/richard-thomas/"
+     }
+    ],
+    "apologies": [
+     "Fazlul Chowdhury (Labour)",
+     "Beverley Coupar (Liberal Democrats)",
+     "Connor Winter (Conservative)",
+     "Tom Davies ()"
+    ],
+    "absent": [],
+    "area_councillors": [
+     "John Barnes",
+     "Polly Gray",
+     "Richard Thomas",
+     "Terry Byrne",
+     "Tony Biggs"
+    ],
+    "declarations": [
+     {
+      "name": "Richard Thomas",
+      "party": "Liberal Democrats",
+      "text": "Thomas Agenda Items 7 & 8 – Other Registerable Interest as Chair of Rother DC Housing Company Ltd."
+     }
+    ],
+    "votes": []
+   },
+   {
+    "committee": "Licensing and General Purposes Committee - General Licensing Panel",
+    "day": "2026-12-01",
+    "time": "10.00 am",
+    "status": "Confirmed",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=155&MId=1248&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Appointment of Chair",
+      "decision": true,
+      "text": "Councillor Biggs was duly appointed as Chair of the Panel for the Hearing.",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Application for a Premises Licence Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES",
+      "decision": true,
+      "text": "The Panel considered the Head of Environmental Services, Licensing and Community Safety’s report detailing a Premises Licence application for Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES, covering supply of alcohol (on and off sales) within the approved Premises Licence Plan at Appendix B to the report, Monday to Sunday, 10:00 to 20:00hrs.",
+      "resolved": "RESOLVED: That the application for a Premises Licence be granted as set out in Appendix 1.",
+      "local": true,
+      "docs": [
+       {
+        "title": "Application for a Premises Licence Mermaidian Rye Tea Rooms, 13 West Street, Rye, TN31 7ES",
+        "url": "https://rother.moderngov.co.uk/documents/s17034/doc.pdf",
+        "summary": "This report to the Rother District Council Licensing and General Purposes Committee, dated 1 December 2026, concerns a Premises Licence application for Mermaidian Rye Tea Rooms at 13 West Street, Rye. The applicant, The Great British Wine Company Ltd, seeks to operate the ground and basement floors as a tea room and fine wine retailer, selling alcohol on and off the premises daily from 10:00 to 20:30. The officer recommends: \"That the application for a Premises Licence be determined.\" The application was referred to the panel after receiving objections from local residents and businesses regarding noise, public safety, and nuisance within the historic Rye Citadel. While no Responsible Authorities objected, the Planning Authority noted the site is a Grade II listed building. The committee must consider the application against the four licensing objectives, specifically addressing concerns about the impact on neighbouring residential properties and the management of deliveries and waste."
+       },
+       {
+        "title": "Appendix A",
+        "url": "https://rother.moderngov.co.uk/documents/s17035/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix B",
+        "url": "https://rother.moderngov.co.uk/documents/s17036/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix C",
+        "url": "https://rother.moderngov.co.uk/documents/s17037/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix D",
+        "url": "https://rother.moderngov.co.uk/documents/s17038/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix E - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17039/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix F - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17040/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix G - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17041/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix H - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17042/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix I - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17043/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix J - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17044/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix K - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17045/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix L - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17046/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix M - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17047/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix N - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17048/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix O - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17049/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix P - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17050/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix Q - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17051/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix R - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17052/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix S - Redacted",
+        "url": "https://rother.moderngov.co.uk/documents/s17053/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Appendix 1",
+        "url": "https://rother.moderngov.co.uk/documents/s17172/doc.pdf",
+        "summary": ""
+       }
+      ]
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Labour",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Tony Biggs",
+      "party": "Conservative",
+      "ref": "1991",
+      "url": "/representatives/rother-district/tony-biggs/"
+     },
+     {
+      "name": "Gareth Delany",
+      "party": "Labour",
+      "ref": "1960",
+      "url": "/representatives/rother-district/gareth-delany/"
+     },
+     {
+      "name": "Polly Gray",
+      "party": "Green Party",
+      "ref": "475",
+      "url": "/representatives/rother-district/polly-gray/"
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [
+     "Gareth Delany",
+     "Polly Gray",
+     "Tony Biggs"
+    ],
+    "declarations": [],
+    "votes": []
+   },
+   {
+    "committee": "Standards Committee",
+    "day": "2026-12-01",
+    "time": "3.30 pm",
+    "status": "Confirmed",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Code of Conduct Complaints Monitoring and Other Standards Matters",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": [
+       {
+        "title": "Code of Conduct Complaints Monitoring and Other Standards Matters",
+        "url": "https://rother.moderngov.co.uk/documents/s17105/doc.pdf",
+        "summary": "This report to the Rother District Council Standards Committee, dated 1 December 2026, provides a six-monthly update on Code of Conduct complaints. It records that 11 new complaints were received since June 2026, with 14 total complaints concluded during the period. Of these, 12 were dismissed or withdrawn at various stages, while two were upheld. One upheld case involved Councillor Connor Winter, who agreed to a local resolution including a public statement and training following an investigation into comments made in July 2025. The report also notes that 29 attendees participated in a standards training workshop at Brede Village Hall on 21 October 2026. The officer recommends: “It be RESOLVED: That the report be noted.” The document highlights that the triage process remains effective in reducing resource use for minor complaints. It further advises that the upcoming Local Government Reorganisation will increase the number of Members, reinforcing the need for effective standards arrangements and training. The report states there are no financial, legal, or human rights implications. The Committee is asked to consider the report and agree any additional recommendations."
+       },
+       {
+        "title": "Appendix A",
+        "url": "https://rother.moderngov.co.uk/documents/s17106/doc.pdf",
+        "summary": ""
+       }
+      ]
+     },
+     {
+      "title": "Local Government and Social Care Ombudsman Complaints Monitoring",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": [
+       {
+        "title": "Local Government and Social Care Ombudsman Complaints Monitoring",
+        "url": "https://rother.moderngov.co.uk/documents/s17107/doc.pdf",
+        "summary": "Rother District Council’s Standards Committee is scheduled to meet on 1 December 2026 to review a report on Local Government and Social Care Ombudsman (LGSCO) complaints. The report, prepared by Mark Adams, Head of Digital and Customer Services, covers the period from 11 June to 10 November 2026. It records that four LGSCO complaints were determined: one was upheld regarding homelessness case management, resulting in an apology and £800 compensation; three were not investigated. The officer recommendation is that \"the report be noted.\"\n\nThe document also details 159 non-Ombudsman complaints received in the same period, including 72 Stage 1 and 18 Stage 2 complaints. It highlights that from 1 April 2026, the LGSCO enforces new complaint handling times, such as a 10-working-day response for Stage 1 complaints. The report notes that an annual performance report is now required, which the council intends to produce for the June 2027 meeting. The committee is advised to review the Ombudsman’s Good Practice guide on effective scrutiny of complaints systems."
+       },
+       {
+        "title": "Appendix 1",
+        "url": "https://rother.moderngov.co.uk/documents/s17108/doc.pdf",
+        "summary": ""
+       }
+      ]
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Labour",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "No party listed",
+      "present": 3,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Rother Association of Independent Councillors",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Terry Byrne",
+      "party": "Rother Association of Independent Councillors",
+      "ref": "470",
+      "url": "/representatives/rother-district/terry-byrne/"
+     },
+     {
+      "name": "Tony Biggs",
+      "party": "Conservative",
+      "ref": "1991",
+      "url": "/representatives/rother-district/tony-biggs/"
+     },
+     {
+      "name": "Fazlul Chowdhury",
+      "party": "Labour",
+      "ref": "1965",
+      "url": "/representatives/rother-district/fazlul-chowdhury/"
+     },
+     {
+      "name": "Polly Gray",
+      "party": "Green Party",
+      "ref": "475",
+      "url": "/representatives/rother-district/polly-gray/"
+     },
+     {
+      "name": "Teresa Killeen",
+      "party": "Liberal Democrats",
+      "ref": "1979",
+      "url": "/representatives/rother-district/teresa-killeen/"
+     },
+     {
+      "name": "Rose Durban",
+      "party": "",
+      "ref": "605",
+      "url": null
+     },
+     {
+      "name": "Martin Griffiths",
+      "party": "",
+      "ref": "1812",
+      "url": null
+     },
+     {
+      "name": "David Penfold",
+      "party": "",
+      "ref": "290",
+      "url": null
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [
+     "Fazlul Chowdhury",
+     "Polly Gray",
+     "Teresa Killeen",
+     "Terry Byrne",
+     "Tony Biggs"
+    ],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "cancelled": [],
+  "late_minutes": [],
+  "ahead": [
+   {
+    "committee": "Licensing and General Purposes Committee - Taxi and Private Hire Licensing Panel",
+    "day": "2026-12-07",
+    "time": "10.00 am",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=156&MId=1247",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Cabinet",
+    "day": "2026-12-07",
+    "time": "6.30 pm",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1158",
+    "agenda": [
+     {
+      "title": "Draft Revenue Budget 2027/28 and Draft Capital Programme 2026/27-2029/30",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Budget Monitoring 2026/27, Revenue, Capital & Savings Targets Monitoring - Quarter 2 (Period 5) Update",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Local Development Scheme - Update",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Statement of Community Involvement",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Review of the Homelessness and Rough Sleeping Strategy (2025-2030)",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Local Response to the National Plan to End Homelessness and Long-Term Rough Sleeping Plan",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Housing Development Strategy Update",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Performance Monitoring Report - Development Facility Agreement - Reference from the Shareholder Executive Committee",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Lease arrangements to facilitate replacement of Bexhill Fountain Splashpad",
+      "text": "",
+      "local": true
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Council",
+    "day": "2026-12-14",
+    "time": "6.30 pm",
+    "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=137&MId=1172",
+    "agenda": [
+     {
+      "title": "To receive apologies for absence.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To receive the Chair's communications.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To answer questions from members of the public, if any, in accordance with paragraph 11 of the Council Procedure Rules (*time limit 30 minutes).",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To answer questions from Members of the Council, if any, in accordance with paragraph 12 of the Council Procedure Rules (*time limit 30 minutes).",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the Cabinet on matters for determination by full Council at its meeting held on 7 December 2026, as under:",
+      "text": "7 December 2026 – TO FOLLOW Ø Draft Revenue Budget 2027/28 and Draft Capital Programme 2026/27-2029/30 Ø Local Development Scheme – Update",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the Audit Committee on matters for determination by the full Council at its meetings held on 28 September and 30 November 2026, as under:",
+      "text": "28 September 2026 Ø Audit Committee Annual Report (AC26/28) 30 November 2026 Ø Scheme of Officer Delegations (AC26/42)",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the HR Committee on matters for determination by the full Council at its meeting held on 19 October 2026, as under:",
+      "text": "19 October 2026 Ø HR26/12 – HR Monitoring Report 2026 - Pay Policy Statement 2026/27",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the Chief Executive on a change in Cabinet and Committee Membership.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the Chief Executive on a change in Political Balance and Committee Membership.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To receive the report of the Chief Executive on the appointment of Council Representatives to the Representatives Panel of the Sussex & Brighton Strategic Authority.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To consider appointments of company Directors to the Board of Rother DC Housing Company Ltd.",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "In accordance with Council Procedure Rule 13, consideration be given to the Motion to Council submitted by Councillor Winter.",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   }
+  ],
+  "ombudsman": [],
+  "members_url": "https://rother.moderngov.co.uk/mgMemberIndex.aspx",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/rother-daily/accountability/week/2026-12-05/rother-district/",
+  "path": "/accountability/week/2026-12-05/rother-district/"
+ },
  "2026-11-28/bexhill-and-battle-mp": {
   "subject": "bexhill-and-battle-mp",
   "kind": "mp",
