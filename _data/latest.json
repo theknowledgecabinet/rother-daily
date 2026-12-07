@@ -2,7 +2,7 @@
  "day": "2026-12-07",
  "label": "Monday 7 December 2026",
  "issue": 15,
- "edition_label": "Morning edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-12-07",
@@ -65,23 +65,43 @@
     "sunset": "15:52",
     "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-12-08",
+    "code": 53,
+    "words": "drizzle",
+    "icon": "🌦️",
+    "high": 9,
+    "low": 6,
+    "rain_chance": 14,
+    "rain_mm": 1.2,
+    "wind": 8,
+    "gusts": 14,
+    "direction": "westerly",
+    "sunrise": "07:47",
+    "sunset": "15:52",
+    "summary": "Drizzle possible (14% chance). A high of 9°C and a low of 6°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:52."
+   }
   }
  ],
  "weather": {
-  "day": "2026-12-07",
-  "code": 3,
-  "words": "cloudy",
-  "icon": "☁️",
-  "high": 8,
+  "day": "2026-12-08",
+  "code": 53,
+  "words": "drizzle",
+  "icon": "🌦️",
+  "high": 9,
   "low": 6,
-  "rain_chance": 0,
-  "rain_mm": 0.0,
+  "rain_chance": 14,
+  "rain_mm": 1.2,
   "wind": 8,
-  "gusts": 17,
-  "direction": "easterly",
-  "sunrise": "07:45",
+  "gusts": 14,
+  "direction": "westerly",
+  "sunrise": "07:47",
   "sunset": "15:52",
-  "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52."
+  "summary": "Drizzle possible (14% chance). A high of 9°C and a low of 6°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-06",
