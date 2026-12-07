@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "31 votes, 6 votes missed, 29 contributions, 3 written questions, 4 answers received",
+  "last30_text": "33 votes, 6 votes missed, 30 contributions, 3 written questions, 4 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,10 +34,10 @@
     ]
    }
   ],
-  "checked": "2026-12-07T19:51:43+00:00",
+  "checked": "2026-12-07T22:54:31+00:00",
   "last30": {
-   "vote": 31,
-   "speech": 29,
+   "vote": 33,
+   "speech": 30,
    "question": 3,
    "answer": 4,
    "edm": 0,
@@ -49,6 +49,66 @@
    {
     "day": "2026-12-07",
     "items": [
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill Second Reading - Reasoned Amendment",
+      "url": "https://votes.parliament.uk/votes/commons/division/2518",
+      "line": "Vote: European Partnership Bill Second Reading - Reasoned Amendment: voted Aye; defeated 116 to 400.",
+      "how": "Aye",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 116,
+      "noes": 400,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill: Second Reading",
+      "url": "https://votes.parliament.uk/votes/commons/division/2519",
+      "line": "Vote: European Partnership Bill: Second Reading: voted No; passed 397 to 116.",
+      "how": "No",
+      "teller": false,
+      "result": "passed",
+      "ayes": 397,
+      "noes": 116,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "speech",
+      "title": "European Partnership Bill",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-07/debates/9AF1947C-4236-474A-92F9-EFA46145A4B4/EuropeanPartnershipBill#contribution-0F1A4AA9-0A20-4A45-888F-0B83C45F0A84",
+      "line": "Spoke in \"European Partnership Bill\" (Commons Chamber): \"On a point of order, Madam Deputy Speaker. It is my understanding that Ministers and MPs cannot use props in the Chamber. Can you clarify that rule and the guidance? [Interruption.]\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "On a point of order, Madam Deputy Speaker. It is my understanding that Ministers and MPs cannot use props in the Chamber. Can you clarify that rule and the guidance? [Interruption.]",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     },
      {
       "kind": "speech",
       "title": "Ukraine",
@@ -2667,7 +2727,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 50 Commons votes recorded since 3 November 2026, they voted in 39 (78%), always with most Conservative MPs. They spoke 51 times in 16 debates (about 9,353 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 32 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 30 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 52 Commons votes recorded since 3 November 2026, they voted in 41 (79%), always with most Conservative MPs. They spoke 52 times in 17 debates (about 9,384 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 34 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 32 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2680,7 +2740,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "29 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "31 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2745,9 +2805,9 @@
     ]
    }
   ],
-  "checked": "2026-12-07T19:51:48+00:00",
+  "checked": "2026-12-07T22:54:34+00:00",
   "last30": {
-   "vote": 29,
+   "vote": 31,
    "speech": 3,
    "question": 4,
    "answer": 5,
@@ -2757,6 +2817,51 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-07",
+    "items": [
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill Second Reading - Reasoned Amendment",
+      "url": "https://votes.parliament.uk/votes/commons/division/2518",
+      "line": "Vote: European Partnership Bill Second Reading - Reasoned Amendment: voted No; defeated 116 to 400.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 116,
+      "noes": 400,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill: Second Reading",
+      "url": "https://votes.parliament.uk/votes/commons/division/2519",
+      "line": "Vote: European Partnership Bill: Second Reading: voted Aye; passed 397 to 116.",
+      "how": "Aye",
+      "teller": false,
+      "result": "passed",
+      "ayes": 397,
+      "noes": 116,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-04",
     "items": [
@@ -4353,6 +4458,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 50 Commons votes recorded since 3 November 2026, they voted in 42 (84%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 32 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 30 times."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 52 Commons votes recorded since 3 November 2026, they voted in 44 (85%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 34 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 32 times."
  }
 }
