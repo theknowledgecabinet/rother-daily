@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "31 votes, 6 votes missed, 28 contributions, 3 written questions, 4 answers received",
+  "last30_text": "31 votes, 6 votes missed, 29 contributions, 3 written questions, 4 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,10 +34,10 @@
     ]
    }
   ],
-  "checked": "2026-12-07T16:36:24+00:00",
+  "checked": "2026-12-07T19:51:43+00:00",
   "last30": {
    "vote": 31,
-   "speech": 28,
+   "speech": 29,
    "question": 3,
    "answer": 4,
    "edm": 0,
@@ -46,6 +46,31 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-07",
+    "items": [
+     {
+      "kind": "speech",
+      "title": "Ukraine",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-07/debates/E81B6EF0-B5BE-4E66-8900-774BBB423ED6/Ukraine#contribution-186EF4B0-9F1A-44C6-80EF-6C87DA382B58",
+      "line": "Spoke in \"Ukraine\" (Commons Chamber): \"I join others in putting on record my admiration for the courage of the people of Ukraine. The Secretary of State is right to describe this as a battle between tyranny and freedom, but as others have said, Russia would not be able to sustain this battle agains\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "I join others in putting on record my admiration for the courage of the people of Ukraine. The Secretary of State is right to describe this as a battle between tyranny and freedom, but as others have said, Russia would not be able to sustain this battle against freedom without the help of China. Words are not enough; when will we deliver, with our allies, the diplomatic and economic consequences for China of its continuing support for this bloodbath?",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     }
+    ]
+   },
    {
     "day": "2026-12-03",
     "items": [
@@ -2642,7 +2667,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 50 Commons votes recorded since 3 November 2026, they voted in 39 (78%), always with most Conservative MPs. They spoke 50 times in 15 debates (about 9,274 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 32 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 30 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 50 Commons votes recorded since 3 November 2026, they voted in 39 (78%), always with most Conservative MPs. They spoke 51 times in 16 debates (about 9,353 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 32 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 30 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2720,7 +2745,7 @@
     ]
    }
   ],
-  "checked": "2026-12-07T16:36:36+00:00",
+  "checked": "2026-12-07T19:51:48+00:00",
   "last30": {
    "vote": 29,
    "speech": 3,
