@@ -58,15 +58,15 @@ image:
   default: false
 checked: '2026-11-29T19:08:55+00:00'
 related:
+- url: /2026/12/07/lifted-up-community-choir-performs-at-de-la-warr-pavilion/
+  title: Lifted Up Community Choir performs at De La Warr Pavilion
+  day: '2026-12-07'
 - url: /2026/12/05/bexhill-primary-school-named-runner-up-in-active-school-of-the-year/
   title: Bexhill primary school named runner-up in Active School of the Year award
   day: '2026-12-05'
 - url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
   title: Bexhill church launches 20th Christmas Tree Festival
   day: '2026-12-04'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
 ---
 {% raw %}
 Thousands of primary school-aged children will perform at three major Sussex venues this December as part of the annual One Voice Festival of Singing. The event is produced by Create Music and Glyndebourne in partnership with De La Warr Pavilion.

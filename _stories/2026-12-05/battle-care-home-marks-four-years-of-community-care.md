@@ -60,6 +60,9 @@ related:
 - url: /2026/11/24/battle-abbey-nursery-visits-southlands-care-home-for-104th-birthday/
   title: Battle Abbey Nursery visits Southlands care home for 104th birthday
   day: '2026-11-24'
+- url: /2026/12/07/holland-harper-extends-battle-cricket-club-sponsorship/
+  title: Holland Harper extends Battle Cricket Club sponsorship
+  day: '2026-12-07'
 ---
 {% raw %}
 Hazel Lodge care home in Battle has celebrated its fourth anniversary by inviting friends and family into the home to mark four years of providing care to the local community.

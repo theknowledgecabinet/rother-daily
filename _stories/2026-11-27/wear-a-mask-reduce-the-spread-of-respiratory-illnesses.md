@@ -52,6 +52,9 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bexhill_Hospital,_Hollier%27s_Hill,_Bexhill_(June_2011)_(1).jpg
   default: false
 related:
+- url: /2026/12/07/east-sussex-healthcare-trust-board-meeting-moves-online/
+  title: East Sussex Healthcare Trust Board meeting moves online
+  day: '2026-12-07'
 - url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
   title: East Sussex council to re-house Old Hastings House residents
   day: '2026-11-27'

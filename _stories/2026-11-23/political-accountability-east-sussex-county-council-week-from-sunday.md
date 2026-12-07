@@ -77,9 +77,9 @@ related:
 - url: /2026/12/02/cabinet-to-vote-on-500k-winter-road-maintenance-fund/
   title: Cabinet to vote on £500k winter road maintenance fund
   day: '2026-12-02'
-- url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
-  title: East Sussex council to re-house Old Hastings House residents
-  day: '2026-11-27'
+- url: /2026/12/07/east-sussex-healthcare-trust-board-meeting-moves-online/
+  title: East Sussex Healthcare Trust Board meeting moves online
+  day: '2026-12-07'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/east-sussex-county/

@@ -3,7 +3,7 @@
   "name": "Bexhill",
   "slug": "bexhill",
   "url": "/place/bexhill/",
-  "count": 46,
+  "count": 49,
   "own": true
  },
  {
@@ -17,7 +17,7 @@
   "name": "Battle",
   "slug": "battle",
   "url": "/place/battle/",
-  "count": 20,
+  "count": 23,
   "own": true
  },
  {
@@ -31,7 +31,7 @@
   "name": "East Sussex",
   "slug": "east-sussex",
   "url": "/place/east-sussex/",
-  "count": 21,
+  "count": 23,
   "own": true
  }
 ]

@@ -59,15 +59,15 @@ image:
   default: false
 checked: '2026-12-04T19:07:48+00:00'
 related:
+- url: /2026/12/07/rother-district-council-holds-online-event-for-prospective-candidates/
+  title: Rother District Council holds online event for prospective candidates
+  day: '2026-12-07'
 - url: /2026/11/24/council-extends-loan-for-blackfriars-housing-scheme-to-2029/
   title: Council extends loan for Blackfriars housing scheme to 2029
   day: '2026-11-24'
 - url: /2026/11/23/rother-council-reports-14-concluded-conduct-complaints/
   title: Rother council reports 14 concluded conduct complaints
   day: '2026-11-23'
-- url: /2026/12/04/rother-council-reopens-intergenerational-grants-programme/
-  title: Rother council reopens intergenerational grants programme
-  day: '2026-12-04'
 ---
 {% raw %}
 Rother District Council held its third annual Housing Development Event in Rye on 30 November. The gathering brought together housing providers, developers, landowners, and planning professionals to focus on increasing home delivery across the district.

@@ -55,15 +55,15 @@ image:
   default: false
 checked: '2026-12-01T19:10:28+00:00'
 related:
+- url: /2026/12/07/bexhill-santa-dash-raises-funds-for-local-community/
+  title: Bexhill Santa Dash raises funds for local community
+  day: '2026-12-07'
 - url: /2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/
   title: Bexhill shops stay open late for Christmas event
   day: '2026-11-27'
 - url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
   title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
   day: '2026-11-24'
-- url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
-  title: Bexhill councillors debate High Street Rental Auction plans
-  day: '2026-11-26'
 ---
 {% raw %}
 More than 70 senior citizens from Bexhill gathered for a community party on Friday, November 27, hosted by the Bexhill Rotary Club.

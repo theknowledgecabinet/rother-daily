@@ -55,15 +55,15 @@ image:
   default: false
 checked: '2026-11-30T19:08:34+00:00'
 related:
+- url: /2026/12/07/bexhill-santa-dash-raises-funds-for-local-community/
+  title: Bexhill Santa Dash raises funds for local community
+  day: '2026-12-07'
 - url: /2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/
   title: Bexhill shops stay open late for Christmas event
   day: '2026-11-27'
 - url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
   title: Bexhill church launches 20th Christmas Tree Festival
   day: '2026-12-04'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
 ---
 {% raw %}
 Bexhill Fire Station opened its doors to the community for a family-friendly Winter Wonderland event over the weekend of November 28 and 29. Families visited to meet Santa in his Grotto, explore the station, and interact with local firefighters. The event also featured various attractions, food, and entertainment.

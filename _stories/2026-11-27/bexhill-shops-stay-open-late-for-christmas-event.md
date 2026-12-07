@@ -62,9 +62,9 @@ related:
 - url: /2026/11/30/rain-fails-to-dampen-rye-s-late-night-christmas-shopping/
   title: Rain fails to dampen Rye's late night Christmas shopping
   day: '2026-11-30'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
+- url: /2026/12/07/bexhill-santa-dash-raises-funds-for-local-community/
+  title: Bexhill Santa Dash raises funds for local community
+  day: '2026-12-07'
 ---
 {% raw %}
 Shops in St Leonards Road and the lower end of Sea Road in Bexhill stayed open until 7pm last Friday, 20 November, for a late-night shopping event. The initiative aimed to bring Christmas cheer to residents and visitors.

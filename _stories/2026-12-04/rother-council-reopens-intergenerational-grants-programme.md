@@ -68,9 +68,9 @@ related:
 - url: /2026/12/04/rother-planning-round-up-bexhill-padel-courts-and-northiam-glamping/
   title: 'Rother planning round-up: Bexhill padel courts and Northiam glamping'
   day: '2026-12-04'
-- url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
-  title: Bexhill councillors debate High Street Rental Auction plans
-  day: '2026-11-26'
+- url: /2026/12/07/rother-district-council-holds-online-event-for-prospective-candidates/
+  title: Rother District Council holds online event for prospective candidates
+  day: '2026-12-07'
 ---
 {% raw %}
 Community groups and organisations across Rother district are being invited to apply for a new round of funding aimed at bringing younger and older generations together.
