@@ -10,7 +10,7 @@
    "words": "cloudy",
    "icon": "☁️",
    "high": 8,
-   "low": 4,
+   "low": 6,
    "rain_chance": 0,
    "rain_mm": 0.0,
    "wind": 8,
@@ -18,7 +18,7 @@
    "direction": "easterly",
    "sunrise": "07:45",
    "sunset": "15:52",
-   "summary": "Cloudy. A high of 8°C and a low of 4°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52.",
+   "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52.",
    "label": "Today",
    "weekday": "Mon 7 Dec",
    "long": "Monday 7 December"
