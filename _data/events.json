@@ -77,6 +77,28 @@
   "when": "Wed 9 Dec"
  },
  {
+  "starts": "2026-12-09",
+  "ends": null,
+  "title": "A Night at the Movies: Festive Soundtracks Performed by a String Quartet",
+  "time": "5:15pm – 8:00pm",
+  "venue": "Beulah Baptist Church, Bexhill-on-Sea",
+  "places": "Bexhill",
+  "url": "https://bexhillsussex.uk/events/live-music/a-night-at-the-movies-festive-soundtracks-performed-by-a-string-quartet/",
+  "summary": "A string quartet performs festive movie soundtracks at Beulah Baptist Church. The event features two performances: a relaxed family show and a main fundraising concert for Space for Yew.",
+  "when": "Wed 9 Dec"
+ },
+ {
+  "starts": "2026-12-09",
+  "ends": null,
+  "title": "The 145 Club Jam Night",
+  "time": "7:30pm – 9:30pm",
+  "venue": "The Queen's Head Inn, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/the-145-club-jam-night/",
+  "summary": "An unplugged skiffle, folk and roots jam night for musicians, welcoming banjos, mandolins and other instruments. People who just want to sing and clap are also welcome to this free event.",
+  "when": "Wed 9 Dec"
+ },
+ {
   "starts": "2026-12-10",
   "ends": null,
   "title": "Rye Flea Market",
@@ -107,6 +129,17 @@
   "places": "Rye",
   "url": "https://ryesussex.uk/events/live-music/the-blues-cats-16/",
   "summary": "The Blues Cats rock the blues with Peter O’Donnell on guitar and vocals and Andy Ellis on bass. The set includes songs by BB King, JJ Cale, Dr John, Clapton, Etta James, Little Walter, Joe Cocker, Ray Charles, and Rod Stewart.",
+  "when": "Thu 10 Dec"
+ },
+ {
+  "starts": "2026-12-10",
+  "ends": null,
+  "title": "Chess Club",
+  "time": "5:00pm – 8:00pm",
+  "venue": "Grounded, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/community-social/chess-club/",
+  "summary": "Drop in to the Rye Chess Club at Grounded Cafe on Lion Street. Any level of ability is welcome, and food and drink are available.",
   "when": "Thu 10 Dec"
  },
  {
@@ -143,6 +176,17 @@
   "when": "Sat 12 Dec"
  },
  {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Christmas Shopping Day",
+  "time": "",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/christmas-shopping-weekend-3/",
+  "summary": "The final Christmas Shopping Day offers 10% off for everyone and 20% off for members in-store and online. Discover festive cards, wrapping paper, handmade crafts, books and toys to celebrate the Pavilion's 91st birthday.",
+  "when": "Sat 12 Dec"
+ },
+ {
   "starts": "2026-12-13",
   "ends": null,
   "title": "The Wizard of Oz",
@@ -163,5 +207,16 @@
   "url": "https://tourist.org.uk/east-sussex/rye-foreign/events/live-music/entertaining-mr-stone-2/",
   "summary": "A semi-acoustic trio performs original songs and covers from Leonard Cohen, the Beatles and Johnny Cash. The event features music for bobbing around and singing along, with pizza available from 1.30pm.",
   "when": "Sun 13 Dec"
+ },
+ {
+  "starts": "2026-12-15",
+  "ends": null,
+  "title": "School Exhibition Visits and Activities",
+  "time": "10am – 12pm, 1 – 3pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/school-exhibition-visits-and-activities/",
+  "summary": "Primary and secondary schools can book a free learning experience inspired by current exhibitions, with activities tailored to different ages, abilities and learning needs.",
+  "when": "Tue 15 Dec"
  }
 ]
