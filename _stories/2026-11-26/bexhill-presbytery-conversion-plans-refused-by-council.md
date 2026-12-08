@@ -51,6 +51,9 @@ image:
   default: false
 checked: '2026-11-26T19:07:37+00:00'
 related:
+- url: /2026/12/08/rother-planners-refuse-barn-conversion-at-giffords-farm/
+  title: Rother planners refuse barn conversion at Giffords Farm
+  day: '2026-12-08'
 - url: /2026/12/04/rother-planning-round-up-bexhill-padel-courts-and-northiam-glamping/
   title: 'Rother planning round-up: Bexhill padel courts and Northiam glamping'
   day: '2026-12-04'

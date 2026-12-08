@@ -61,9 +61,9 @@ related:
 - url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
   title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
   day: '2026-11-24'
-- url: /2026/11/30/bexhill-fire-station-hosts-winter-wonderland-for-charity/
-  title: Bexhill Fire Station hosts Winter Wonderland for charity
-  day: '2026-11-30'
+- url: /2026/12/08/bexhill-christmas-lights-switch-on-features-panto-stars-and-market/
+  title: Bexhill Christmas lights switch-on features panto stars and market
+  day: '2026-12-08'
 ---
 {% raw %}
 The Lifted Up Community Choir presented its production, A Soulful Christmas, at the De La Warr Pavilion in Bexhill. The event featured a mix of gospel, country, soul, and pop performances, creating a festive atmosphere for the audience.

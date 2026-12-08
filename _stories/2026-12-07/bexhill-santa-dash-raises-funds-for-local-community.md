@@ -62,9 +62,9 @@ related:
 - url: /2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/
   title: Bexhill shops stay open late for Christmas event
   day: '2026-11-27'
-- url: /2026/12/01/bexhill-rotary-club-hosts-party-for-over-70-senior-citizens/
-  title: Bexhill Rotary Club hosts party for over 70 senior citizens
-  day: '2026-12-01'
+- url: /2026/12/08/bexhill-christmas-lights-switch-on-features-panto-stars-and-market/
+  title: Bexhill Christmas lights switch-on features panto stars and market
+  day: '2026-12-08'
 ---
 {% raw %}
 Hundreds of Santas and their four-legged companions brought festive cheer to Bexhill seafront on Sunday, December 6, for the town's annual Santa Dash and Santa Paws. The event, organised by the Bexhill Lions Club, began at 11:30 on the promenade near the Colonnade. A warm-up session was hosted by Zoe Ward from Fit and Fab at 11am, while a snow machine added a magical touch with artificial snow.
