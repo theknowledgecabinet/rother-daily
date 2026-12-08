@@ -10,7 +10,7 @@
   "since": "1992-01-23",
   "email": "cllr.kathryn.field@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/kathryn-field/",
-  "attendance_text": "25 of 28 meetings (89%)",
+  "attendance_text": "26 of 29 meetings (90%)",
   "committees": [
    {
     "id": "141",
@@ -50,18 +50,87 @@
    }
   ],
   "tally": {
-   "expected": 28,
-   "present": 25,
+   "expected": 29,
+   "present": 26,
    "apologies": 3,
    "absent": 0,
-   "attended": 14,
+   "attended": 16,
    "substitute": 0,
    "declarations": 1,
    "votes": 4
   },
-  "rate": 89,
+  "rate": 90,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Lead Member for Resources and Climate Resilience",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957&Ver=4",
+      "business": [
+       "Decisions made by the Lead Cabinet Member on 15 September 2026",
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information"
+      ],
+      "decided": [
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification"
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Governance Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=151&MId=6802&Ver=4",
+      "business": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ],
+      "decided": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Cabinet",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792&Ver=4",
+      "business": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+       "To agree which items are to be reported to the County Council"
+      ],
+      "decided": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-03",
     "items": [
@@ -979,7 +1048,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 28 meetings and attended 25 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 14 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 29 meetings and attended 26 (90%). The comparable figure is 92% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",
@@ -1164,7 +1233,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5298",
   "also": [],
   "ref_raw": "5298",
-  "summary": "Martin Kenward is a Reform UK councillor for Bexhill East on East Sussex County Council, a councillor since May 2026. Their posts: Chairman of the County Council. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 2 committees and bodies, chairing Full Council and Regulatory Committee. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Martin Kenward is a Reform UK councillor for Bexhill East on East Sussex County Council, a councillor since May 2026. Their posts: Chairman of the County Council. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 2 committees and bodies, chairing Full Council and Regulatory Committee. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5294": {
   "name": "Donald Walmsley",
@@ -1752,7 +1821,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5294",
   "also": [],
   "ref_raw": "5294",
-  "summary": "Donald Walmsley is a Conservative councillor for Bexhill North on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 12 meetings and attended 10 (83%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting and were recorded absent without apologies at 1. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Donald Walmsley is a Conservative councillor for Bexhill North on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 12 meetings and attended 10 (83%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting and were recorded absent without apologies at 1. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5310": {
   "name": "Victoria Carson",
@@ -1765,7 +1834,7 @@
   "since": "2026-05-07",
   "email": "cllr.victoria.carson@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/victoria-carson/",
-  "attendance_text": "8 of 9 meetings (89%)",
+  "attendance_text": "9 of 10 meetings (90%)",
   "committees": [
    {
     "id": "133",
@@ -1799,16 +1868,16 @@
    }
   ],
   "tally": {
-   "expected": 9,
-   "present": 8,
+   "expected": 10,
+   "present": 9,
    "apologies": 1,
    "absent": 0,
-   "attended": 4,
+   "attended": 5,
    "substitute": 1,
    "declarations": 0,
    "votes": 2
   },
-  "rate": 89,
+  "rate": 90,
   "upcoming": [
    {
     "day": "2026-12-17",
@@ -1818,6 +1887,50 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Lead Member for Resources and Climate Resilience",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957&Ver=4",
+      "business": [
+       "Decisions made by the Lead Cabinet Member on 15 September 2026",
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information"
+      ],
+      "decided": [
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification"
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Cabinet",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792&Ver=4",
+      "business": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+       "To agree which items are to be reported to the County Council"
+      ],
+      "decided": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -2138,7 +2251,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5310",
   "also": [],
   "ref_raw": "5310",
-  "summary": "Victoria Carson is a Reform UK councillor for Bexhill South on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Children and Families. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Victoria Carson is a Reform UK councillor for Bexhill South on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Children and Families. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 6 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5307": {
   "name": "Pete Morley",
@@ -2151,7 +2264,7 @@
   "since": "2026-05-07",
   "email": "cllr.pete.morley@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/pete-morley/",
-  "attendance_text": "13 of 15 meetings (87%)",
+  "attendance_text": "14 of 16 meetings (88%)",
   "committees": [
    {
     "id": "133",
@@ -2185,16 +2298,16 @@
    }
   ],
   "tally": {
-   "expected": 15,
-   "present": 13,
+   "expected": 16,
+   "present": 14,
    "apologies": 2,
    "absent": 0,
-   "attended": 2,
+   "attended": 4,
    "substitute": 0,
    "declarations": 1,
    "votes": 2
   },
-  "rate": 87,
+  "rate": 88,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -2210,6 +2323,75 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Lead Member for Resources and Climate Resilience",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957&Ver=4",
+      "business": [
+       "Decisions made by the Lead Cabinet Member on 15 September 2026",
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information"
+      ],
+      "decided": [
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification"
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Governance Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=151&MId=6802&Ver=4",
+      "business": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ],
+      "decided": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Cabinet",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792&Ver=4",
+      "business": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+       "To agree which items are to be reported to the County Council"
+      ],
+      "decided": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -2614,7 +2796,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5307",
   "also": [],
   "ref_raw": "5307",
-  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 15 meetings and attended 13 (87%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 16 meetings and attended 14 (88%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5317": {
   "name": "Daniel Lach",
@@ -2884,7 +3066,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5317",
   "also": [],
   "ref_raw": "5317",
-  "summary": "Daniel Lach is a Reform UK councillor for Brede Valley and Marsham on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Daniel Lach is a Reform UK councillor for Brede Valley and Marsham on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-2304": {
   "name": "Paul Redstone",
@@ -2897,7 +3079,7 @@
   "since": "2021-05-06",
   "email": "cllr.paul.redstone@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/paul-redstone/",
-  "attendance_text": "24 of 25 meetings (96%)",
+  "attendance_text": "25 of 26 meetings (96%)",
   "committees": [
    {
     "id": "285",
@@ -2937,11 +3119,11 @@
    }
   ],
   "tally": {
-   "expected": 25,
-   "present": 24,
+   "expected": 26,
+   "present": 25,
    "apologies": 1,
    "absent": 0,
-   "attended": 20,
+   "attended": 21,
    "substitute": 0,
    "declarations": 2,
    "votes": 4
@@ -2956,6 +3138,58 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Governance Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=151&MId=6802&Ver=4",
+      "business": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ],
+      "decided": [
+       "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+       "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+       "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+       "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+       "Appointment to external Gatwick related groups",
+       "Appointment to Conservators of Ashdown Forest",
+       "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26."
+      ]
+     },
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Cabinet",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792&Ver=4",
+      "business": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+       "To agree which items are to be reported to the County Council"
+      ],
+      "decided": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -3954,7 +4188,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=2304",
   "also": [],
   "ref_raw": "2304",
-  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 25 meetings and attended 24 (96%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 26 meetings and attended 25 (96%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 21 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5312": {
   "name": "Mark Ashdown",
@@ -4264,7 +4498,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5312",
   "also": [],
   "ref_raw": "5312",
-  "summary": "Mark Ashdown is a Reform UK councillor for Rother North West on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 91% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Mark Ashdown is a Reform UK councillor for Rother North West on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 7 (100%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5308": {
   "name": "Daniel Bradley",
@@ -4507,7 +4741,7 @@
    }
   ],
   "ref_raw": "5308",
-  "summary": "Daniel Bradley is an Independent councillor for Rye and Eastern Rother on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 91% for all East Sussex County Council councillors in this area. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 1 committee or body. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Daniel Bradley is an Independent councillor for Rye and Eastern Rother on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 92% for all East Sussex County Council councillors in this area. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 1 committee or body. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "rdc-469": {
   "name": "Christine Bayliss",
