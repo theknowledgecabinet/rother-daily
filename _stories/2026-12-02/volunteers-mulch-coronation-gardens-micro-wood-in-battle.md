@@ -55,6 +55,10 @@ image:
   page: ''
   default: false
 checked: '2026-12-02T19:07:39+00:00'
+related:
+- url: /2026/12/08/volunteers-care-for-rother-micro-woods-during-national-tree-week/
+  title: Volunteers care for Rother micro woods during National Tree Week
+  day: '2026-12-08'
 ---
 {% raw %}
 A group of volunteers gathered at Coronation Gardens Recreation Ground in Battle on Friday 27 November to help with the Micro Wood project.

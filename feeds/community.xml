@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/rother-daily/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Bexhill, Battle, Rye and the Rother villages, morning and evening.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:34:10 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 19:06:58 +0000</lastBuildDate>
+  <item>
+    <title>Volunteers care for Rother micro woods during National Tree Week</title>
+    <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/08/volunteers-care-for-rother-micro-woods-during-national-tree-week/</link>
+    <guid isPermaLink="false">story-105</guid>
+    <pubDate>Tue, 08 Dec 2026 19:06:58 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Community volunteers joined Rother District Council officers to maintain the district’s three micro woods during National Tree Week, which ran from 21 to 29 November. The sites are located at Bulverhythe Recreation Ground in Bexhill, Coronation Gardens Recreation Ground in Battle, and Mason Field in Rye.</description>
+    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/105/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Bexhill Christmas lights switch-on features panto stars and market</title>
     <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/08/bexhill-christmas-lights-switch-on-features-panto-stars-and-market/</link>
@@ -537,17 +548,6 @@
     <category>Community &amp; people</category>
     <description>Rye Players are preparing to stage their largest town pantomime yet, Cinderella, in December. The production is being built on the goodwill of local residents and professionals who have donated their time and skills.</description>
     <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/36/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Camber Sands named among UK&#x27;s best beaches for winter walks</title>
-    <link>https://theknowledgecabinet.github.io/rother-daily/2026/11/26/camber-sands-named-among-uk-s-best-beaches-for-winter-walks/</link>
-    <guid isPermaLink="false">story-35</guid>
-    <pubDate>Thu, 26 Nov 2026 19:10:40 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Camber Sands has been named one of the best beaches in the UK for a winter walk. The site, which features the only sand dune system in East Sussex, was included on Beachlets&#x27; list of the top 10 beaches for the season.</description>
-    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/35/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
