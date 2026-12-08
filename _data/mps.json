@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "34 votes, 6 votes missed, 30 contributions, 3 written questions, 4 answers received",
+  "last30_text": "37 votes, 6 votes missed, 32 contributions, 3 written questions, 4 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,10 +34,10 @@
     ]
    }
   ],
-  "checked": "2026-12-08T16:51:55+00:00",
+  "checked": "2026-12-08T20:02:55+00:00",
   "last30": {
-   "vote": 34,
-   "speech": 30,
+   "vote": 37,
+   "speech": 32,
    "question": 3,
    "answer": 4,
    "edm": 0,
@@ -49,6 +49,66 @@
    {
     "day": "2026-12-08",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2521",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a): voted Aye; defeated 114 to 305.",
+      "how": "Aye",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 114,
+      "noes": 305,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2522",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b): voted No; defeated 9 to 360.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 9,
+      "noes": 360,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2523",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): voted No; passed 324 to 112.",
+      "how": "No",
+      "teller": false,
+      "result": "passed",
+      "ayes": 324,
+      "noes": 112,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Northern Ireland poll (criteria and evidence): Ten Minute Rule",
@@ -68,6 +128,46 @@
       "category": null,
       "supporters": null,
       "where": null
+     },
+     {
+      "kind": "speech",
+      "title": "Hospice Services: Funding",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/70F5AA63-4831-439F-A3D3-77EF2D9DF6A6/HospiceServicesFunding#contribution-D176D649-03ED-47AC-8912-54F18CAC07F5",
+      "line": "Spoke in \"Hospice Services: Funding\" (Westminster Hall): \"I begin by paying tribute to St Michael’s hospice, Demelza and Chestnut Tree House, which all do an amazing job of looking after my constituents, including by providing specialist care for children at the end of life. Every single member of staff at those hosp\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "I begin by paying tribute to St Michael’s hospice, Demelza and Chestnut Tree House, which all do an amazing job of looking after my constituents, including by providing specialist care for children at the end of life. Every single member of staff at those hospices is a great credit to the compassion shown in healthcare and to what we can do for people facing enormous challenges. But those hospices face challenges of their own, including financial challenges, not least because of the enormous pay increase they had to find from their charitable funds because of Labour’s national insurance increase. Jenna, a nurse from Demelza hospice—",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Westminster Hall"
+     },
+     {
+      "kind": "speech",
+      "title": "Hospice Services: Funding",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/70F5AA63-4831-439F-A3D3-77EF2D9DF6A6/HospiceServicesFunding#contribution-489221BD-9AF1-4CF4-BFA9-BE022C082387",
+      "line": "Spoke in \"Hospice Services: Funding\" (Westminster Hall): \"I would like to speak up for Jenna, a nurse at Demelza hospice. She has worked there for 20 years next week, which is an enormous contribution to the welfare of some of my constituents. She asked me to come to this debate to say that hospices need greater fina\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "I would like to speak up for Jenna, a nurse at Demelza hospice. She has worked there for 20 years next week, which is an enormous contribution to the welfare of some of my constituents. She asked me to come to this debate to say that hospices need greater financial support. We still do not have the multi-year service framework, which I am sure the Minister will be as frustrated about as the rest of us. The Prime Minister said earlier this year that reforming funding for hospices was a priority for him, but we have seen no progress on that or an indication of what it might look like. I was one of the Members who voted against the assisted dying Bill, but I made a pledge to myself when I did that I would dedicate whatever energy I could to ensure that everybody—on both sides of the debate and whatever they might want from hospice care—was properly looked after. I think that that is somethi",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Westminster Hall"
      }
     ]
    },
@@ -2752,7 +2852,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 53 Commons votes recorded since 3 November 2026, they voted in 42 (79%), always with most Conservative MPs. They spoke 52 times in 17 debates (about 9,386 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 34 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 32 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 56 Commons votes recorded since 3 November 2026, they voted in 45 (80%), always with most Conservative MPs. They spoke 54 times in 18 debates (about 9,738 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 35 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 33 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2765,7 +2865,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "31 votes, 9 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "32 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2830,21 +2930,81 @@
     ]
    }
   ],
-  "checked": "2026-12-08T16:52:06+00:00",
+  "checked": "2026-12-08T20:03:01+00:00",
   "last30": {
-   "vote": 31,
+   "vote": 32,
    "speech": 3,
    "question": 4,
    "answer": 5,
    "edm": 0,
    "interest": 0,
-   "missed": 9,
+   "missed": 11,
    "against_party": 0
   },
   "days": [
    {
     "day": "2026-12-08",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2521",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a): voted No; defeated 114 to 305.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 114,
+      "noes": 305,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2522",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b): did not vote; defeated 9 to 360.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 9,
+      "noes": 360,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2523",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): did not vote; passed 324 to 112.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "passed",
+      "ayes": 324,
+      "noes": 112,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Northern Ireland poll (criteria and evidence): Ten Minute Rule",
@@ -4508,6 +4668,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 53 Commons votes recorded since 3 November 2026, they voted in 44 (83%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 34 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 32 times."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 56 Commons votes recorded since 3 November 2026, they voted in 45 (80%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 35 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 33 times."
  }
 }
