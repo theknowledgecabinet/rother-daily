@@ -1325,7 +1325,7 @@
    "constituency": "Bexhill and Battle",
    "url": "/representatives/bexhill-and-battle/mp/",
    "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-   "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 52 Commons votes recorded since 3 November 2026, they voted in 41 (79%), always with most Conservative MPs. They spoke 52 times in 17 debates (about 9,384 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 34 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 32 times.",
+   "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 52 Commons votes recorded since 3 November 2026, they voted in 41 (79%), always with most Conservative MPs. They spoke 52 times in 17 debates (about 9,386 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 12 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 34 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 32 times.",
    "since": "2026-11-03",
    "votes_total": 52,
    "votes_cast": 41,
@@ -1333,7 +1333,7 @@
    "rate": 79,
    "against_party": 0,
    "speeches": 52,
-   "speech_words": 9384,
+   "speech_words": 9386,
    "debates": 17,
    "top_debates": [
     {
