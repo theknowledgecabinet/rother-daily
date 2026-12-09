@@ -2310,12 +2310,6 @@
   "rate": 88,
   "upcoming": [
    {
-    "day": "2026-12-09",
-    "time": "10.00 am",
-    "committee": "Sussex and Brighton Strategic Authority Board",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7189"
-   },
-   {
     "day": "2026-12-18",
     "time": "2.30 pm",
     "committee": "Lead Member for Economy",
@@ -3123,20 +3117,13 @@
    "present": 25,
    "apologies": 1,
    "absent": 0,
-   "attended": 21,
+   "attended": 20,
    "substitute": 0,
    "declarations": 2,
    "votes": 4
   },
   "rate": 96,
-  "upcoming": [
-   {
-    "day": "2026-12-09",
-    "time": "10.30 am",
-    "committee": "Planning Committee",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=157&MId=6817"
-   }
-  ],
+  "upcoming": [],
   "days": [
    {
     "day": "2026-12-08",
@@ -4157,29 +4144,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "attended",
-      "role": "Other councillor",
-      "committee": "Lead Member for Transport and Environment",
-      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=177&MId=6470&Ver=4",
-      "business": [
-       "Decisions made by the Lead Cabinet Member on 10 November 2025",
-       "East Sussex Freight Strategy 2025 - 2050",
-       "East Sussex Rail Strategy 2025 - 2050",
-       "Eastbourne Town Centre Phase 2B Experimental Traffic Regulation Orders"
-      ],
-      "decided": [
-       "East Sussex Freight Strategy 2025 - 2050",
-       "East Sussex Rail Strategy 2025 - 2050",
-       "Eastbourne Town Centre Phase 2B Experimental Traffic Regulation Orders"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://democracy.eastsussex.gov.uk/mgUserInfo.aspx?UID=2304",
@@ -4188,7 +4152,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=2304",
   "also": [],
   "ref_raw": "2304",
-  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 26 meetings and attended 25 (96%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 21 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 26 meetings and attended 25 (96%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5312": {
   "name": "Mark Ashdown",
@@ -4754,7 +4718,7 @@
   "since": "2023-05-09",
   "email": "cllr.christine.bayliss@rother.gov.uk",
   "url": "/representatives/rother-district/christine-bayliss/",
-  "attendance_text": "19 of 21 meetings (90%)",
+  "attendance_text": "18 of 20 meetings (90%)",
   "committees": [
    {
     "id": "153",
@@ -4794,8 +4758,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 19,
+   "expected": 20,
+   "present": 18,
    "apologies": 2,
    "absent": 0,
    "attended": 5,
@@ -5435,32 +5399,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Deputy Leader",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=469",
@@ -5469,7 +5407,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=469",
   "also": [],
   "ref_raw": "469",
-  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 21 meetings and attended 19 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
+  "summary": "Christine Bayliss is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. Their posts: Cabinet Member. In the last 12 months they were expected at 20 meetings and attended 18 (90%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 3 meetings."
  },
  "rdc-1949": {
   "name": "Ruairi McCourt",
@@ -5482,7 +5420,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Ruairi.McCourt@rother.gov.uk",
   "url": "/representatives/rother-district/ruairi-mccourt/",
-  "attendance_text": "11 of 21 meetings (52%)",
+  "attendance_text": "10 of 20 meetings (50%)",
   "committees": [
    {
     "id": "153",
@@ -5522,16 +5460,16 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 11,
+   "expected": 20,
+   "present": 10,
    "apologies": 8,
    "absent": 2,
    "attended": 1,
    "substitute": 0,
-   "declarations": 1,
+   "declarations": 0,
    "votes": 0
   },
-  "rate": 52,
+  "rate": 50,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -6062,38 +6000,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     },
-     {
-      "kind": "declaration",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "text": "McCourt Agenda Item 10 – Other Registerable Interest as a Member of the Bexhill Community Land Trust."
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1949",
@@ -6102,7 +6008,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1949",
   "also": [],
   "ref_raw": "1949",
-  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 11 (52%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 8 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Ruairi McCourt is a Labour councillor for Bexhill Central on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 10 (50%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 8 meetings and were recorded absent without apologies at 2. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "rdc-476": {
   "name": "Ashan Jeeawon",
@@ -6115,7 +6021,7 @@
   "since": "2023-05-09",
   "email": "cllr.ashan.jeeawon@rother.gov.uk",
   "url": "/representatives/rother-district/ashan-jeeawon/",
-  "attendance_text": "13 of 19 meetings (68%)",
+  "attendance_text": "13 of 18 meetings (72%)",
   "committees": [
    {
     "id": "153",
@@ -6143,16 +6049,16 @@
    }
   ],
   "tally": {
-   "expected": 19,
+   "expected": 18,
    "present": 13,
-   "apologies": 6,
+   "apologies": 5,
    "absent": 0,
    "attended": 0,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 68,
+  "rate": 72,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -6622,32 +6528,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=476",
@@ -6656,7 +6536,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=476",
   "also": [],
   "ref_raw": "476",
-  "summary": "Ashan Jeeawon is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 13 (68%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 6 meetings. They sit on 4 committees and bodies."
+  "summary": "Ashan Jeeawon is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 13 (72%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 5 meetings. They sit on 4 committees and bodies."
  },
  "rdc-117": {
   "name": "Doug Oliver",
@@ -6669,7 +6549,7 @@
   "since": "2023-05-09",
   "email": "cllr.doug.oliver@rother.gov.uk",
   "url": "/representatives/rother-district/doug-oliver/",
-  "attendance_text": "22 of 22 meetings (100%)",
+  "attendance_text": "21 of 21 meetings (100%)",
   "committees": [
    {
     "id": "153",
@@ -6697,8 +6577,8 @@
    }
   ],
   "tally": {
-   "expected": 22,
-   "present": 22,
+   "expected": 21,
+   "present": 21,
    "apologies": 0,
    "absent": 0,
    "attended": 7,
@@ -7371,32 +7251,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Leader",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=117",
@@ -7405,7 +7259,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=117",
   "also": [],
   "ref_raw": "117",
-  "summary": "Doug Oliver is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 22 meetings and attended 22 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Human Resources Committee and Shareholder Executive Committee (Sub-Committee of Cabinet)."
+  "summary": "Doug Oliver is a Rother Association of Independent Councillors councillor for Bexhill Collington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 21 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Human Resources Committee and Shareholder Executive Committee (Sub-Committee of Cabinet)."
  },
  "rdc-1957": {
   "name": "Andrew Hayward",
@@ -9688,7 +9542,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=475",
   "also": [],
   "ref_raw": "475",
-  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 32 meetings and attended 32 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Polly Gray is a Green Party councillor for Bexhill Old Town & Worsham on Rother District Council, a councillor since May 2023. Their posts: Green Group Leader. In the last 12 months they were expected at 32 meetings and attended 32 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 11 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-130": {
   "name": "Charles Clark",
@@ -10102,7 +9956,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Gareth.Delany@rother.gov.uk",
   "url": "/representatives/rother-district/gareth-delany/",
-  "attendance_text": "23 of 26 meetings (88%)",
+  "attendance_text": "22 of 25 meetings (88%)",
   "committees": [
    {
     "id": "136",
@@ -10154,8 +10008,8 @@
    }
   ],
   "tally": {
-   "expected": 26,
-   "present": 23,
+   "expected": 25,
+   "present": 22,
    "apologies": 2,
    "absent": 1,
    "attended": 2,
@@ -10826,32 +10680,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1960",
@@ -10860,7 +10688,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1960",
   "also": [],
   "ref_raw": "1960",
-  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 26 meetings and attended 23 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Gareth Delany is a Labour councillor for Bexhill Pebsham & St Michaels on Rother District Council, a councillor since May 2023. Their posts: Labour Group Leader. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 79% for its Labour councillors here. They sent apologies for 2 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-482": {
   "name": "Hazel Timpe",
@@ -10873,7 +10701,7 @@
   "since": "2023-05-09",
   "email": "cllr.hazel.timpe@rother.gov.uk",
   "url": "/representatives/rother-district/hazel-timpe/",
-  "attendance_text": "18 of 21 meetings (86%)",
+  "attendance_text": "17 of 20 meetings (85%)",
   "committees": [
    {
     "id": "153",
@@ -10919,16 +10747,16 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 18,
+   "expected": 20,
+   "present": 17,
    "apologies": 3,
    "absent": 0,
    "attended": 4,
    "substitute": 0,
-   "declarations": 12,
+   "declarations": 11,
    "votes": 0
   },
-  "rate": 86,
+  "rate": 85,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -11589,38 +11417,6 @@
       "text": "Timpe Agenda Item 7 – Other Registerable Interest as a Trustee of the De La Warr Pavilion and a Member of Bexhill-on-Sea Town Council."
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     },
-     {
-      "kind": "declaration",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "text": "Timpe Agenda Item 6 – Other Registerable Interest as a Trustee of the De La Warr Pavilion and a Member of Bexhill-on-Sea Town Council."
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=482",
@@ -11629,7 +11425,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=482",
   "also": [],
   "ref_raw": "482",
-  "summary": "Hazel Timpe is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies. They declared an interest at 12 meetings."
+  "summary": "Hazel Timpe is a Rother Association of Independent Councillors councillor for Bexhill Sackville on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 89% for its Rother Association of Independent Councillors councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 7 committees and bodies. They declared an interest at 11 meetings."
  },
  "rdc-470": {
   "name": "Terry Byrne",
@@ -14788,7 +14584,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Arren.Rathbone.Ariel@rother.gov.uk",
   "url": "/representatives/rother-district/arren-rathbone-ariel/",
-  "attendance_text": "20 of 20 meetings (100%)",
+  "attendance_text": "19 of 19 meetings (100%)",
   "committees": [
    {
     "id": "153",
@@ -14822,8 +14618,8 @@
    }
   ],
   "tally": {
-   "expected": 20,
-   "present": 20,
+   "expected": 19,
+   "present": 19,
    "apologies": 0,
    "absent": 0,
    "attended": 1,
@@ -15345,32 +15141,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1972",
@@ -15379,7 +15149,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1972",
   "also": [],
   "ref_raw": "1972",
-  "summary": "Arren Rathbone Ariel is a Green Party councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 20 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Arren Rathbone Ariel is a Green Party councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 19 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting."
  },
  "rdc-481": {
   "name": "Richard Thomas",
@@ -16129,7 +15899,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=481",
   "also": [],
   "ref_raw": "481",
-  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
+  "summary": "Richard Thomas is a Liberal Democrat councillor for Bexhill St Stephens on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 5 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 13 meetings."
  },
  "rdc-1850": {
   "name": "Neil Gordon",
@@ -18632,7 +18402,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2227",
   "also": [],
   "ref_raw": "2227",
-  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
+  "summary": "Nicola McLaren is a Liberal Democrat councillor for Catsfield & Crowhurst on Rother District Council, a councillor since June 2025. In the last 12 months they were expected at 22 meetings and attended 20 (91%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies, chairing Climate Change Steering Group. They declared an interest at 6 meetings."
  },
  "rdc-654": {
   "name": "Lizzie Hacking",
@@ -20150,7 +19920,7 @@
   "since": "2023-05-09",
   "email": "Cllr.Teresa.Killeen@rother.gov.uk",
   "url": "/representatives/rother-district/teresa-killeen/",
-  "attendance_text": "26 of 28 meetings (93%)",
+  "attendance_text": "25 of 27 meetings (93%)",
   "committees": [
    {
     "id": "153",
@@ -20190,8 +19960,8 @@
    }
   ],
   "tally": {
-   "expected": 28,
-   "present": 26,
+   "expected": 27,
+   "present": 25,
    "apologies": 2,
    "absent": 0,
    "attended": 20,
@@ -21293,32 +21063,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=1979",
@@ -21327,7 +21071,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1979",
   "also": [],
   "ref_raw": "1979",
-  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 28 meetings and attended 26 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Teresa Killeen (MBE) is a Liberal Democrat councillor for Hurst Green & Ticehurst on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 27 meetings and attended 25 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "rdc-136": {
   "name": "Kathryn Field",
@@ -21340,7 +21084,7 @@
   "since": "2023-05-09",
   "email": "cllr.kathryn.field@rother.gov.uk",
   "url": "/representatives/rother-district/kathryn-field/",
-  "attendance_text": "16 of 18 meetings (89%)",
+  "attendance_text": "15 of 17 meetings (88%)",
   "committees": [
    {
     "id": "137",
@@ -21368,16 +21112,16 @@
    }
   ],
   "tally": {
-   "expected": 18,
-   "present": 16,
+   "expected": 17,
+   "present": 15,
    "apologies": 2,
    "absent": 0,
    "attended": 2,
    "substitute": 1,
-   "declarations": 7,
+   "declarations": 6,
    "votes": 0
   },
-  "rate": 89,
+  "rate": 88,
   "upcoming": [
    {
     "day": "2026-12-14",
@@ -21927,38 +21671,6 @@
       "text": "Field Agenda Item 7 – Other Registerable Interest as a Trustee of the De La Warr Pavilion. ?"
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     },
-     {
-      "kind": "declaration",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "text": "Field Agenda Item 6 – Other Registerable Interest as a Trustee of the De La Warr Pavilion."
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=136",
@@ -21973,7 +21685,7 @@
    }
   ],
   "ref_raw": "136",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 18 meetings and attended 16 (89%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 7 meetings."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 17 meetings and attended 15 (88%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-1741": {
   "name": "Sue Burton",
@@ -22530,7 +22242,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1741",
   "also": [],
   "ref_raw": "1741",
-  "summary": "Sue Burton is a Green Party councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 99% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 5 meetings."
+  "summary": "Sue Burton is a Green Party councillor for North Battle, Netherfield & Whatlington on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 86% for all Rother District Council councillors in this area and 98% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 5 meetings."
  },
  "rdc-1991": {
   "name": "Tony Biggs",
@@ -23729,7 +23441,7 @@
   "since": "2023-05-09",
   "email": null,
   "url": "/representatives/rother-district/susan-prochak/",
-  "attendance_text": "18 of 18 meetings (100%)",
+  "attendance_text": "17 of 17 meetings (100%)",
   "committees": [
    {
     "id": "153",
@@ -23751,8 +23463,8 @@
    }
   ],
   "tally": {
-   "expected": 18,
-   "present": 18,
+   "expected": 17,
+   "present": 17,
    "apologies": 0,
    "absent": 0,
    "attended": 7,
@@ -24396,32 +24108,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-08",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Deputy Leader",
-      "committee": "Cabinet",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=153&MId=1056&Ver=4",
-      "business": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ],
-      "decided": [
-       "Budget Monitoring 2025/26, Revenue, Capital & Savings Targets Monitoring - Quarter 2 Update",
-       "Hurst Green Neighbourhood Plan",
-       "Draft Local Plan Consultation (Regulation 18)",
-       "Bexhill Neighbourhood Plan First 4 Year Investment Intentions and Engagement",
-       "East Sussex Housing Partnership Strategy and preparing for Devolution and Local Government Re-Organisation"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://rother.moderngov.co.uk/mgUserInfo.aspx?UID=112",
@@ -24430,7 +24116,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=112",
   "also": [],
   "ref_raw": "112",
-  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Susan Prochak (MBE) is a Liberal Democrat councillor for Robertsbridge on Rother District Council, a councillor since May 2023. Their posts: Liberal Democrats Group Leader. In the last 12 months they were expected at 17 meetings and attended 17 (100%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-1982": {
   "name": "Cheryl Creaser",
@@ -25856,7 +25542,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1722",
   "also": [],
   "ref_raw": "1722",
-  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 8 (40%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 11 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
+  "summary": "Beverley Coupar is a Liberal Democrat councillor for Sedlescombe & Westfield on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 20 meetings and attended 8 (40%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 11 meetings and were recorded absent without apologies at 1. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 8 committees and bodies. They declared an interest at 4 meetings."
  },
  "rdc-139": {
   "name": "Carl Maynard",
@@ -26982,7 +26668,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=471",
   "also": [],
   "ref_raw": "471",
-  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
+  "summary": "Mrs Vikki Cook is a Liberal Democrat councillor for South Battle & Telham on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 19 meetings and attended 16 (84%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 6 meetings."
  },
  "rdc-479": {
   "name": "Andrew Mier",
@@ -27686,7 +27372,7 @@
   "declarations_page": "https://rother.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=479",
   "also": [],
   "ref_raw": "479",
-  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 84% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Andrew Mier is a Liberal Democrat councillor for Southern Rother on Rother District Council, a councillor since May 2023. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 86% for all Rother District Council councillors in this area and 83% for its Liberal Democrats councillors here. They sent apologies for 2 meetings. They also attended 12 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 2 meetings."
  },
  "rdc-1987": {
   "name": "Tim Grohne",
