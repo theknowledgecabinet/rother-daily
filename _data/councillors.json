@@ -3073,7 +3073,7 @@
   "since": "2021-05-06",
   "email": "cllr.paul.redstone@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/paul-redstone/",
-  "attendance_text": "25 of 26 meetings (96%)",
+  "attendance_text": "26 of 27 meetings (96%)",
   "committees": [
    {
     "id": "285",
@@ -3113,8 +3113,8 @@
    }
   ],
   "tally": {
-   "expected": 26,
-   "present": 25,
+   "expected": 27,
+   "present": 26,
    "apologies": 1,
    "absent": 0,
    "attended": 20,
@@ -3125,6 +3125,22 @@
   "rate": 96,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-09",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Vice Chair",
+      "committee": "Planning Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=157&MId=6817&Ver=4",
+      "business": [
+       "Lewes Parking Review 3 -Traffic Regulation Orders"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-12-08",
     "items": [
@@ -4152,7 +4168,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=2304",
   "also": [],
   "ref_raw": "2304",
-  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 26 meetings and attended 25 (96%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Paul Redstone is a Conservative councillor for Northern Rother on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Conservative Group. In the last 12 months they were expected at 27 meetings and attended 26 (96%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 92% for its Conservative councillors here. They sent apologies for 1 meeting. They also attended 20 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5312": {
   "name": "Mark Ashdown",
@@ -4495,14 +4511,7 @@
    "votes": 2
   },
   "rate": 86,
-  "upcoming": [
-   {
-    "day": "2026-12-17",
-    "time": "2.15 pm",
-    "committee": "Lead Member for Children and Families",
-    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=134&MId=6946"
-   }
-  ],
+  "upcoming": [],
   "days": [
    {
     "day": "2026-12-01",
@@ -8793,7 +8802,7 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Standards Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199&Ver=4",
       "business": [
        "Code of Conduct Complaints Monitoring and Other Standards Matters",
        "Local Government and Social Care Ombudsman Complaints Monitoring"
@@ -11600,7 +11609,7 @@
       "how": "present",
       "role": "Chair",
       "committee": "Standards Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199&Ver=4",
       "business": [
        "Code of Conduct Complaints Monitoring and Other Standards Matters",
        "Local Government and Social Care Ombudsman Complaints Monitoring"
@@ -12375,7 +12384,7 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Standards Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199&Ver=4",
       "business": [
        "Code of Conduct Complaints Monitoring and Other Standards Matters",
        "Local Government and Social Care Ombudsman Complaints Monitoring"
@@ -20226,7 +20235,7 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Standards Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199&Ver=4",
       "business": [
        "Code of Conduct Complaints Monitoring and Other Standards Matters",
        "Local Government and Social Care Ombudsman Complaints Monitoring"
@@ -22616,7 +22625,7 @@
       "how": "present",
       "role": "Vice-Chair",
       "committee": "Standards Committee",
-      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199",
+      "url": "https://rother.moderngov.co.uk/ieListDocuments.aspx?CId=319&MId=1199&Ver=4",
       "business": [
        "Code of Conduct Complaints Monitoring and Other Standards Matters",
        "Local Government and Social Care Ombudsman Complaints Monitoring"
