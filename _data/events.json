@@ -143,6 +143,61 @@
   "when": "Thu 10 Dec"
  },
  {
+  "starts": "2026-12-10",
+  "ends": null,
+  "title": "Jam Night with Stormy-T & Bluesmans Lane",
+  "time": "7:00pm",
+  "venue": "The Custom Cafe, Bexhill-on-Sea",
+  "places": "Bexhill",
+  "url": "https://bexhillsussex.uk/events/live-music/jam-night-with-stormyt-bluesmans-lane-3/",
+  "summary": "A weekly jam session hosted by Stormy-T and Bluesmans Lane where anyone can take part or spectate. All styles are welcome, including solo performances.",
+  "when": "Thu 10 Dec"
+ },
+ {
+  "starts": "2026-12-10",
+  "ends": "2027-02-25",
+  "title": "Youth Club (school years 7 to 9)",
+  "time": "4pm-5.30pm",
+  "venue": "De La Warr Pavilion Studio, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/blueprint-gather-y7to9/",
+  "summary": "A free, relaxed after-school space for young people in Years 7 to 9 to hang out, make friends, and enjoy snacks and optional activities.",
+  "when": "Thu 10 Dec"
+ },
+ {
+  "starts": "2026-12-10",
+  "ends": "2027-02-25",
+  "title": "Youth Club (school years 10 to 13)",
+  "time": "6pm",
+  "venue": "De La Warr Pavilion Studio, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/blueprint-gather-y10to13/",
+  "summary": "A free, relaxed after-school space for young people in Years 10 to 13 to hang out, do homework, and enjoy snacks. No booking is required, just drop in.",
+  "when": "Thu 10 Dec"
+ },
+ {
+  "starts": "2026-12-11",
+  "ends": null,
+  "title": "Rye Country Market",
+  "time": "10:00am – 11:30am",
+  "venue": "Rye Community Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-country-market/",
+  "summary": "A weekly market selling local produce including cakes, preserves, free range eggs, seasonal vegetables and fruit, unusual plants and handmade crafts.",
+  "when": "Fri 11 Dec"
+ },
+ {
+  "starts": "2026-12-11",
+  "ends": null,
+  "title": "Side by Side",
+  "time": "8:00pm – 11:00pm",
+  "venue": "The Grapevine Champagne and Jazz Bar, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/live-music/side-by-side-2/",
+  "summary": "A piano and vocal jazz duo performs jazz standards and their own re-jazzed current and pop classics.",
+  "when": "Fri 11 Dec"
+ },
+ {
   "starts": "2026-12-12",
   "ends": null,
   "title": "Breakfast with Santa",
