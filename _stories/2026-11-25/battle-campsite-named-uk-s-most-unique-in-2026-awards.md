@@ -61,6 +61,9 @@ related:
 - url: /2026/11/23/crowhurst-park-lodges-wins-hoseasons-guest-satisfaction-award/
   title: Crowhurst Park Lodges wins Hoseasons guest satisfaction award
   day: '2026-11-23'
+- url: /2026/12/09/battle-town-council-opens-2026-27-community-award-nominations/
+  title: Battle Town Council opens 2026/27 Community Award nominations
+  day: '2026-12-09'
 ---
 {% raw %}
 Beech Estate Campsite in Battle has been named the most unique site in the UK at the 2026 Campsites.co.uk Camping and Glamping Awards.

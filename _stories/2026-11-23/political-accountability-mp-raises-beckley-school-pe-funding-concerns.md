@@ -73,9 +73,9 @@ related:
 - url: /2026/11/28/mp-launches-survey-over-royal-mail-delays-in-bexhill-and-pevensey/
   title: MP launches survey over Royal Mail delays in Bexhill and Pevensey
   day: '2026-11-28'
-- url: /2026/12/03/bexhill-and-battle-mp-votes-on-finance-bill-and-heathrow-motion/
-  title: Bexhill and Battle MP votes on Finance Bill and Heathrow motion
-  day: '2026-12-03'
+- url: /2026/12/09/bexhill-mp-urges-government-to-remove-barriers-for-mobile-slaughter/
+  title: Bexhill MP urges Government to remove barriers for mobile slaughter units
+  day: '2026-12-09'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/bexhill-and-battle-mp/

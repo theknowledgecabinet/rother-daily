@@ -55,6 +55,9 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/09/battle-town-council-opens-2026-27-community-award-nominations/
+  title: Battle Town Council opens 2026/27 Community Award nominations
+  day: '2026-12-09'
 - url: /2026/12/02/battle-town-council-shares-december-tip-on-reducing-plastic-waste/
   title: Battle Town Council shares December tip on reducing plastic waste
   day: '2026-12-02'

@@ -58,12 +58,12 @@ related:
 - url: /2026/12/07/chess-club-volunteer-needed/
   title: Chess Club Volunteer Needed!
   day: '2026-12-07'
+- url: /2026/12/09/battle-town-council-opens-2026-27-community-award-nominations/
+  title: Battle Town Council opens 2026/27 Community Award nominations
+  day: '2026-12-09'
 - url: /2026/11/23/battle-christmas-events-begin-with-fair-and-light-switch-on/
   title: Battle Christmas events begin with fair and light switch-on
   day: '2026-11-23'
-- url: /2026/12/01/bexhill-and-battle-mp-urges-residents-to-shop-local-for-christmas/
-  title: Bexhill and Battle MP urges residents to shop local for Christmas
-  day: '2026-12-01'
 ---
 {% raw %}
 Battle Town Council has published its December 'Greener Living in Battle' tip, encouraging residents to reduce plastic waste by using refillable water bottles.
