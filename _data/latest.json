@@ -25,19 +25,19 @@
   },
   {
    "day": "2026-12-10",
-   "code": 55,
-   "words": "heavy drizzle",
-   "icon": "🌧️",
+   "code": 61,
+   "words": "light rain",
+   "icon": "🌦️",
    "high": 12,
    "low": 10,
    "rain_chance": 76,
    "rain_mm": 2.2,
-   "wind": 14,
-   "gusts": 28,
+   "wind": 15,
+   "gusts": 30,
    "direction": "westerly",
    "sunrise": "07:49",
    "sunset": "15:52",
-   "summary": "Heavy drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west. Sunrise 07:49, sunset 15:52.",
+   "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:49, sunset 15:52.",
    "label": "Tomorrow",
    "weekday": "Thu 10 Dec",
    "long": "Thursday 10 December"
@@ -106,9 +106,9 @@
  "briefing": {
   "day": "2026-12-09",
   "url": "/assets/podcast/2026-12-09.mp3",
-  "seconds": 214,
-  "bytes": 855884,
-  "length": "4 min"
+  "seconds": 466,
+  "bytes": 1862540,
+  "length": "8 min"
  },
  "video": {
   "id": "Vin5GZxQ5pU",
