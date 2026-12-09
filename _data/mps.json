@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "37 votes, 6 votes missed, 32 contributions, 3 written questions, 4 answers received",
+  "last30_text": "39 votes, 6 votes missed, 32 contributions, 3 written questions, 4 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -34,9 +34,9 @@
     ]
    }
   ],
-  "checked": "2026-12-09T12:06:03+00:00",
+  "checked": "2026-12-09T15:11:30+00:00",
   "last30": {
-   "vote": 37,
+   "vote": 39,
    "speech": 32,
    "question": 3,
    "answer": 4,
@@ -46,6 +46,51 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-09",
+    "items": [
+     {
+      "kind": "vote",
+      "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
+      "url": "https://votes.parliament.uk/votes/commons/division/2524",
+      "line": "Vote: Draft Adult Social Care Negotiating Body for England Regulations 2026: voted No; passed 357 to 104.",
+      "how": "No",
+      "teller": false,
+      "result": "passed",
+      "ayes": 357,
+      "noes": 104,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Opposition day: Curriculum review",
+      "url": "https://votes.parliament.uk/votes/commons/division/2525",
+      "line": "Vote: Opposition day: Curriculum review: voted Aye; defeated 96 to 300.",
+      "how": "Aye",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 96,
+      "noes": 300,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-08",
     "items": [
@@ -2827,7 +2872,7 @@
     ]
    }
   ],
-  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 56 Commons votes recorded since 3 November 2026, they voted in 45 (80%), always with most Conservative MPs. They spoke 54 times in 18 debates (about 9,738 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 11 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 35 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 33 times."
+  "summary": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle. Of the 58 Commons votes recorded since 3 November 2026, they voted in 47 (81%), always with most Conservative MPs. They spoke 54 times in 18 debates (about 9,738 words); most often in \"Welfare\", \"MOD Bicester and Illegal Migrants\" and \"Topical Questions\". They tabled 11 written questions, most often to the Treasury (4) and the Ministry of Justice (3). On the 37 votes where both the area's MPs voted, Dr Kieran Mullan and Helena Dollimore voted the same way 2 times and opposite ways 35 times."
  },
  "hastings-and-rye": {
   "slug": "hastings-and-rye",
@@ -2840,7 +2885,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "32 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "34 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2905,9 +2950,9 @@
     ]
    }
   ],
-  "checked": "2026-12-09T12:06:10+00:00",
+  "checked": "2026-12-09T15:11:35+00:00",
   "last30": {
-   "vote": 32,
+   "vote": 34,
    "speech": 3,
    "question": 4,
    "answer": 5,
@@ -2917,6 +2962,51 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-09",
+    "items": [
+     {
+      "kind": "vote",
+      "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
+      "url": "https://votes.parliament.uk/votes/commons/division/2524",
+      "line": "Vote: Draft Adult Social Care Negotiating Body for England Regulations 2026: voted Aye; passed 357 to 104.",
+      "how": "Aye",
+      "teller": false,
+      "result": "passed",
+      "ayes": 357,
+      "noes": 104,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Opposition day: Curriculum review",
+      "url": "https://votes.parliament.uk/votes/commons/division/2525",
+      "line": "Vote: Opposition day: Curriculum review: voted No; defeated 96 to 300.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 96,
+      "noes": 300,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-08",
     "items": [
@@ -4643,6 +4733,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 56 Commons votes recorded since 3 November 2026, they voted in 45 (80%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 35 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 33 times."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 58 Commons votes recorded since 3 November 2026, they voted in 47 (81%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2). On the 37 votes where both the area's MPs voted, Helena Dollimore and Dr Kieran Mullan voted the same way 2 times and opposite ways 35 times."
  }
 }
