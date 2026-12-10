@@ -597,7 +597,7 @@
    "apologies": 2,
    "absent": 1,
    "other": 3,
-   "declarations": 4,
+   "declarations": 5,
    "votes": 0,
    "rate": 88,
    "committees": 8
@@ -622,7 +622,7 @@
    "apologies": 3,
    "absent": 0,
    "other": 4,
-   "declarations": 11,
+   "declarations": 12,
    "votes": 0,
    "rate": 86,
    "committees": 7
@@ -872,7 +872,7 @@
    "apologies": 2,
    "absent": 0,
    "other": 4,
-   "declarations": 6,
+   "declarations": 7,
    "votes": 0,
    "rate": 91,
    "committees": 5
@@ -1202,7 +1202,7 @@
      "apologies": 25,
      "absent": 1,
      "other": 61,
-     "declarations": 43,
+     "declarations": 44,
      "rate": 83
     },
     {
@@ -1213,7 +1213,7 @@
      "apologies": 21,
      "absent": 4,
      "other": 20,
-     "declarations": 9,
+     "declarations": 10,
      "rate": 78
     },
     {
@@ -1224,7 +1224,7 @@
      "apologies": 11,
      "absent": 1,
      "other": 16,
-     "declarations": 22,
+     "declarations": 23,
      "rate": 89
     },
     {
@@ -1256,7 +1256,7 @@
    "apologies": 87,
    "absent": 9,
    "other": 163,
-   "declarations": 104,
+   "declarations": 107,
    "rate": 86
   },
   {
