@@ -132,6 +132,17 @@
   "when": "Fri 11 Dec"
  },
  {
+  "starts": "2026-12-11",
+  "ends": null,
+  "title": "Brede Farmers’ Market",
+  "time": "10:00am – 12:00pm",
+  "venue": "Brede Village Hall, Brede",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/brede/events/shopping-fairs-markets/brede-farmers-market/",
+  "summary": "A weekly market at Brede Village Hall offering fresh local produce, including award-winning lamb and fish, alongside hand-crafted goods and refreshments.",
+  "when": "Fri 11 Dec"
+ },
+ {
   "starts": "2026-12-12",
   "ends": null,
   "title": "Breakfast with Santa",
@@ -176,6 +187,39 @@
   "when": "Sat 12 Dec"
  },
  {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Rye Craft Market",
+  "time": "10:00am – 4:00pm",
+  "venue": "St Mary's Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/shopping-fairs-markets/rye-craft-market/",
+  "summary": "A monthly craft market offering hand-made crafts, original artwork and prints from local crafters and artists, including pottery, jewellery and knitwear.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Christmas Fayre",
+  "time": "11:00am – 5:00pm",
+  "venue": "Jempson's Superstore, Peasmarsh",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/peasmarsh/events/festivals-and-carnivals/rye-christmas-festival/christmas-fayre-3/",
+  "summary": "A festive celebration of local food, drink and gifts. Meet local producers and suppliers, enjoy live music, seasonal tastings and samples, and discover unique gifts from the local community.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Jingle Bell Rock Family Disco & Santa’s Little Makers",
+  "time": "12:00pm – 3:00pm",
+  "venue": "Rye Leisure Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/festivals-and-carnivals/rye-christmas-festival/jingle-bell-rock-family-disco-santas-little-makers/",
+  "summary": "Enjoy seasonal crafts, Christmas tunes and festive dancing in the studio and café. Wear your Christmas jumper. £6 per person.",
+  "when": "Sat 12 Dec"
+ },
+ {
   "starts": "2026-12-13",
   "ends": null,
   "title": "The Wizard of Oz",
@@ -207,5 +251,16 @@
   "url": "https://www.dlwp.com/event/school-exhibition-visits-and-activities/",
   "summary": "Primary and secondary schools can book a free learning experience inspired by current exhibitions, with activities tailored to different ages, abilities and learning needs.",
   "when": "Tue 15 Dec"
+ },
+ {
+  "starts": "2026-12-16",
+  "ends": null,
+  "title": "CROSSTOWN CONCERTS PRESENT: BELLE & SEBASTIAN",
+  "time": "7pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/belle-sebastian/",
+  "summary": "Belle & Sebastian perform 'If You're Feeling Sinister' in full, followed by a second set of favourites, with support from Feel.",
+  "when": "Wed 16 Dec"
  }
 ]
