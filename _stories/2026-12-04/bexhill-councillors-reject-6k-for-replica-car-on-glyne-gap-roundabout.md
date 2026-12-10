@@ -62,6 +62,9 @@ related:
 - url: /2026/12/02/cabinet-to-vote-on-500k-winter-road-maintenance-fund/
   title: Cabinet to vote on £500k winter road maintenance fund
   day: '2026-12-02'
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 ---
 {% raw %}
 Bexhill Town Council has voted against using up to £6,000 from its reserves to fund a traffic risk assessment for a replica vintage racing car. The decision was made at a town council meeting on Wednesday, November 25.

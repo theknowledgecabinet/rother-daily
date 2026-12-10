@@ -61,12 +61,12 @@ related:
 - url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
   title: Bexhill councillors debate High Street Rental Auction plans
   day: '2026-11-26'
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 - url: /2026/11/27/bexhill-community-hub-opening-date-revealed/
   title: Bexhill community hub opening date revealed
   day: '2026-11-27'
-- url: /2026/12/04/rother-planning-round-up-bexhill-padel-courts-and-northiam-glamping/
-  title: 'Rother planning round-up: Bexhill padel courts and Northiam glamping'
-  day: '2026-12-04'
 ---
 {% raw %}
 Rother District Council has allocated £1.3 million from the Community Infrastructure Levy to local projects. The CIL is a charge on developments over a certain size to fund the building and upgrading of public facilities that will be needed to support growth.

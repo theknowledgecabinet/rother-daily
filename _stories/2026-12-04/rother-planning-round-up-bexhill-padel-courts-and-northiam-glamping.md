@@ -60,14 +60,14 @@ image:
   default: false
 checked: '2026-12-04T19:11:35+00:00'
 related:
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 - url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
   title: Bexhill councillors debate High Street Rental Auction plans
   day: '2026-11-26'
 - url: /2026/12/04/rother-council-reopens-intergenerational-grants-programme/
   title: Rother council reopens intergenerational grants programme
-  day: '2026-12-04'
-- url: /2026/12/04/rother-council-hosts-housing-event-to-tackle-homelessness/
-  title: Rother council hosts housing event to tackle homelessness
   day: '2026-12-04'
 ---
 {% raw %}

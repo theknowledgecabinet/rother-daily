@@ -65,9 +65,9 @@ related:
 - url: /2026/12/07/rother-district-council-holds-online-event-for-prospective-candidates/
   title: Rother District Council holds online event for prospective candidates
   day: '2026-12-07'
-- url: /2026/11/30/rother-residents-can-pay-35-for-winter-garden-waste-bin/
-  title: Rother residents can pay £35 for winter garden waste bin
-  day: '2026-11-30'
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 ---
 {% raw %}
 Rother District Council’s Overview and Scrutiny Committee met on 16 November to review the council’s financial position and performance for the second quarter of 2026/27. A report to the committee, prepared by the Director of Resources, forecasts a revenue surplus of £668,000 at the end of the year. This surplus is driven by favourable financing costs.

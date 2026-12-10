@@ -62,9 +62,9 @@ related:
 - url: /2026/11/27/rother-council-seeks-views-on-extending-dog-control-rules/
   title: Rother council seeks views on extending dog control rules
   day: '2026-11-27'
-- url: /2026/12/07/rother-district-council-holds-online-event-for-prospective-candidates/
-  title: Rother District Council holds online event for prospective candidates
-  day: '2026-12-07'
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 ---
 {% raw %}
 Rother District Council has launched a winter offer for its garden waste service. Residents who join between 1 December 2026 and 31 January 2027 can pay £35 for their first brown bin. This covers fortnightly collections until 14 July 2027.

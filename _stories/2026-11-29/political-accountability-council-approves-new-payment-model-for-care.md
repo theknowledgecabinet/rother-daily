@@ -68,9 +68,9 @@ related:
 - url: /2026/11/27/east-sussex-council-to-re-house-old-hastings-house-residents/
   title: East Sussex council to re-house Old Hastings House residents
   day: '2026-11-27'
-- url: /2026/12/07/east-sussex-healthcare-trust-board-meeting-moves-online/
-  title: East Sussex Healthcare Trust Board meeting moves online
-  day: '2026-12-07'
+- url: /2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/
+  title: East Sussex council urges residents to use free Warm Home Check service
+  day: '2026-12-10'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/east-sussex-county/

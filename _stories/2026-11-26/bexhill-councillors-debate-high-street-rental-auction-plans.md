@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-11-26T19:12:13+00:00'
 related:
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 - url: /2026/12/04/rother-planning-round-up-bexhill-padel-courts-and-northiam-glamping/
   title: 'Rother planning round-up: Bexhill padel courts and Northiam glamping'
   day: '2026-12-04'
 - url: /2026/11/27/cil-funds-1-3m-for-bexhill-hub-and-village-projects/
   title: CIL funds £1.3m for Bexhill hub and village projects
   day: '2026-11-27'
-- url: /2026/12/04/rother-council-hosts-housing-event-to-tackle-homelessness/
-  title: Rother council hosts housing event to tackle homelessness
-  day: '2026-12-04'
 ---
 {% raw %}
 Bexhill Town Council has discussed Rother District Council’s proposal to use High Street Rental Auction powers in the town centre. The scheme aims to bring persistently vacant commercial properties back into use.

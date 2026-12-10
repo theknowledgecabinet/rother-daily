@@ -60,6 +60,9 @@ related:
 - url: /2026/12/07/east-sussex-healthcare-trust-board-meeting-moves-online/
   title: East Sussex Healthcare Trust Board meeting moves online
   day: '2026-12-07'
+- url: /2026/12/10/east-sussex-healthcare-nhs-trust-celebrates-165-apprentices/
+  title: East Sussex Healthcare NHS Trust celebrates 165 apprentices
+  day: '2026-12-10'
 ---
 {% raw %}
 The Bexhill Irvine Unit has received a new SonoSite MT Ultrasound System, the first of its kind introduced within East Sussex Healthcare NHS Trust. The portable device is designed to support specialist rehabilitation and injection services for patients with complex needs following a stroke, brain injury, or neurological diagnosis.

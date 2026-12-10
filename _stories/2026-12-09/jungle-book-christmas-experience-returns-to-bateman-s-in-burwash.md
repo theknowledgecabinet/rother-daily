@@ -52,6 +52,10 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bateman%27s.jpg
   default: false
 checked: '2026-12-09T19:08:06+00:00'
+related:
+- url: /2026/12/10/lamb-house-in-rye-opens-for-georgian-christmas-experience/
+  title: Lamb House in Rye opens for Georgian Christmas experience
+  day: '2026-12-10'
 ---
 {% raw %}
 Bateman’s in Burwash is hosting a Jungle Book-themed Christmas experience for visitors over the festive period. The Grade 1 listed building, constructed in 1634, was the home of author Rudyard Kipling for over 30 years.

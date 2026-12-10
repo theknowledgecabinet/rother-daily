@@ -58,15 +58,15 @@ image:
   default: false
 checked: '2026-12-07T19:06:42+00:00'
 related:
+- url: /2026/12/10/east-sussex-healthcare-nhs-trust-celebrates-165-apprentices/
+  title: East Sussex Healthcare NHS Trust celebrates 165 apprentices
+  day: '2026-12-10'
 - url: /2026/11/23/political-accountability-east-sussex-county-council-week-from-sunday/
   title: 'Political accountability: East Sussex County Council, week from Sunday 15 November to Saturday 21 November 2026'
   day: '2026-11-23'
 - url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
   title: 'Political accountability: Council approves new payment model for care homes'
   day: '2026-11-29'
-- url: /2026/11/27/wear-a-mask-reduce-the-spread-of-respiratory-illnesses/
-  title: 'Wear a mask: reduce the spread of respiratory illnesses'
-  day: '2026-11-27'
 ---
 {% raw %}
 The next public Trust Board Meeting for East Sussex Healthcare NHS Trust will be held online rather than in person. The Trust, which runs Conquest and Bexhill hospitals, announced the change on 7 December 2026.

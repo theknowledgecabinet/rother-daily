@@ -57,6 +57,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-23T19:10:33+00:00'
+related:
+- url: /2026/12/10/westfield-lights-festival-honours-late-founder-ken-munday/
+  title: Westfield lights festival honours late founder Ken Munday
+  day: '2026-12-10'
 ---
 {% raw %}
 Tributes have been paid to Kenneth Stevens, a well-known figure in Bexhill who died peacefully in his sleep on November 6, aged 90, at the Conquest Hospital. His niece, Kate, said he was a beloved local presence, often remembered for writing, performing in, and making costumes for pantomimes.

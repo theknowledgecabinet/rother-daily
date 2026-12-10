@@ -56,6 +56,9 @@ image:
   default: false
 checked: '2026-12-07T19:08:37+00:00'
 related:
+- url: /2026/12/10/battle-construction-firm-wins-sussex-business-award/
+  title: Battle construction firm wins Sussex Business Award
+  day: '2026-12-10'
 - url: /2026/12/05/battle-care-home-marks-four-years-of-community-care/
   title: Battle care home marks four years of community care
   day: '2026-12-05'

@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/10/rother-council-approves-bexhill-fountain-lease-and-notes-budget-gap/
+  title: Rother Council approves Bexhill fountain lease and notes budget gap
+  day: '2026-12-10'
 - url: /2026/12/04/rother-council-hosts-housing-event-to-tackle-homelessness/
   title: Rother council hosts housing event to tackle homelessness
   day: '2026-12-04'
 - url: /2026/11/27/rother-council-seeks-views-on-extending-dog-control-rules/
   title: Rother council seeks views on extending dog control rules
   day: '2026-11-27'
-- url: /2026/11/26/bexhill-councillors-debate-high-street-rental-auction-plans/
-  title: Bexhill councillors debate High Street Rental Auction plans
-  day: '2026-11-26'
 ---
 {% raw %}
 Rother District Council has agreed to extend the Development Facility Agreement for its housing company until 31 July 2029. The decision was made by the Shareholder Executive Committee on 18 November at the Town Hall in Bexhill-on-Sea.
