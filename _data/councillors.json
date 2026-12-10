@@ -2264,7 +2264,7 @@
   "since": "2026-05-07",
   "email": "cllr.pete.morley@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/pete-morley/",
-  "attendance_text": "14 of 16 meetings (88%)",
+  "attendance_text": "15 of 17 meetings (88%)",
   "committees": [
    {
     "id": "133",
@@ -2298,8 +2298,8 @@
    }
   ],
   "tally": {
-   "expected": 16,
-   "present": 14,
+   "expected": 17,
+   "present": 15,
    "apologies": 2,
    "absent": 0,
    "attended": 4,
@@ -2317,6 +2317,36 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-09",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Sussex and Brighton Strategic Authority Board",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7189",
+      "business": [
+       "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+       "Quarter 2 Revenue Budget Monitoring 2026/27",
+       "Development of the 2027/28 Treasury Management Strategy, Capital Strategy and Minimum Revenue Provision (MRP) Policy",
+       "Adult Skills Fund Strategic Skills and Commissioning Plan",
+       "Members' Allowances: report of the Independent Remuneration Panel",
+       "Audit and Governance Committee: appointment of the Chair",
+       "Calendar of Meetings"
+      ],
+      "decided": [
+       "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+       "Quarter 2 Revenue Budget Monitoring 2026/27",
+       "Development of the 2027/28 Treasury Management Strategy, Capital Strategy and Minimum Revenue Provision (MRP) Policy",
+       "Adult Skills Fund Strategic Skills and Commissioning Plan",
+       "Members' Allowances: report of the Independent Remuneration Panel",
+       "Audit and Governance Committee: appointment of the Chair",
+       "Calendar of Meetings"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-08",
     "items": [
@@ -2790,7 +2820,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5307",
   "also": [],
   "ref_raw": "5307",
-  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 16 meetings and attended 14 (88%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Pete Morley is a Reform UK councillor for Bexhill West on East Sussex County Council, a councillor since May 2026. Their posts: Deputy Leader of the Council and Lead Member for Economy. In the last 12 months they were expected at 17 meetings and attended 15 (88%). The comparable figure is 92% for all East Sussex County Council councillors in this area and 93% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 5 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5317": {
   "name": "Daniel Lach",

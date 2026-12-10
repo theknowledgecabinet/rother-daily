@@ -1,8 +1,8 @@
 {
- "day": "2026-12-09",
- "label": "Wednesday 9 December 2026",
- "issue": 17,
- "edition_label": "Evening edition",
+ "day": "2026-12-10",
+ "label": "Thursday 10 December 2026",
+ "issue": 18,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-10",
@@ -50,58 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-09",
-    "code": 51,
-    "words": "light drizzle",
-    "icon": "🌦️",
-    "high": 11,
-    "low": 9,
-    "rain_chance": 19,
-    "rain_mm": 0.6,
-    "wind": 10,
-    "gusts": 20,
-    "direction": "westerly",
-    "sunrise": "07:48",
-    "sunset": "15:52",
-    "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:48, sunset 15:52."
-   }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": {
     "day": "2026-12-10",
-    "code": 61,
-    "words": "light rain",
-    "icon": "🌦️",
+    "code": 63,
+    "words": "rain",
+    "icon": "🌧️",
     "high": 12,
     "low": 10,
-    "rain_chance": 76,
-    "rain_mm": 2.2,
-    "wind": 15,
-    "gusts": 30,
+    "rain_chance": 80,
+    "rain_mm": 4.5,
+    "wind": 17,
+    "gusts": 34,
     "direction": "westerly",
     "sunrise": "07:49",
     "sunset": "15:52",
-    "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:49, sunset 15:52."
+    "summary": "Rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 34 mph. Sunrise 07:49, sunset 15:52."
    }
   }
  ],
  "weather": {
   "day": "2026-12-10",
-  "code": 61,
-  "words": "light rain",
-  "icon": "🌦️",
+  "code": 63,
+  "words": "rain",
+  "icon": "🌧️",
   "high": 12,
   "low": 10,
-  "rain_chance": 76,
-  "rain_mm": 2.2,
-  "wind": 15,
-  "gusts": 30,
+  "rain_chance": 80,
+  "rain_mm": 4.5,
+  "wind": 17,
+  "gusts": 34,
   "direction": "westerly",
   "sunrise": "07:49",
   "sunset": "15:52",
-  "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:49, sunset 15:52."
+  "summary": "Rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 34 mph. Sunrise 07:49, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-09",
@@ -117,12 +97,17 @@
   "thumb": "/assets/video/2026-12-09.jpg"
  },
  "otd": {
-  "day": "2026-12-09",
-  "url": "/on-this-day/2026-12-09/",
-  "year": 1864,
-  "title": "9th (Rye) Cinque Ports Rifle Volunteer Corps"
+  "day": "2026-12-10",
+  "url": "/on-this-day/2026-12-10/",
+  "year": 2017,
+  "title": "Chaplin announces three gigs for Christmas album release"
  },
  "days": [
+  {
+   "day": "2026-12-10",
+   "url": "/2026/12/10/",
+   "label": "Thu 10 Dec"
+  },
   {
    "day": "2026-12-09",
    "url": "/2026/12/09/",
@@ -187,11 +172,6 @@
    "day": "2026-11-27",
    "url": "/2026/11/27/",
    "label": "Fri 27 Nov"
-  },
-  {
-   "day": "2026-11-26",
-   "url": "/2026/11/26/",
-   "label": "Thu 26 Nov"
   }
  ]
 }
