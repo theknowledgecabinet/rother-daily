@@ -61,9 +61,9 @@ related:
 - url: /2026/12/09/bexhill-pupils-christmas-card-design-showcased-in-parliament/
   title: Bexhill pupil’s Christmas card design showcased in Parliament
   day: '2026-12-09'
-- url: /2026/11/24/hundreds-attend-st-richard-s-fourth-annual-christmas-fayre-in-bexhill/
-  title: Hundreds attend St Richard's fourth annual Christmas Fayre in Bexhill
-  day: '2026-11-24'
+- url: /2026/12/11/rye-school-choirs-sing-at-st-mary-s-after-bequest-support/
+  title: Rye school choirs sing at St Mary's after bequest support
+  day: '2026-12-11'
 ---
 {% raw %}
 The Lifted Up Community Choir presented its production, A Soulful Christmas, at the De La Warr Pavilion in Bexhill. The event featured a mix of gospel, country, soul, and pop performances, creating a festive atmosphere for the audience.

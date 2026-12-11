@@ -55,6 +55,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-27T07:36:28+00:00'
+related:
+- url: /2026/12/11/rye-resident-reflects-on-changing-weather-patterns-and-local/
+  title: Rye resident reflects on changing weather patterns and local resilience
+  day: '2026-12-11'
 ---
 {% raw %}
 Hundreds of Fieldfares and Redwings are arriving around Rye from Scandinavia and Siberia to escape harsh northern weather. David Bentley, writing for Rye News, notes that these winter thrushes are currently settling into the area as autumn colours peak.

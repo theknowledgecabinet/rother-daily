@@ -18,14 +18,14 @@
   "label": "Council",
   "colour": "#1f6f8b",
   "url": "/section/council/",
-  "count": 12
+  "count": 13
  },
  {
   "key": "community",
   "label": "Community & people",
   "colour": "#c0742a",
   "url": "/section/community/",
-  "count": 80
+  "count": 82
  },
  {
   "key": "business",

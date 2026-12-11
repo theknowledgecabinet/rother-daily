@@ -57,6 +57,9 @@ image:
   default: false
 checked: '2026-11-27T07:34:06+00:00'
 related:
+- url: /2026/12/11/rye-resident-reflects-on-changing-weather-patterns-and-local/
+  title: Rye resident reflects on changing weather patterns and local resilience
+  day: '2026-12-11'
 - url: /2026/12/04/rye-resident-calls-for-innovative-thinking-on-high-street-parking/
   title: Rye resident calls for innovative thinking on High Street parking
   day: '2026-12-04'

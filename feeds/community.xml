@@ -6,7 +6,29 @@
   <atom:link href="https://theknowledgecabinet.github.io/rother-daily/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Bexhill, Battle, Rye and the Rother villages, morning and evening.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:14:08 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:34:25 +0000</lastBuildDate>
+  <item>
+    <title>Rye resident reflects on changing weather patterns and local resilience</title>
+    <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/11/rye-resident-reflects-on-changing-weather-patterns-and-local/</link>
+    <guid isPermaLink="false">story-124</guid>
+    <pubDate>Fri, 11 Dec 2026 07:34:25 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Julie McLaren, writing for Rye News, asks if local conversations about the weather will mature as climate change affects residents more in East Sussex. She notes that while residents have always discussed heat, cold, and wind, the frequency of extreme events is shifting the tone of these chats.</description>
+    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/124/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Rye school choirs sing at St Mary&#x27;s after bequest support</title>
+    <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/11/rye-school-choirs-sing-at-st-mary-s-after-bequest-support/</link>
+    <guid isPermaLink="false">story-122</guid>
+    <pubDate>Fri, 11 Dec 2026 07:32:51 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Choirs from Winchelsea, Rye, Playden and Peasmarsh primary schools gathered at St Mary’s, Rye, for a concert celebrating music and community.</description>
+    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/122/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Rye Bay E-Bikes opens new Ryed Cycle Hub on Rock Channel</title>
     <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/10/rye-bay-e-bikes-opens-new-ryed-cycle-hub-on-rock-channel/</link>
@@ -526,28 +548,6 @@
     <category>Community &amp; people</category>
     <description>East Sussex Healthcare NHS Trust is asking people to wear face masks in some areas of its hospitals and services.</description>
     <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/51/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-    </media:content>
-  </item>
-  <item>
-    <title>Winter thrushes arrive around Rye</title>
-    <link>https://theknowledgecabinet.github.io/rother-daily/2026/11/27/winter-thrushes-arrive-around-rye/</link>
-    <guid isPermaLink="false">story-49</guid>
-    <pubDate>Fri, 27 Nov 2026 07:36:27 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Hundreds of Fieldfares and Redwings are arriving around Rye from Scandinavia and Siberia to escape harsh northern weather. David Bentley, writing for Rye News, notes that these winter thrushes are currently settling into the area as autumn colours peak.</description>
-    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/49/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Bexhill shops stay open late for Christmas event</title>
-    <link>https://theknowledgecabinet.github.io/rother-daily/2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/</link>
-    <guid isPermaLink="false">story-48</guid>
-    <pubDate>Fri, 27 Nov 2026 07:36:08 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Shops in St Leonards Road and the lower end of Sea Road in Bexhill stayed open until 7pm last Friday, 20 November, for a late-night shopping event. The initiative aimed to bring Christmas cheer to residents and visitors.</description>
-    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/48/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
 </channel>

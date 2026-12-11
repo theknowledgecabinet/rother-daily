@@ -10,7 +10,7 @@
   "name": "Rye",
   "slug": "rye",
   "url": "/place/rye/",
-  "count": 39,
+  "count": 41,
   "own": true
  },
  {
@@ -24,14 +24,14 @@
   "name": "Rother villages",
   "slug": "rother-villages",
   "url": "/place/rother-villages/",
-  "count": 26,
+  "count": 28,
   "own": true
  },
  {
   "name": "East Sussex",
   "slug": "east-sussex",
   "url": "/place/east-sussex/",
-  "count": 27,
+  "count": 28,
   "own": true
  }
 ]

@@ -59,6 +59,9 @@ related:
 - url: /2026/11/27/rye-resident-shares-one-year-heat-pump-experience/
   title: Rye resident shares one-year heat pump experience
   day: '2026-11-27'
+- url: /2026/12/11/rye-resident-reflects-on-changing-weather-patterns-and-local/
+  title: Rye resident reflects on changing weather patterns and local resilience
+  day: '2026-12-11'
 - url: /2026/11/28/rye-christmas-lights-switched-on-by-volunteer-committee/
   title: Rye Christmas lights switched on by volunteer committee
   day: '2026-11-28'

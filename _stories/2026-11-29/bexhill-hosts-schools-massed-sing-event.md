@@ -64,9 +64,9 @@ related:
 - url: /2026/12/05/bexhill-primary-school-named-runner-up-in-active-school-of-the-year/
   title: Bexhill primary school named runner-up in Active School of the Year award
   day: '2026-12-05'
-- url: /2026/12/04/bexhill-church-launches-20th-christmas-tree-festival/
-  title: Bexhill church launches 20th Christmas Tree Festival
-  day: '2026-12-04'
+- url: /2026/12/11/rye-school-choirs-sing-at-st-mary-s-after-bequest-support/
+  title: Rye school choirs sing at St Mary's after bequest support
+  day: '2026-12-11'
 ---
 {% raw %}
 Thousands of primary school-aged children will perform at three major Sussex venues this December as part of the annual One Voice Festival of Singing. The event is produced by Create Music and Glyndebourne in partnership with De La Warr Pavilion.
