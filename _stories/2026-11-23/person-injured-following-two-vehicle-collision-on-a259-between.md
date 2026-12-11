@@ -59,6 +59,9 @@ image:
   default: false
 checked: '2026-11-23T19:11:53+00:00'
 related:
+- url: /2026/12/11/a259-bexhill-temporary-lights-cause-mile-long-queues/
+  title: 'A259 Bexhill: Temporary lights cause mile-long queues'
+  day: '2026-12-11'
 - url: /2026/12/02/bexhill-christmas-lights-switch-on-closes-western-road/
   title: Bexhill Christmas lights switch-on closes Western Road
   day: '2026-12-02'

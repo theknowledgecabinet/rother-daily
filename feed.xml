@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/rother-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Bexhill, Battle, Rye and the Rother villages, morning and evening.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 07:34:25 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:06:59 +0000</lastBuildDate>
+  <item>
+    <title>A259 Bexhill: Temporary lights cause mile-long queues</title>
+    <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/11/a259-bexhill-temporary-lights-cause-mile-long-queues/</link>
+    <guid isPermaLink="false">story-125</guid>
+    <pubDate>Fri, 11 Dec 2026 19:06:59 +0000</pubDate>
+    <category>Traffic &amp; roadworks</category>
+    <description>Temporary traffic lights on the A259 in Bexhill are causing significant delays this morning, Friday, 11 December. AA Traffic News reports traffic queuing for one mile on Barnhorn Road in both directions near Sandhurst Lane.</description>
+    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/125/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Rye resident reflects on changing weather patterns and local resilience</title>
     <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/11/rye-resident-reflects-on-changing-weather-patterns-and-local/</link>
@@ -866,17 +877,6 @@
     <category>Community &amp; people</category>
     <description>Hundreds of Fieldfares and Redwings are arriving around Rye from Scandinavia and Siberia to escape harsh northern weather. David Bentley, writing for Rye News, notes that these winter thrushes are currently settling into the area as autumn colours peak.</description>
     <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/49/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Bexhill shops stay open late for Christmas event</title>
-    <link>https://theknowledgecabinet.github.io/rother-daily/2026/11/27/bexhill-shops-stay-open-late-for-christmas-event/</link>
-    <guid isPermaLink="false">story-48</guid>
-    <pubDate>Fri, 27 Nov 2026 07:36:08 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Shops in St Leonards Road and the lower end of Sea Road in Bexhill stayed open until 7pm last Friday, 20 November, for a late-night shopping event. The initiative aimed to bring Christmas cheer to residents and visitors.</description>
-    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/48/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

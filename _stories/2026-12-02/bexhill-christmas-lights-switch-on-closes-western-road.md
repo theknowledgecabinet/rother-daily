@@ -62,9 +62,9 @@ related:
 - url: /2026/12/08/bexhill-christmas-lights-switch-on-features-panto-stars-and-market/
   title: Bexhill Christmas lights switch-on features panto stars and market
   day: '2026-12-08'
-- url: /2026/11/23/bexhill-zebra-crossing-relocated-to-improve-safety/
-  title: Bexhill zebra crossing relocated to improve safety
-  day: '2026-11-23'
+- url: /2026/12/11/a259-bexhill-temporary-lights-cause-mile-long-queues/
+  title: 'A259 Bexhill: Temporary lights cause mile-long queues'
+  day: '2026-12-11'
 ---
 {% raw %}
 Western Road, Endwell Road and the north end of Devonshire Road will close to traffic on Saturday, December 5, for the Bexhill-on-Sea Christmas Light Switch-on Event.
