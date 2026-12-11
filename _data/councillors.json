@@ -10,7 +10,7 @@
   "since": "1992-01-23",
   "email": "cllr.kathryn.field@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/kathryn-field/",
-  "attendance_text": "26 of 29 meetings (90%)",
+  "attendance_text": "25 of 28 meetings (89%)",
   "committees": [
    {
     "id": "141",
@@ -50,8 +50,8 @@
    }
   ],
   "tally": {
-   "expected": 29,
-   "present": 26,
+   "expected": 28,
+   "present": 25,
    "apologies": 3,
    "absent": 0,
    "attended": 16,
@@ -59,7 +59,7 @@
    "declarations": 1,
    "votes": 4
   },
-  "rate": 90,
+  "rate": 89,
   "upcoming": [],
   "days": [
    {
@@ -1017,23 +1017,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Planning Committee",
-      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=157&MId=6322&Ver=4",
-      "business": [
-       "A259 Upperton Road/Station Parade, Eastbourne - Traffic Regulation Order",
-       "Horebeech Lane, Laundry Lane and Marle Green, Horam - Traffic Regulation Order"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://democracy.eastsussex.gov.uk/mgUserInfo.aspx?UID=22",
@@ -1048,7 +1031,7 @@
    }
   ],
   "ref_raw": "22",
-  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 29 meetings and attended 26 (90%). The comparable figure is 92% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Kathryn Field is a Liberal Democrat councillor for Battle and Crowhurst on East Sussex County Council, a councillor since January 1992. Their posts: Leader of the Liberal Democrat Group. In the last 12 months they were expected at 28 meetings and attended 25 (89%). The comparable figure is 92% for all East Sussex County Council councillors in this area. They sent apologies for 3 meetings. They also attended 16 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies, chairing Corporate Parenting Panel. They declared an interest at 1 meeting. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5298": {
   "name": "Martin Kenward",

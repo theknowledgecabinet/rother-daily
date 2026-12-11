@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/4860/contact",
   "parliament": "https://members.parliament.uk/member/4860",
   "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "40 votes, 6 votes missed, 32 contributions, 3 written questions, 4 answers received",
+  "last30_text": "40 votes, 6 votes missed, 30 contributions, 2 written questions, 4 answers received",
   "synopsis": "Dr Kieran Mullan is the Conservative MP for Bexhill and Battle , and has been an MP continually since 12 December 2019. He currently undertakes the role of Shadow Minister (Justice).",
   "committees": [],
   "government_posts": [],
@@ -37,8 +37,8 @@
   "checked": "2026-12-10T22:44:57+00:00",
   "last30": {
    "vote": 40,
-   "speech": 32,
-   "question": 3,
+   "speech": 30,
+   "question": 2,
    "answer": 4,
    "edm": 0,
    "interest": 0,
@@ -2905,7 +2905,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "35 votes, 11 votes missed, 4 contributions, 4 written questions, 5 answers received",
+  "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -2974,7 +2974,7 @@
   "last30": {
    "vote": 35,
    "speech": 4,
-   "question": 4,
+   "question": 2,
    "answer": 5,
    "edm": 0,
    "interest": 0,

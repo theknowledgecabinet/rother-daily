@@ -92,14 +92,14 @@
    "keypost": true,
    "keyposts": "Leader of the Liberal Democrat Group",
    "service": "A year or more",
-   "expected": 29,
-   "present": 26,
+   "expected": 28,
+   "present": 25,
    "apologies": 3,
    "absent": 0,
    "other": 16,
    "declarations": 1,
    "votes": 4,
-   "rate": 90,
+   "rate": 89,
    "committees": 6
   },
   {
@@ -1299,18 +1299,18 @@
     {
      "name": "Liberal Democrats",
      "councillors": 1,
-     "expected": 29,
-     "present": 26,
+     "expected": 28,
+     "present": 25,
      "apologies": 3,
      "absent": 0,
      "other": 16,
      "declarations": 1,
-     "rate": 90
+     "rate": 89
     }
    ],
    "councillors": 9,
-   "expected": 120,
-   "present": 110,
+   "expected": 119,
+   "present": 109,
    "apologies": 9,
    "absent": 1,
    "other": 66,
