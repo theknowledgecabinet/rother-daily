@@ -165,6 +165,17 @@
   "when": "Sat 12 Dec"
  },
  {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Icklesham Market",
+  "time": "9:30am – 12:30pm",
+  "venue": "Icklesham Memorial Hall & Pavilion, Icklesham",
+  "places": "Rother villages",
+  "url": "https://tourist.org.uk/east-sussex/icklesham/events/shopping-fairs-markets/icklesham-market/",
+  "summary": "Browse stalls with fresh local produce, artisan bread, and home goods at this monthly market. Friendly stallholders create a welcoming atmosphere where dogs are welcome.",
+  "when": "Sat 12 Dec"
+ },
+ {
   "starts": "2026-12-13",
   "ends": null,
   "title": "The Wizard of Oz",
@@ -187,6 +198,17 @@
   "when": "Sun 13 Dec"
  },
  {
+  "starts": "2026-12-13",
+  "ends": null,
+  "title": "Santa’s Little Makers",
+  "time": "12:00pm – 2:00pm",
+  "venue": "Rye Leisure Centre, Rye",
+  "places": "Rye",
+  "url": "https://ryesussex.uk/events/festivals-and-carnivals/rye-christmas-festival/santas-little-makers/",
+  "summary": "A children's activity where you can make festive decorations and cards with Isabel Ryan. The cost is £5 per person.",
+  "when": "Sun 13 Dec"
+ },
+ {
   "starts": "2026-12-15",
   "ends": null,
   "title": "School Exhibition Visits and Activities",
@@ -195,6 +217,17 @@
   "places": "Bexhill",
   "url": "https://www.dlwp.com/event/school-exhibition-visits-and-activities/",
   "summary": "Primary and secondary schools can book a free learning experience inspired by current exhibitions, with activities tailored to different ages, abilities and learning needs.",
+  "when": "Tue 15 Dec"
+ },
+ {
+  "starts": "2026-12-15",
+  "ends": null,
+  "title": "Full Council",
+  "time": "6:00 pm",
+  "venue": "The Almonry, Battle",
+  "places": "Battle",
+  "url": "https://battletowncouncil.gov.uk/event/full-council-21",
+  "summary": "The Battle Town Council Full Council meeting is held at The Almonry. Members of the public are welcome to attend.",
   "when": "Tue 15 Dec"
  },
  {
@@ -207,5 +240,27 @@
   "url": "https://www.dlwp.com/event/belle-sebastian/",
   "summary": "Belle & Sebastian perform 'If You're Feeling Sinister' in full, followed by a second set of favourites, with support from Feel.",
   "when": "Wed 16 Dec"
+ },
+ {
+  "starts": "2026-12-17",
+  "ends": null,
+  "title": "Blueprint: Gather Christmas Party",
+  "time": "4pm – 5.30pm and 6pm – 7.30pm",
+  "venue": "De La Warr Pavilion Foyer, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/blueprint-gather-christmas-party/",
+  "summary": "A free Christmas party for young people aged 11-17, featuring music, games, food and a DJ workshop.",
+  "when": "Thu 17 Dec"
+ },
+ {
+  "starts": "2026-12-18",
+  "ends": null,
+  "title": "A James Bond Concert Spectacular",
+  "time": "7.30pm",
+  "venue": "The De La Warr Pavilion, Bexhill",
+  "places": "Bexhill",
+  "url": "https://www.dlwp.com/event/james-bond-spectacular-2026/",
+  "summary": "A critically acclaimed concert dedicated to the music of James Bond, featuring hit title songs and special cues from the scores, hosted by Caroline Bliss.",
+  "when": "Fri 18 Dec"
  }
 ]
