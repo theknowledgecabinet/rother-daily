@@ -11,7 +11,7 @@
    "contact": "https://members.parliament.uk/member/4860/contact",
    "parliament": "https://members.parliament.uk/member/4860",
    "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "40 votes, 6 votes missed, 30 contributions, 2 written questions, 4 answers received"
+   "last30_text": "37 votes, 6 votes missed, 20 contributions, 1 written question, 4 answers received"
   },
   {
    "slug": "hastings-and-rye",
@@ -24,7 +24,7 @@
    "contact": "https://members.parliament.uk/member/5192/contact",
    "parliament": "https://members.parliament.uk/member/5192",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
+   "last30_text": "32 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
   }
  ],
  "councils": [],
@@ -51,7 +51,7 @@
     "contact": "https://members.parliament.uk/member/4860/contact",
     "parliament": "https://members.parliament.uk/member/4860",
     "portrait": "https://members-api.parliament.uk/api/Members/4860/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "40 votes, 6 votes missed, 30 contributions, 2 written questions, 4 answers received"
+    "last30_text": "37 votes, 6 votes missed, 20 contributions, 1 written question, 4 answers received"
    },
    "sections": [
     {
@@ -150,7 +150,7 @@
          "since": "2023-05-09",
          "email": "cllr.brian.drayson@rother.gov.uk",
          "url": "/representatives/rother-district/brian-drayson/",
-         "attendance_text": "15 of 15 meetings (100%)"
+         "attendance_text": "14 of 14 meetings (100%)"
         }
        ]
       },
@@ -181,7 +181,7 @@
          "since": "2023-05-09",
          "email": "cllr.polly.gray@rother.gov.uk",
          "url": "/representatives/rother-district/polly-gray/",
-         "attendance_text": "32 of 32 meetings (100%)"
+         "attendance_text": "31 of 31 meetings (100%)"
         }
        ]
       },
@@ -261,7 +261,7 @@
          "since": "2023-05-09",
          "email": "Cllr.Fazlul.Chowdhury@rother.gov.uk",
          "url": "/representatives/rother-district/fazlul-chowdhury/",
-         "attendance_text": "28 of 33 meetings (85%)"
+         "attendance_text": "27 of 32 meetings (84%)"
         },
         {
          "name": "Sam Coleman",
@@ -305,7 +305,7 @@
          "since": "2023-05-09",
          "email": "Cllr.Jimmy.Stanger@rother.gov.uk",
          "url": "/representatives/rother-district/jimmy-stanger/",
-         "attendance_text": "16 of 19 meetings (84%)"
+         "attendance_text": "15 of 18 meetings (83%)"
         }
        ]
       },
@@ -403,7 +403,7 @@
          "since": "2025-06-26",
          "email": "cllr.nicola.mclaren@rother.gov.uk",
          "url": "/representatives/rother-district/nicola-mclaren/",
-         "attendance_text": "21 of 23 meetings (91%)"
+         "attendance_text": "20 of 22 meetings (91%)"
         }
        ]
       },
@@ -421,7 +421,7 @@
          "since": "2023-05-09",
          "email": "cllr.mary.barnes@rother.gov.uk",
          "url": "/representatives/rother-district/mary-barnes/",
-         "attendance_text": "22 of 23 meetings (96%)"
+         "attendance_text": "21 of 22 meetings (95%)"
         },
         {
          "name": "Teresa Killeen (MBE)",
@@ -496,7 +496,7 @@
          "since": "2023-05-09",
          "email": "cllr.tony.ganly@rother.gov.uk",
          "url": "/representatives/rother-district/tony-ganly/",
-         "attendance_text": "10 of 11 meetings (91%)"
+         "attendance_text": "10 of 10 meetings (100%)"
         }
        ]
       },
@@ -563,7 +563,7 @@
          "since": "2023-05-09",
          "email": "cllr.vikki.cook@rother.gov.uk",
          "url": "/representatives/rother-district/vikki-cook/",
-         "attendance_text": "16 of 19 meetings (84%)"
+         "attendance_text": "15 of 18 meetings (83%)"
         }
        ]
       }
@@ -590,7 +590,7 @@
          "since": "1992-01-23",
          "email": "cllr.kathryn.field@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/kathryn-field/",
-         "attendance_text": "25 of 28 meetings (89%)"
+         "attendance_text": "24 of 27 meetings (89%)"
         }
        ]
       },
@@ -698,7 +698,7 @@
          "since": "2021-05-06",
          "email": "cllr.paul.redstone@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/paul-redstone/",
-         "attendance_text": "26 of 27 meetings (96%)"
+         "attendance_text": "25 of 26 meetings (96%)"
         }
        ]
       },
@@ -741,7 +741,7 @@
     "contact": "https://members.parliament.uk/member/5192/contact",
     "parliament": "https://members.parliament.uk/member/5192",
     "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
+    "last30_text": "32 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
    },
    "sections": [
     {
@@ -796,7 +796,7 @@
          "since": "2023-05-09",
          "email": "Cllr.Cheryl.Creaser@rother.gov.uk",
          "url": "/representatives/rother-district/cheryl-creaser/",
-         "attendance_text": "17 of 21 meetings (81%)"
+         "attendance_text": "17 of 20 meetings (85%)"
         },
         {
          "name": "Daniel Bradley",
@@ -840,7 +840,7 @@
          "since": "2023-05-09",
          "email": "Cllr.Tim.Grohne@rother.gov.uk",
          "url": "/representatives/rother-district/tim-grohne/",
-         "attendance_text": "13 of 15 meetings (87%)"
+         "attendance_text": "13 of 14 meetings (93%)"
         }
        ]
       }
@@ -918,7 +918,7 @@
          "since": "1992-01-23",
          "email": "cllr.kathryn.field@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/kathryn-field/",
-         "attendance_text": "25 of 28 meetings (89%)"
+         "attendance_text": "24 of 27 meetings (89%)"
         }
        ]
       },
@@ -1026,7 +1026,7 @@
          "since": "2021-05-06",
          "email": "cllr.paul.redstone@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/paul-redstone/",
-         "attendance_text": "26 of 27 meetings (96%)"
+         "attendance_text": "25 of 26 meetings (96%)"
         }
        ]
       },
