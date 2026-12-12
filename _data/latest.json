@@ -1,8 +1,8 @@
 {
- "day": "2026-12-11",
- "label": "Friday 11 December 2026",
- "issue": 19,
- "edition_label": "Evening edition",
+ "day": "2026-12-12",
+ "label": "Saturday 12 December 2026",
+ "issue": 20,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-12",
@@ -50,58 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-11",
-    "code": 51,
-    "words": "light drizzle",
-    "icon": "🌦️",
-    "high": 10,
-    "low": 1,
-    "rain_chance": 38,
-    "rain_mm": 0.2,
-    "wind": 9,
-    "gusts": 18,
-    "direction": "north-westerly",
-    "sunrise": "07:50",
-    "sunset": "15:52",
-    "summary": "Light drizzle possible (38% chance). A high of 10°C and a low of 1°C, a moderate breeze from the north-west. Sunrise 07:50, sunset 15:52."
-   }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": {
     "day": "2026-12-12",
-    "code": 61,
-    "words": "light rain",
+    "code": 53,
+    "words": "drizzle",
     "icon": "🌦️",
     "high": 12,
     "low": -1,
-    "rain_chance": 52,
-    "rain_mm": 2.1,
-    "wind": 11,
-    "gusts": 21,
+    "rain_chance": 34,
+    "rain_mm": 1.4,
+    "wind": 10,
+    "gusts": 19,
     "direction": "westerly",
     "sunrise": "07:51",
     "sunset": "15:52",
-    "summary": "Light rain possible (52% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52."
+    "summary": "Drizzle possible (34% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52."
    }
   }
  ],
  "weather": {
   "day": "2026-12-12",
-  "code": 61,
-  "words": "light rain",
+  "code": 53,
+  "words": "drizzle",
   "icon": "🌦️",
   "high": 12,
   "low": -1,
-  "rain_chance": 52,
-  "rain_mm": 2.1,
-  "wind": 11,
-  "gusts": 21,
+  "rain_chance": 34,
+  "rain_mm": 1.4,
+  "wind": 10,
+  "gusts": 19,
   "direction": "westerly",
   "sunrise": "07:51",
   "sunset": "15:52",
-  "summary": "Light rain possible (52% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52."
+  "summary": "Drizzle possible (34% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-11",
@@ -123,6 +103,11 @@
   "title": "Chaplin announces three gigs for Christmas album release"
  },
  "days": [
+  {
+   "day": "2026-12-12",
+   "url": "/2026/12/12/",
+   "label": "Sat 12 Dec"
+  },
   {
    "day": "2026-12-11",
    "url": "/2026/12/11/",
@@ -187,11 +172,6 @@
    "day": "2026-11-29",
    "url": "/2026/11/29/",
    "label": "Sun 29 Nov"
-  },
-  {
-   "day": "2026-11-28",
-   "url": "/2026/11/28/",
-   "label": "Sat 28 Nov"
   }
  ]
 }

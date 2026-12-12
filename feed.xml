@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/rother-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Bexhill, Battle, Rye and the Rother villages, morning and evening.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:06:59 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 07:33:09 +0000</lastBuildDate>
+  <item>
+    <title>Large empty dinghy found on Galley Hill beach in Bexhill</title>
+    <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/12/large-empty-dinghy-found-on-galley-hill-beach-in-bexhill/</link>
+    <guid isPermaLink="false">story-126</guid>
+    <pubDate>Sat, 12 Dec 2026 07:33:09 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>A large empty dinghy was found washed up at Galley Hill beach in Bexhill at about 8.40am on Monday, December 7.</description>
+    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/126/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>A259 Bexhill: Temporary lights cause mile-long queues</title>
     <link>https://theknowledgecabinet.github.io/rother-daily/2026/12/11/a259-bexhill-temporary-lights-cause-mile-long-queues/</link>
@@ -866,17 +877,6 @@
     <category>Council</category>
     <description>Rother District Council has launched a six-week consultation on its Public Space Protection Order (PSPO) for dogs. The current order is due to expire in January 2027, and the council proposes to extend it for a further three years until 2030.</description>
     <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/50/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Winter thrushes arrive around Rye</title>
-    <link>https://theknowledgecabinet.github.io/rother-daily/2026/11/27/winter-thrushes-arrive-around-rye/</link>
-    <guid isPermaLink="false">story-49</guid>
-    <pubDate>Fri, 27 Nov 2026 07:36:27 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Hundreds of Fieldfares and Redwings are arriving around Rye from Scandinavia and Siberia to escape harsh northern weather. David Bentley, writing for Rye News, notes that these winter thrushes are currently settling into the area as autumn colours peak.</description>
-    <media:content url="https://theknowledgecabinet.github.io/rother-daily/assets/media/story/49/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
