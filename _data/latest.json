@@ -6,8 +6,8 @@
  "forecast": [
   {
    "day": "2026-12-12",
-   "code": 53,
-   "words": "drizzle",
+   "code": 51,
+   "words": "light drizzle",
    "icon": "🌦️",
    "high": 12,
    "low": -1,
@@ -18,7 +18,7 @@
    "direction": "westerly",
    "sunrise": "07:51",
    "sunset": "15:52",
-   "summary": "Drizzle possible (34% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52.",
+   "summary": "Light drizzle possible (34% chance). A high of 12°C and a low of -1°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:52.",
    "label": "Today",
    "weekday": "Sat 12 Dec",
    "long": "Saturday 12 December"
